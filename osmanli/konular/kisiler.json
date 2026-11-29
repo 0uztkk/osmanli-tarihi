@@ -2994,7 +2994,7 @@
       "Midillili Denizci Nasıl Kaptan-ı Derya Oldu? ⚓",
       "Kızıl Sakallı Kaptan ⚓"
     ],
-    "kanca": "Avrupa ona Barbarossa yani Kızıl Sakal derdi ve adı düşmanı korkuturdu. Sence Midillili Hızır nasıl Kaptan-ı Derya oldu?",
+    "kanca": "Avrupa onu Kızıl Sakal diye korkuyla andı. Midillili Hızır, korsan gemilerinden Kaptan-ı Deryalığa yükseldi. Sence bunu nasıl başardı?",
     "sahneler": [
       {
         "yazi": "Midilli",
@@ -3113,7 +3113,7 @@
       "Cem Sultan'ın Hüzünlü Hayatı 👑",
       "Papa'nın Elindeki Şehzade 👑"
     ],
-    "kanca": "Fatih'in oğlu, kardeşine yenilince Avrupa'da on üç yıl rehin kaldı. Sence Cem Sultan'ı kimler elinde tuttu?",
+    "kanca": "Bir şehzade on üç yıl Avrupa'da rehin kaldı. Fatih'in oğlu Cem, kardeşine yenilince elden ele geçti. Sence onu kimler tuttu?",
     "sahneler": [
       {
         "yazi": "1481",
@@ -3225,7 +3225,7 @@
       "Matrakçı Nasuh Kimdi? 🗺️",
       "Matrak Kelimesi Nereden Geliyor? 🗺️"
     ],
-    "kanca": "Bugün kullandığımız matrak kelimesi, Kanuni döneminden bir ustanın oyunundan geliyor. Sence Matrakçı Nasuh kimdi?",
+    "kanca": "Matrak, aslında bir savaş oyunuydu. Kanuni döneminde bir usta bu oyunla tanındı, ama asıl izini haritalarıyla bıraktı. Sence Matrakçı Nasuh kimdi?",
     "sahneler": [
       {
         "yazi": "Matrakçı Nasuh",
@@ -3435,7 +3435,7 @@
       "Tünel 1875: Karaköy'den Beyoğlu'na 🚇",
       "Londra'dan Sonra İstanbul 🚇"
     ],
-    "kanca": "Sence 1875'te İstanbul'da dik Galata yokuşunu her gün tırmanan binlerce insanı ne kurtardı? Cevap yerin altında.",
+    "kanca": "Cevap yerin altındaydı. 1875'te binlerce İstanbullu dik Galata yokuşunda her gün zaman kaybediyordu. Sence onları ne kurtardı?",
     "sahneler": [
       {
         "yazi": "Yokuş",
@@ -3537,7 +3537,7 @@
       "Ordunun Sevdiği Şehzade 👑",
       "1553: Ereğli'deki Çadır 👑"
     ],
-    "kanca": "Ordunun en sevdiği şehzadeydi ve 1553'te babası Kanuni onu çadırına çağırdı. Sence o çadırda ne oldu?",
+    "kanca": "Ordunun en sevdiği şehzade bir çadıra çağrıldı. 1553'te bu çağrı babası Kanuni'den geldi. Sence o çadırda ne oldu?",
     "sahneler": [
       {
         "yazi": "Şehzade Mustafa",
@@ -3713,7 +3713,7 @@
       "Cihannüma'nın Yazarı 👑"
     ],
     "kapak": "KİTAP UĞRUNA",
-    "kanca": "1609'da doğan bir Osmanlı kâtibi, kendisine kalan mirasın tamamını kitaba harcadı. Sence bu kitaplar neden hâlâ okunuyor?",
+    "kanca": "Kalan mirasının tamamını kitaplara verdi. 1609'da doğan bu kâtip, Kâtip Çelebi adıyla tanındı ve kırk sekiz yaşında öldü. Sence yazdıkları neden hâlâ okunuyor?",
     "kanca_gorsel": [
       "File:Houghton Typ 794.34.475 - Kâtip Çelebi, Kitab-ı cihannüma.jpg"
     ],
@@ -3847,7 +3847,7 @@
       "Anadolu'nun En Güçlü Sultanı 👑"
     ],
     "kapak": "SON ZİYAFET",
-    "kanca": "1237'de Selçuklu'nun en güçlü sultanı bir ziyafetten sonra öldü. Sence bu ölümün arkasında kim vardı?",
+    "kanca": "Sultan bir ziyafetten sonra öldü. 1237'de Selçuklu'nun en güçlü hükümdarı Alaeddin Keykubad'dı. Sence ölümünün arkasında kim vardı?",
     "kanca_gorsel": [
       "File:Ertugrul Gazi sends his son Savci Bey to the Sultan Alaeddin Keykubad with the request to be allowed to populate a new area.. Miniature, Turkish, 1616. Tadj al-Tawarikh (The Crown of Chronicles).jpg"
     ],
@@ -3966,7 +3966,7 @@
       "İstanbul'un Fethine Karşı Çıkan Vezir 👑"
     ],
     "kapak": "FETİHTEN SONRA",
-    "kanca": "1453'te İstanbul fethedildi ve birkaç gün sonra devletin en güçlü veziri tutuklandı. Sence Fatih neden onu affetmedi?",
+    "kanca": "Fetihten birkaç gün sonra vezir tutuklandı. 1453'te İstanbul alınınca devletin en güçlü veziri Çandarlı Halil Paşa gözden düştü. Sence Fatih neden onu affetmedi?",
     "kanca_gorsel": [
       "File:Bellini, Gentile - Portrait of Mehmed II - National Gallery, London.jpg"
     ],
@@ -4091,7 +4091,7 @@
         }
       }
     ],
-    "soru": "Sence Çandarlı Halil bir hain miydi, yoksa sadece temkinli bir devlet adamı mı?",
+    "soru": "Sence Çandarlı Halil hain miydi, yoksa temkinli mi?",
     "etiketler": [
       "çandarlı halil paşa",
       "fatih sultan mehmed",
@@ -4276,10 +4276,10 @@
     "baslik": [
       "Cezayirli Gazi Hasan Paşa ve Evcil Aslanı 👑",
       "Aslanıyla Gezen Kaptan-ı Derya: Cezayirli Hasan 👑",
-      "Cezayirli Hasan Paşa: Çeşme'den Limni'ye Bir Kaptan 👑"
+      "Cezayirli Hasan Paşa: Çeşme'den Limni'ye ⚓"
     ],
     "kapak": "ATEŞTEN SAĞ ÇIKTI",
-    "kanca": "Bu Osmanlı kaptanı İstanbul'da evcil bir aslanla dolaşırdı. 1770'te donanmanın yandığı geceden de yaralı kurtuldu. Sence nasıl?",
+    "kanca": "Bu kaptan İstanbul'da bir aslanla dolaşırdı. 1770'te donanmanın yandığı Çeşme gecesinden de yaralı kurtuldu. Sence nasıl?",
     "kanca_gorsel": [
       "File:Jacob Philipp Hackert Chesma Burning.jpg"
     ],
@@ -4390,7 +4390,7 @@
         ]
       }
     ],
-    "soru": "Sence Cezayirli Hasan Paşa'nın ününü Limni zaferi mi büyüttü, yoksa aslanı mı?",
+    "soru": "Sence ününü Limni zaferi mi büyüttü, aslanı mı?",
     "etiketler": [
       "cezayirli gazi hasan paşa",
       "kaptan-ı derya",
@@ -4408,7 +4408,7 @@
       "Turhan Hatice Sultan ve Köprülü Mehmed Paşa 👑"
     ],
     "kapak": "BOĞAZA İKİ KALE",
-    "kanca": "1651'de Kösem Sultan sarayda öldürüldü ve gücü genç bir valide aldı. Sence Turhan Sultan çöken devleti kime emanet etti?",
+    "kanca": "Kösem öldü, saray genç bir validenin oldu. 1651'de Turhan Sultan çöken bir devleti devraldı. Sence onu kime emanet etti?",
     "kanca_gorsel": [
       "File:Portrait of Hatice Turhan Sultan. Attributed to Paul Rycaut, consul in Smyrna, 1660-67 (detail).jpg"
     ],
@@ -4497,7 +4497,7 @@
         ]
       }
     ],
-    "soru": "Sence Turhan Sultan'ın en büyük hamlesi Köprülü'yü seçmek miydi, yoksa boğaz kaleleri mi?",
+    "soru": "Sence Turhan Sultan'ın en büyük hamlesi Köprülü müydü?",
     "etiketler": [
       "turhan sultan",
       "hatice turhan",
@@ -4515,14 +4515,14 @@
       "Gedik Ahmed Paşa: Kefe'den Otranto'ya Bir Komutan 👑"
     ],
     "kapak": "KENDİ PADİŞAHI",
-    "kanca": "1480'de bir Osmanlı paşası İtalya'ya çıktı ve Otranto'yu aldı. İki yıl sonra kendi padişahının emriyle öldürüldü. Sence neden?",
+    "kanca": "Otranto'yu alan paşayı kendi padişahı öldürttü. 1480'de İtalya'ya çıkan Gedik Ahmed Paşa iki yıl sonra idam edildi. Sence neden?",
     "kanca_gorsel": [
       "File:Kadırga Minyatür.jpg"
     ],
     "sahneler": [
       {
         "yazi": "Kefe · 1475",
-        "metin": "1475'te Gedik Ahmed Paşa donanmayla Kırım'a gitti ve Cenevizlilerin elindeki Kefe'yi aldı. Karadeniz'in kuzey kıyısı Osmanlı'ya açıldı.",
+        "metin": "1475'te Gedik Ahmed Paşa donanmayla Kırım'a gitti ve Cenevizlilerin elindeki Kefe'yi aldı.",
         "gorsel": [
           "-"
         ],
@@ -4600,7 +4600,7 @@
       },
       {
         "yazi": "Otranto · 1480",
-        "metin": "1480 yazında Arnavutluk kıyısından denizi geçti, İtalya'nın güneyine çıktı ve Otranto'yu kuşatıp aldı. Haber bütün İtalya'da büyük korku yarattı.",
+        "metin": "1480 yazında Arnavutluk kıyısından denizi geçti, İtalya'nın güneyine çıktı ve Otranto'yu kuşatıp aldı. İtalya korkuya kapıldı.",
         "gorsel": [
           "-"
         ],
@@ -4687,12 +4687,12 @@
     "id": "ali-kuscu",
     "tur": "az-bilinen",
     "baslik": [
-      "Ali Kuşçu: Uzun Hasan'ın Elçisi Fatih'in Âlimi Oldu 🔭",
+      "Ali Kuşçu: Uzun Hasan'ın Elçisi, Fatih'in Âlimi 🔭",
       "Semerkant'tan İstanbul'a Bir Astronom: Ali Kuşçu 🔭",
       "Ali Kuşçu ve Fatih: Ayasofya'daki Astronom 🔭"
     ],
     "kapak": "GERİ DÖNMEDİ",
-    "kanca": "Fatih'e elçi olarak gelen astronom bir daha geri dönmedi. Düşman hükümdar Uzun Hasan'ın adamıydı. Sence Fatih onu nasıl kazandı?",
+    "kanca": "Elçi olarak geldi, bir daha dönmedi. Astronom Ali Kuşçu, Fatih'in düşmanı Uzun Hasan'ın adamıydı. Sence Fatih onu nasıl kazandı?",
     "kanca_gorsel": [
       "File:Fatih Sultan Mehmed und Ali Kuşçu.jpg"
     ],
@@ -4772,7 +4772,7 @@
       "Sokullu'ya Dilekçe Verir Gibi Yaklaşan Adam 🗡️"
     ],
     "kapak": "TEK BIÇAK",
-    "kanca": "Dilekçe uzatan bir adam, üç padişaha hizmet etmiş sadrazamı bıçakladı. 1579'da Sokullu böyle öldü. Sence onu kim hedef aldı?",
+    "kanca": "Bir dilekçe, üç padişahın vezirini öldürdü. 1579'da dilekçe uzatan bir adam Sokullu Mehmed Paşa'yı bıçakladı. Sence onu kim hedef aldı?",
     "kanca_gorsel": [
       "File:Grand Vizier Sokollu Mehmed Pasha (portrait) mourning the sultan’s death; Nüzhet, fol. 41a.jpg"
     ],
@@ -4826,7 +4826,7 @@
         ]
       }
     ],
-    "soru": "Sence Sokullu'nun ölümü sadece bir öfke miydi, yoksa saraydaki bir planın parçası mı?",
+    "soru": "Sence Sokullu'nun ölümü bir öfke miydi, yoksa plan mı?",
     "etiketler": [
       "sokullu mehmed paşa",
       "sokullu suikastı",
@@ -4845,7 +4845,7 @@
       "Kolunu Kaybeden Kaptan: Oruç Reis (1/2) ⚓"
     ],
     "kapak": "TEK KOLLA",
-    "kanca": "Hayal et: Midillili bir denizci şövalyelerin kadırgasında esir kürekçi oldu, yıllar sonra bir kolunu kaybetti ama denizden çekilmedi. Sence Oruç Reis'i ne durdurabilirdi?",
+    "kanca": "Esir kürekçiydi, kaptan oldu. Midillili Oruç, şövalyelerin kadırgasından kurtulup denize döndü; sonra bir kolunu kaybetti. Sence onu ne durdurabilirdi?",
     "kanca_gorsel": [
       "File:Kadırga Minyatür.jpg"
     ],
@@ -4941,12 +4941,12 @@
     "id": "oruc-reis-2",
     "tur": "az-bilinen",
     "baslik": [
-      "Oruç Reis 2. Bölüm: Cezayir'i Alan Tek Kollu Kaptan ⚓",
+      "Oruç Reis 2. Bölüm: Cezayir'i Alan Kaptan ⚓",
       "Oruç Reis'in Sonu ve Barbaros'un Başlangıcı (2/2) ⚓",
       "Tilimsan 1518: Oruç Reis'in Son Kaçışı (2/2) ⚓"
     ],
     "kapak": "AĞABEYDEN KARDEŞE",
-    "kanca": "Önceki bölümde Oruç Reis kolunu kaybetmişti. 1516'da bu tek kollu kaptan Cezayir'i aldı, ama iki yıl sonra peşindeki İspanyollardan kaçamadı. Sence sonunu ne belirledi?",
+    "kanca": "Önceki bölümde Oruç Reis kolunu kaybetmişti. 1516'da bu tek kollu kaptan Cezayir'i aldı, ama İspanyollar peşindeydi. Sence sonunu ne belirledi?",
     "kanca_gorsel": [
       "File:Hayreddin Barbarossa.jpg"
     ],
@@ -5088,7 +5088,7 @@
       "Merzifonlu'nun İdamı ve Osmanlı'ya Bedeli 👑"
     ],
     "kapak": "BELGRAD'DA KEMENT",
-    "kanca": "1683'te Viyana önünde yenilen sadrazam, üç ay sonra Belgrad'da padişahın emriyle boğuldu. Ama asıl bedeli ondan sonra devlet ödedi. Sence neden?",
+    "kanca": "Viyana'yı kaybeden sadrazam Belgrad'da boğuldu. 1683'te bozgundan üç ay sonra gelen bu idamın asıl bedelini devlet ödedi. Sence neden?",
     "kanca_gorsel": [
       "File:Peeters - Kara Mustafa.jpg"
     ],
@@ -5102,7 +5102,7 @@
       },
       {
         "yazi": "Geri çekiliş",
-        "metin": "Ordu Macaristan üzerinden geri çekildi. Ekim'de Estergon da kaybedildi. Kara Mustafa kışı geçirmek için Belgrad'a vardı.",
+        "metin": "Ordu Macaristan üzerinden geri çekildi. Kara Mustafa kışı geçirmek için Belgrad'a vardı.",
         "gorsel": [
           "-"
         ],
@@ -5196,7 +5196,7 @@
       },
       {
         "yazi": "Asıl bedel",
-        "metin": "1684'te Avusturya, Lehistan ve Venedik Kutsal İttifak'ta birleşti. Budin 1686'da kaybedildi ve savaş 1699'da Karlofça Antlaşması'na kadar sürdü.",
+        "metin": "1684'te Kutsal İttifak kuruldu. Budin 1686'da kaybedildi ve savaş 1699'da Karlofça Antlaşması'na kadar sürdü.",
         "gorsel": [
           "-"
         ],
@@ -5366,7 +5366,7 @@
       "Fatih Kendi Sadrazamını Neden Öldürttü? 👑"
     ],
     "kapak": "SON GECE",
-    "kanca": "Fatih'in yıllarca en güvendiği veziri 1474'te idam edildi, ama suçu bugün bile tartışılıyor. Halk ona sonradan Veli dedi. Sence Mahmud Paşa'yı ne öldürdü?",
+    "kanca": "Fatih en güvendiği vezirini idam ettirdi. 1474'teki bu ölümün sebebi hâlâ tartışılıyor; halk ona sonradan Veli dedi. Sence Mahmud Paşa'yı ne öldürdü?",
     "kanca_gorsel": [
       "File:Bellini, Gentile - Portrait of Mehmed II - National Gallery, London.jpg"
     ],
@@ -5390,7 +5390,7 @@
       },
       {
         "yazi": "Sağ kol",
-        "metin": "1456'da sadrazam oldu. Sırbistan'dan Bosna'ya kadar Fatih'in birçok seferinde ordunun önündeydi. Şiir yazan, âlimleri koruyan bir devlet adamıydı.",
+        "metin": "1456'da sadrazam oldu. Sırbistan'dan Bosna'ya kadar Fatih'in birçok seferinde ordunun önündeydi. Şiir de yazardı.",
         "gorsel": [
           "-"
         ],
@@ -5463,7 +5463,7 @@
       },
       {
         "yazi": "Temmuz 1474",
-        "metin": "Fatih onu önce görevden aldı, sonra hapsettirdi ve Yedikule'de boğdurdu. İstanbul'daki camisi ve semti bugün hâlâ onun adını taşıyor.",
+        "metin": "Fatih onu önce görevden aldı, sonra hapsettirdi ve Yedikule'de boğdurdu. İstanbul'daki semti hâlâ onun adını taşır.",
         "gorsel": [
           "-"
         ],
@@ -5496,14 +5496,14 @@
       "Çöken Devleti Devralan Yaşlı Paşa 👑"
     ],
     "kapak": "ŞARTIM VAR",
-    "kanca": "1656'da devlet çöküyordu ve sadrazamlık yetmişini geçmiş bir paşaya teklif edildi. Paşa hemen kabul etmedi, önce şart koştu. Sence ne istedi?",
+    "kanca": "Sadrazamlık teklif edildi, paşa şart koştu. 1656'da devlet çökerken yetmişini geçmiş Köprülü Mehmed Paşa hemen evet demedi. Sence ne istedi?",
     "kanca_gorsel": [
       "File:Portrait of Hatice Turhan Sultan. Attributed to Paul Rycaut, consul in Smyrna, 1660-67 (detail).jpg"
     ],
     "sahneler": [
       {
         "yazi": "1656",
-        "metin": "1656 baharında İstanbul'da askerler ayaklandı, devlet adamları Atmeydanı'ndaki çınara asıldı. Yazın Venedik donanması Çanakkale Boğazı'nı kapattı.",
+        "metin": "1656 baharında İstanbul'da askerler ayaklandı, devlet adamları Atmeydanı'ndaki çınara asıldı. Venedik, Çanakkale Boğazı'nı kapattı.",
         "gorsel": [
           "-"
         ],
@@ -5596,7 +5596,7 @@
       },
       {
         "yazi": "Köprülüler",
-        "metin": "Köprülü isyancıları ve rakiplerini sert biçimde ortadan kaldırdı, 1657'de Boğaz'daki ablukayı kırdı. Ondan sonra oğlu Fazıl Ahmed Paşa da sadrazam oldu ve dönem onların adıyla anıldı.",
+        "metin": "Köprülü isyancıları ve rakiplerini sert biçimde ortadan kaldırdı, 1657'de Boğaz'daki ablukayı kırdı. Dönem, ailesinin adıyla anıldı.",
         "gorsel": [
           "-"
         ],
@@ -5642,7 +5642,7 @@
       "Messina Önünde Annesini İsteyen Paşa ⚓"
     ],
     "kapak": "ANNEMİ GETİRİN",
-    "kanca": "Osmanlı donanması 1598'de Messina önüne geldi, ama kaptan paşa şehre saldırmak yerine annesini istedi. Bu paşa yıllar önce bu sulardan esir götürülmüş bir çocuktu. Sence annesi onu tanıdı mı?",
+    "kanca": "Kaptan paşa şehre saldırmadı, annesini istedi. 1598'de Messina önüne gelen Cığalazade, yıllar önce bu sulardan esir götürülmüş bir çocuktu. Sence annesi onu gördü mü?",
     "kanca_gorsel": [
       "File:Kadırga Minyatür.jpg"
     ],
@@ -5722,7 +5722,7 @@
       },
       {
         "yazi": "Saraydan paşalığa",
-        "metin": "Sarayda yetişti, Müslüman oldu ve Sinan adını aldı. Yıllar içinde yeniçeri ağası, sonra kaptan paşa oldu; sultan soyundan bir hanımla evlendi.",
+        "metin": "Sarayda yetişti, Müslüman oldu ve Sinan adını aldı. Yıllar içinde yeniçeri ağası, sonra kaptan paşa oldu.",
         "gorsel": [
           "-"
         ],
@@ -5740,14 +5740,14 @@
       },
       {
         "yazi": "Haçova · 1596",
-        "metin": "1596'da Haçova'da savaştı, zaferin ardından sadrazam yapıldı. Ama savaştan kaçan askerleri sert biçimde cezalandırdı ve görevi yalnızca birkaç hafta sürdü.",
+        "metin": "1596'da Haçova'da savaştı, zaferin ardından sadrazam yapıldı. Ama sadrazamlığı birkaç hafta sürdü.",
         "gorsel": [
           "File:Battle of Mezőkeresztes 1596.jpg"
         ]
       },
       {
         "yazi": "Messina · 1598",
-        "metin": "Kaptan paşa olarak donanmayla Messina önüne geldi. Kaynaklara göre annesini görmek istedi ve annesi gemisine getirildi. Esir çocuk, yıllar sonra annesinin karşısına bir Osmanlı paşası olarak çıkmıştı.",
+        "metin": "Kaptan paşa olarak donanmayla Messina önüne geldi. Kaynaklara göre annesini görmek istedi ve annesi gemisine getirildi. Esir çocuk, annesinin karşısına paşa olarak çıktı.",
         "gorsel": [
           "File:Kadırga Minyatür.jpg"
         ]
@@ -5771,14 +5771,14 @@
       "Bir Kışta Yeni Donanma Kuran Kaptan ⚓"
     ],
     "kapak": "TEK TESELLİ",
-    "kanca": "İnebahtı'da Osmanlı donanması ezildi, ama bir paşa İstanbul'a düşman sancağıyla döndü. Padişah ona yeni bir ad verdi. Sence o gün ne yaptı?",
+    "kanca": "Donanma ezildi, ama bir paşa sancakla döndü. 1571'de İnebahtı'dan dönen Uluç Ali'ye padişah yeni bir ad verdi. Sence o gün ne yaptı?",
     "kanca_gorsel": [
       "File:Battle of Lepanto 1571.jpg"
     ],
     "sahneler": [
       {
         "yazi": "Calabria",
-        "metin": "Asıl adı Giovanni Dionigi Galeni'ydi, İtalya'nın Calabria kıyısında doğdu. Gençken esir düştü ve kürek mahkûmu oldu. Sonra Müslüman olup Uluç Ali adıyla tanındı.",
+        "metin": "Asıl adı Giovanni Dionigi Galeni'ydi, İtalya'nın Calabria kıyısında doğdu. Gençken esir düştü ve kürek mahkûmu oldu. Sonra Uluç Ali adıyla tanındı.",
         "gorsel": [
           "-"
         ],
@@ -5987,13 +5987,13 @@
       },
       {
         "yazi": "Kılıç Ali · 1572",
-        "metin": "İkinci Selim ona Kılıç adını verdi ve kaptan paşa yaptı. Sokullu ile birlikte bir kış içinde yeni bir donanma kurdu; 1572 baharında donanma yeniden denizdeydi.",
+        "metin": "İkinci Selim ona Kılıç adını verdi ve kaptan paşa yaptı. Sokullu ile bir kışta yeni bir donanma kurdu.",
         "gorsel": [
           "File:Portrait of Sultan Selim II (reigned 1566-1574) circa 1600-1610.jpg"
         ]
       }
     ],
-    "soru": "Sence bir donanmayı bir kışta yeniden kurmak mı zordu, yoksa bozgundan sağ çıkmak mı?",
+    "soru": "Sence hangisi zordu: bozgundan kurtulmak mı, yeni donanma mı?",
     "etiketler": [
       "kılıç ali paşa",
       "uluç ali",
@@ -6011,7 +6011,7 @@
       "Oku Iskalayan Sultan: Alparslan 1072 🏹"
     ],
     "kapak": "TEK HATA",
-    "kanca": "Malazgirt'te bir imparatoru esir alan sultan, yaklaşık bir yıl sonra bir esirin hançeriyle yaralandı. Alparslan'ın son günü hâlâ tartışılır. Sence o gün ne ters gitti?",
+    "kanca": "İmparatoru yenen sultan bir esirin elinde düştü. Malazgirt'ten yaklaşık bir yıl sonra Alparslan bir hançerle yaralandı. Sence o gün ne ters gitti?",
     "kanca_gorsel": [
       "-"
     ],
@@ -6224,7 +6224,7 @@
       "Tahtı İstemeyen Şehzadenin Sonu: Korkut 👑"
     ],
     "kapak": "SON MEKTUP",
-    "kanca": "Tahtı istemediğini söyleyen bir şehzade, kardeşinden kaçıp bir mağarada saklandı. Onu bulduran, kaynaklara göre bir ihbardı. Sence Korkut neden kurtulamadı?",
+    "kanca": "Tahtı istemeyen şehzade mağarada saklandı. Kardeşi Yavuz'dan kaçan Korkut'u kaynaklara göre bir ihbar ele verdi. Sence neden kurtulamadı?",
     "kanca_gorsel": [
       "File:Portraits of Selim I, in 1524 (contemporary) and 1579.jpg"
     ],

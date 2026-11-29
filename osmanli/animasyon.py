@@ -32,6 +32,12 @@ def yatay():
     return W > H
 
 
+def ust_bosluk():
+    """Dikey ekranda (Shorts) üst %20 YouTube arayüzü, altında seri yazısı ve kanca yazısı var
+    (SHORTS_KURALLARI.md): animasyonun üst yazıları buradan başlar."""
+    return int(H * 0.245)
+
+
 YIL = None   # konunun en erken yılı (build.py / uzun.py ayarlar); Pixabay yapı fotoğrafında dönem denetimi için
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONT_DIR = "/usr/share/fonts/truetype/dejavu/"
@@ -491,7 +497,7 @@ class Harita:
         return kat.filter(ImageFilter.GaussianBlur(H // 30))
 
     def _pusula(self, d):
-        cx, cy, r = (W - 150, H * 0.73, 70) if not yatay() else (W - 130, H * 0.62, 60)
+        cx, cy, r = (W - 150, H * 0.70, 70) if not yatay() else (W - 130, H * 0.62, 60)
         d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=KREM + (150,), width=3)
         for i in range(8):
             aa = i * math.pi / 4 - math.pi / 2
@@ -948,7 +954,7 @@ class Sefer:
             e_ = evre(u, zz.get("bas", 0), 0.05)
             metin = tr_buyuk(zz["yazi"])
             tw = d.textlength(metin, font=F_UST_ALT)
-            px, py = (60, 60) if yatay() else (60, 150)
+            px, py = (60, 60) if yatay() else (60, ust_bosluk())
             d.rounded_rectangle([px + 6, py + 8, px + tw + 66, py + 96], 14, fill=(0, 0, 0, 80))
             d.rounded_rectangle([px, py, px + tw + 60, py + 88], 14, fill=(22, 30, 34, 225), outline=ALTIN + (255,), width=3)
             d.text((px + 30, py + 44 - F_UST_ALT.size * 0.62 + (1 - yumusak(e_)) * 24), metin, font=F_UST_ALT,
@@ -962,7 +968,7 @@ class Sefer:
             if yatay():
                 bx0, by0 = EW - 60 - gen, 60
             else:
-                bx0, by0 = (EW - gen) / 2, 300
+                bx0, by0 = (EW - gen) / 2, ust_bosluk()
             d.rounded_rectangle([bx0 + 8, by0 + 8, bx0 + gen + 8, by0 + 288], 18, fill=(0, 0, 0, int(a * 0.3)))
             d.rounded_rectangle([bx0, by0, bx0 + gen, by0 + 280], 18, fill=(22, 30, 34, int(a * 0.82)), outline=ALTIN + (a,), width=3)
             yazi(d, (bx0 + gen / 2, by0 + 18), b.get("ust", ""), F_UST, (255, 236, 190), 6, alfa=a)
@@ -1331,7 +1337,7 @@ class Mekan:
             if yatay():
                 bx0, by0 = 70, 70
             else:
-                bx0, by0 = (W - gen) / 2, H * 0.115
+                bx0, by0 = (W - gen) / 2, ust_bosluk()
             by0 += (1 - yumusak(e2)) * 30
             d.rounded_rectangle([bx0 + 8, by0 + 8, bx0 + gen + 8, by0 + yuk + 8], 18, fill=(0, 0, 0, int(a * 0.3)))
             d.rounded_rectangle([bx0, by0, bx0 + gen, by0 + yuk], 18, fill=(22, 30, 34, int(a * 0.84)), outline=ALTIN + (a,), width=3)
@@ -1343,7 +1349,7 @@ class Mekan:
             e3 = evre(u, 0.3, 0.12)
             if e3 > 0:
                 harita, maske, R = self.madalyon
-                cx, cy = (W - R - 70, R + 70) if yatay() else (W - R - 60, H * 0.31)
+                cx, cy = (W - R - 70, R + 70) if yatay() else (W - R - 60, H * 0.44)
                 a = int(255 * e3)
                 d.ellipse([cx - R - 10 + 6, cy - R - 10 + 8, cx + R + 10 + 6, cy + R + 10 + 8], fill=(0, 0, 0, a // 3))
                 d.ellipse([cx - R - 10, cy - R - 10, cx + R + 10, cy + R + 10], fill=ALTIN + (a,))
@@ -1511,7 +1517,7 @@ class Takvim:
                     kadirga(d, x, yb, boy, 1, "osmanli", sn * 2.5 + i + sira)
         # takvim kartı
         e = evre(sn, 0.1, 0.5)
-        cy = (520 if not yatay() else 330) - 600 * (1 - zipla(e))
+        cy = (ust_bosluk() + 220 if not yatay() else 330) - 600 * (1 - zipla(e))
         x0, x1, y0, y1 = W / 2 - 290, W / 2 + 290, cy - 250, cy + 250
         d.rounded_rectangle([x0 + 10, y0 + 14, x1 + 10, y1 + 14], 30, fill=(0, 0, 0, 80))
         d.rounded_rectangle([x0, y0, x1, y1], 30, fill=(250, 244, 228), outline=MUREKKEP, width=6)
@@ -1631,7 +1637,7 @@ class Plan:
         b = sp.get("baslik")
         if b:
             a = int(255 * evre(sn, 0.1, 0.5))
-            y0 = 230 if not yatay() else 100
+            y0 = ust_bosluk() if not yatay() else 100
             d.rectangle([0, y0, W, y0 + 110], fill=(30, 24, 16, int(a * 0.6)))
             yazi(d, (W / 2, y0 + 28), tr_buyuk(b), F_UST_ALT, (255, 236, 190), 4, alfa=a)
         return img
@@ -1661,10 +1667,10 @@ class Basamak:
         b = sp.get("baslik")
         if b:
             a = int(255 * evre(sn, 0.05, 0.4))
-            yazi(d, (W / 2, 260 if not yatay() else 110), tr_buyuk(b), F_UST_ALT, ALTIN, 4, alfa=a)
+            yazi(d, (W / 2, ust_bosluk() + 10 if not yatay() else 110), tr_buyuk(b), F_UST_ALT, ALTIN, 4, alfa=a)
         ogeler = sp["ogeler"]   # alttan üste
         n = len(ogeler)
-        alt, ust = (1260, 380) if not yatay() else (800, 230)
+        alt, ust = (1300, ust_bosluk() + 130) if not yatay() else (800, 230)
         adim = (alt - ust) / max(1, n - 1) if n > 1 else 0
         for i, o in enumerate(ogeler):
             bas = 0.05 + i * (0.7 / n)

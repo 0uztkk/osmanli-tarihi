@@ -27,6 +27,12 @@ BASLANGIC = datetime.date(2026, 11, 1)    # konu sırasının ilk günü
 MAKS_SURE = 58.0                           # Shorts sınırı 60 sn; pay bırakıyoruz
 FONT_DIR = "/usr/share/fonts/truetype/dejavu/"
 ALTIN = (232, 190, 105)
+# Güvenli alan (SHORTS_KURALLARI.md): üst %20 ve alt %25 YouTube arayüzü; yazılar ortada kalır
+GUVENLI_UST, GUVENLI_ALT = int(H * 0.20), int(H * 0.75)   # 384, 1440
+SERI_Y = GUVENLI_UST + 10        # seri/kategori yazısı
+KAPAK_Y = SERI_Y + 62            # ilk karedeki kanca yazısı
+ETIKET_Y = SERI_Y + 62           # sahne etiketi (tarih/isim)
+ALTYAZI_Y = GUVENLI_ALT - 140    # altyazı plakası (alt kenarı ~1412)
 KATEGORI_ADI = {"savaslar": "SAVAŞLAR VE İSYANLAR", "saray": "SARAY VE İSTANBUL", "kisiler": "TARİHTEN PORTRELER"}
 # Numaralı seri kimliği (analiz 21.11): videonun üstünde ve başlığın sonunda "Saray Sırları #22".
 # Her kategoriden her gün bir video çıktığı için numara, konu sırasının ilk gününden bu yana geçen gün + 1.
@@ -310,7 +316,7 @@ def shorts_kapak(sahne, kategori, kapak, yol):
     kare.paste(Image.new("RGB", (W, H), (12, 8, 6)), (0, 0), bant)
     d = ImageDraw.Draw(kare)
     ust = ust_yazi(kategori)
-    d.text(((W - d.textlength(ust, font=F_KUCUK)) / 2, 150), ust, font=F_KUCUK, fill=ALTIN,
+    d.text(((W - d.textlength(ust, font=F_KUCUK)) / 2, SERI_Y), ust, font=F_KUCUK, fill=ALTIN,
            stroke_width=4, stroke_fill=(20, 14, 10))
     metin = tr_buyuk(kapak)
     boy = 170
@@ -389,9 +395,11 @@ def kutu_parcalari(metin, en_fazla=17, kelime=3):
     return sinirlar
 
 
-def altyazi_kutu(d, parca, ic, y=1400, vurgu_renk=(255, 200, 80), ekran_w=None):
+def altyazi_kutu(d, parca, ic, y=None, vurgu_renk=(255, 200, 80), ekran_w=None):
     """Kanalın kendi stili: koyu mürekkep plaka, ince altın çerçeve, krem yazı;
     o an söylenen kelime altın renge döner ve altına kısa bir altın çizgi gelir."""
+    if y is None:
+        y = ALTYAZI_Y
     kelimeler = parca.split()
     uz = [len(k) + 1 for k in kelimeler]
     hedef, n = ic * sum(uz), 0
@@ -421,7 +429,7 @@ def altyazi_kutu(d, parca, ic, y=1400, vurgu_renk=(255, 200, 80), ekran_w=None):
 def kapanis_karti(d, yazi, gecen):
     """Videonun sonunda altın çerçeveli küçük kart; yukarıdan yumuşakça iner."""
     iner = min(1.0, gecen / 0.4)
-    y = int(1150 - 40 * (1 - iner) ** 2)
+    y = int(ALTYAZI_Y - 170 - 40 * (1 - iner) ** 2)
     tw = d.textlength(yazi, font=F_ETIKET)
     x0, x1 = (W - tw) / 2 - 44, (W + tw) / 2 + 44
     d.rounded_rectangle([x0, y, x1, y + 96], 18, fill=(25, 15, 10), outline=ALTIN, width=4)
@@ -464,30 +472,34 @@ def render(sahneler, toplam, kategori, kapak, vid_yol):
         # üstte kanal bandı ve ilerleme çizgisi
         d.rectangle([0, 0, int(W * t / toplam), 8], fill=ALTIN)
         ust = ust_yazi(kategori)
-        d.text(((W - d.textlength(ust, font=F_KUCUK)) / 2, 150), ust, font=F_KUCUK, fill=ALTIN,
+        d.text(((W - d.textlength(ust, font=F_KUCUK)) / 2, SERI_Y), ust, font=F_KUCUK, fill=ALTIN,
                stroke_width=4, stroke_fill=(20, 14, 10))
 
         if s["tur"] == "kanca":
             # kapak yazısı: başlığı tekrar etmeyen en fazla 3 kelime (yt-package)
             satirlar = satirla(d, tr_buyuk(kapak), F_KAPAK, 980)[:2]
-            e = min(1.0, t / 0.35) if i == 0 else 1.0   # açılışta kapak yazısı büyükten yerine oturur
+            if s.get("anim"):   # animasyonun üst yazılarıyla karışmasın: kanca yazısının arkasına koyu bant
+                bh = len(satirlar) * (F_KAPAK.size + 12) + 40
+                bant = Image.new("RGBA", (W, bh), (12, 8, 6, 235))
+                kare.paste(bant, (0, KAPAK_Y - 20), bant)
+            e = min(1.0, t / 0.35) if i == 0 else 1.0   # açılışta kapak yazısı büyükten yerine oturur (0. karede görünür)
             if e >= 1:
-                ortala(d, satirlar, F_KAPAK, 205, (255, 236, 160), 12, 8)
+                ortala(d, satirlar, F_KAPAK, KAPAK_Y, (255, 236, 160), 12, 8)
             else:
                 en = max(d.textlength(x, font=F_KAPAK) for x in satirlar)
                 olc = min(1 + 0.35 * (1 - yumusak(e)), 1060 / max(1, en))
                 fk = font("DejaVuSerif-Bold.ttf", int(F_KAPAK.size * olc))
-                ortala(d, satirlar, fk, 205 - (fk.size - F_KAPAK.size) / 2, (255, 236, 160), 12, 8)
+                ortala(d, satirlar, fk, KAPAK_Y - (fk.size - F_KAPAK.size) / 2, (255, 236, 160), 12, 8)
         elif s["tur"] == "kapanis":
-            kapanis_karti(d, s["yazi"], t - s["bas"])
+            kapanis_karti(d, s["yazi"], t - s.get("kart_bas", s["bas"]))
         elif s.get("anim"):
             pass
         elif s.get("yazi"):
             et = tr_buyuk(s["yazi"]) if len(s["yazi"]) < 18 else s["yazi"]
             tw = d.textlength(et, font=F_ETIKET)
-            d.rounded_rectangle([(W - tw) / 2 - 30, 215, (W + tw) / 2 + 30, 215 + 78], 14,
+            d.rounded_rectangle([(W - tw) / 2 - 30, ETIKET_Y, (W + tw) / 2 + 30, ETIKET_Y + 78], 14,
                                 fill=(25, 15, 10), outline=ALTIN, width=3)
-            d.text(((W - tw) / 2, 228), et, font=F_ETIKET, fill=ALTIN)
+            d.text(((W - tw) / 2, ETIKET_Y + 13), et, font=F_ETIKET, fill=ALTIN)
 
         if s["fg"] is None and not s.get("anim"):   # görsel yoksa: ortada büyük süslü yazı
             merkez = s.get("yazi") or KATEGORI_ADI.get(kategori, "")
@@ -509,7 +521,7 @@ def render(sahneler, toplam, kategori, kapak, vid_yol):
                     break
                 if a <= min(ilerle, 0.999) < b:
                     satirlar = satirla(d, parca, F_ALT, 960)[:2]
-                    ortala(d, satirlar, F_ALT, 1420 - (len(satirlar) - 1) * 38,
+                    ortala(d, satirlar, F_ALT, ALTYAZI_Y + 20 - (len(satirlar) - 1) * 38,
                            (255, 236, 160) if s["tur"] in ("kanca", "soru", "kapanis") else (255, 255, 255))
                     break
         ff.stdin.write(kare.tobytes())
@@ -560,7 +572,9 @@ def yayinlanmis_uzunlar(bugun):
 
 def kapanis_sec(konu, kategori, seed):
     """Videonun son cümleleri: [(metin, ekran kartı)], açıklamaya giden soru ve kapanış türü.
-    Tek istek kuralı (voice.md): her videoda en fazla bir şey istenir, "sonuna kadar izle" yok."""
+    Tek istek kuralı (voice.md): her videoda en fazla bir şey istenir, "sonuna kadar izle" yok.
+    SHORTS_KURALLARI.md: seslendirmede abone/takip çağrısı yok (yalnızca ekrandaki kartta); son seslendirilen
+    cümle kısa bir sorudur ve başa dönünce ilk cümleyle birleşir (soru döngüsü). Kart, soru boyunca ekranda kalır."""
     gun = datetime.datetime.strptime(str(seed), "%Y%m%d").date()
     tur = os.environ.get("KAPANIS") or DONGU[((gun - BASLANGIC).days * 3 + KATEGORI_KAYMA.get(kategori, 0)) % len(DONGU)]
     soru = konu["soru"]
@@ -569,8 +583,9 @@ def kapanis_sec(konu, kategori, seed):
     if konu.get("devam"):   # iki bölümlük hikâyenin 1. bölümü: tek istek, takip etmek için gerçek bir sebep
         sonraki = konu_sec(kategori, int((gun + datetime.timedelta(days=1)).strftime("%Y%m%d")))
         if sonraki["id"] == konu["devam"]:
-            m = "Hikâyenin devamı yarın aynı saatte. Kaçırmamak için takip et."
-            return [(m, f"DEVAMI YARIN {SAAT.get(kategori, '')}")], soru + "\n\nHikâyenin devamı yarın aynı saatte.", "devam"
+            kart = f"DEVAMI YARIN {SAAT.get(kategori, '')} · TAKİP ET"
+            return [("Hikâyenin devamı yarın aynı saatte.", kart), (soru, kart)], \
+                soru + "\n\nHikâyenin devamı yarın aynı saatte.", "devam"
     if tur == "puan" and not kaotik:
         tur = "bildin"
     if tur == "uzun":
@@ -585,27 +600,26 @@ def kapanis_sec(konu, kategori, seed):
         if sonraki["id"] == konu["id"]:
             return [(soru, None)], soru, "duz"
         ad = emojisiz(baslik_sec(seed + 1, sonraki)).rstrip(" ?!.")
-        return [(soru, None), (f"Yarın aynı saatte: {ad}.", f"YARIN {SAAT.get(kategori, '')}")], \
-            soru + f"\n\nYarın aynı saatte: {ad}", tur
-    if tur == "bildin":
+        kart = f"YARIN {SAAT.get(kategori, '')}"
+        return [(f"Yarın aynı saatte: {ad}.", kart), (soru, kart)], soru + f"\n\nYarın aynı saatte: {ad}", tur
+    if tur == "bildin":   # kısa soru tek başına; ayrıntı kartta ve açıklamada
         if konu.get("tur") == "az-bilinen":
-            m = "Bunu daha önce duymuş muydun? Biliyorsan biliyordum, ilk kez duyduysan yeni öğrendim yaz."
+            m, ac = "Bunu daha önce duymuş muydun?", "Biliyorsan \"biliyordum\", ilk kez duyduysan \"yeni öğrendim\" yaz."
         else:
-            m = "Bu hikâyeyi böyle mi biliyordun? Yorumlara bir kelimeyle yaz: biliyordum ya da ilk kez duydum."
-        return [(m, "BİLİYOR MUYDUN?")], m, tur
+            m, ac = "Bu hikâyeyi böyle mi biliyordun?", "Yorumlara bir kelimeyle yaz: biliyordum ya da ilk kez duydum."
+        return [(m, "BİLİYOR MUYDUN? YORUMA YAZ")], m + " " + ac, tur
     if tur == "puan":
-        m = "Sence bu olay ne kadar kaotikti? Birden ona kadar bir puan ver, yorumlara yaz."
-        return [(m, "KAOS PUANIN: 1 – 10")], m.replace("Birden ona", "1'den 10'a"), tur
+        m = "Bu olaya birden ona kaç kaos puanı verirsin?"
+        return [(m, "KAOS PUANIN: 1 – 10")], "Sence bu olay ne kadar kaotikti? 1'den 10'a kadar bir puan ver, yorumlara yaz.", tur
     if tur == "oneri":
-        m = "Sıradaki Osmanlı hikâyesini sen seç: hangi olayı merak ediyorsan yorumlara yaz."
-        return [(m, "SIRADAKİNİ SEN SEÇ")], m, tur
+        m = "Sıradaki Osmanlı hikâyesi hangisi olsun?"
+        return [(m, "SIRADAKİNİ SEN SEÇ")], m + " Hangi olayı merak ediyorsan yorumlara yaz.", tur
     if tur == "uzun":
-        m = "Bu hikâyenin tamamını, perde arkasıyla birlikte kanaldaki uzun videoda anlattık."
-        return [(soru, None), (m, "TAMAMI UZUN VİDEODA")], soru + "\n\nHikâyenin tamamı kanaldaki uzun videoda: " + \
-            emojisiz(uzun["baslik"][0]), tur
+        kart = "TAMAMI UZUN VİDEODA"
+        return [("Hikâyenin tamamı kanaldaki uzun videoda.", kart), (soru, kart)], \
+            soru + "\n\nHikâyenin tamamı kanaldaki uzun videoda: " + emojisiz(uzun["baslik"][0]), tur
     if tur == "takip":
-        m = "Osmanlının az bilinen hikâyeleri için takipte kal."
-        return [(soru, None), (m, "TAKİPTE KAL")], soru, tur
+        return [(soru, "TAKİPTE KAL")], soru, tur
     return [(soru, None)], soru, "duz"
 
 
@@ -685,6 +699,10 @@ def main():
             sahne["bg"], sahne["fg"] = hazir[gi]
             if sahne["fg"] is None:
                 sahne["klip"] = pixabay.klip_hazirla(metin, W, H, k)
+        if tur == "kapanis":
+            onceki = sahneler[-1] if sahneler else None
+            sahne["kart_bas"] = onceki.get("kart_bas", onceki["bas"]) if onceki and onceki["tur"] == "kapanis" \
+                and onceki["yazi"] == yazi else sahne["bas"]
         sahneler.append(sahne)
     sahneler[0]["bas"] = 0.0
 

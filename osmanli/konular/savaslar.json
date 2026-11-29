@@ -4150,7 +4150,7 @@
       "Rus Çarı Esir Mi Düşecekti? ⚔️",
       "Baltacı Mehmed Paşa'nın Kararı ⚔️"
     ],
-    "kanca": "1711'de Rus çarı Petro ordusuyla kuşatılmış, esir düşmek üzereydi. Sence Baltacı neden onu bıraktı?",
+    "kanca": "Rus çarı esir düşmek üzereydi. 1711'de Prut'ta kuşatılan Petro'yu Baltacı Mehmed Paşa bıraktı. Sence neden?",
     "sahneler": [
       {
         "yazi": "1711",
@@ -4348,7 +4348,7 @@
       "Navarin 1827: Bir Donanmanın Sonu ⚔️",
       "Navarin'de Ne Oldu? ⚔️"
     ],
-    "kanca": "Savaş ilan edilmemişti ama 1827'de Osmanlı donanması tek günde batırıldı. Sence Navarin'de ilk ateşi kim açtı?",
+    "kanca": "Savaş ilan edilmemişti, donanma yine battı. 1827'de Navarin'de Osmanlı donanması tek günde yok oldu. Sence ilk ateşi kim açtı?",
     "sahneler": [
       {
         "yazi": "1827",
@@ -4584,7 +4584,7 @@
       "Bursa'nın Fethi: Yıllar Süren Sabır ⚔️",
       "Orhan Gazi ve Bursa ⚔️"
     ],
-    "kanca": "Sence Osmanlı, Bursa'yı neden yıllarca dış dünyadan kesip bekledi? 1326'da şehir sonunda Orhan Gazi'ye teslim oldu.",
+    "kanca": "Şehir yıllarca dış dünyadan kesildi. 1326'da Bursa sonunda Orhan Gazi'ye teslim oldu. Sence Osmanlı neden saldırmak yerine bekledi?",
     "sahneler": [
       {
         "yazi": "Bizans Bursası",
@@ -4980,7 +4980,7 @@
       "Anadolu'nun Kapısını Açan Savaş ⚔️"
     ],
     "kapak": "BİR GÜNDE BİTTİ",
-    "kanca": "26 Ağustos 1071'de bir Selçuklu sultanı Bizans imparatorunu savaş alanında esir aldı. Sence sultan ona ne yaptı?",
+    "kanca": "Bir imparator savaş alanında esir düştü. 26 Ağustos 1071'de Romen Diyojen, Sultan Alparslan'ın karşısına getirildi. Sence sultan ona ne yaptı?",
     "kanca_gorsel": [
       "File:Walls of Constantinople 1.jpg"
     ],
@@ -5202,7 +5202,7 @@
       "Hıttin Savaşı: Haçlıların Susuz Kaldığı Gün ⚔️"
     ],
     "kapak": "4 TEMMUZ",
-    "kanca": "4 Temmuz 1187'de bir haçlı ordusu susuzluktan yürüyemez hâle geldi. Sence Selahaddin bu orduyu nasıl yakaladı?",
+    "kanca": "Haçlı ordusu susuzluktan yürüyemez oldu. 4 Temmuz 1187'de Hattin'de Selahaddin onları kuşattı. Sence bu orduyu nasıl yakaladı?",
     "kanca_gorsel": [
       "-"
     ],
@@ -5405,7 +5405,7 @@
       "II. Murad ve Hunyadi: Kosova'da İkinci Kez ⚔️"
     ],
     "kapak": "16 YAŞINDA ŞEHZADE",
-    "kanca": "1448'de Kosova ovasında iki ordu üç gün boyunca savaştı. Sence on altı yaşındaki şehzade Mehmed orada ne öğrendi?",
+    "kanca": "İki ordu üç gün boyunca savaştı. 1448'de Kosova'da on altı yaşındaki şehzade Mehmed de oradaydı. Sence orada ne öğrendi?",
     "kanca_gorsel": [
       "File:Thuróczy krónika - Hunyadi János.jpg"
     ],
@@ -5718,7 +5718,7 @@
         }
       }
     ],
-    "soru": "Sence Sinop baskını olmasaydı İngiltere ve Fransa yine de savaşa girer miydi?",
+    "soru": "Sence Sinop olmasaydı İngiltere ve Fransa savaşa girer miydi?",
     "etiketler": [
       "sinop baskını",
       "kırım savaşı",
@@ -5736,7 +5736,7 @@
       "Kara Ahmed Paşa ve Eğri Kalesi'nin Direnişi ⚔️"
     ],
     "kapak": "SURLAR DAYANDI",
-    "kanca": "İki bin kişilik bir kale koca bir Osmanlı ordusunu durdurdu. 1552'de Eğri önünde kırk güne yakın beklendi. Sence kaleyi ne kurtardı?",
+    "kanca": "İki bin kişi koca bir orduyu durdurdu. 1552'de Eğri kalesi kırk güne yakın dayandı. Sence kaleyi ne kurtardı?",
     "kanca_gorsel": [
       "-"
     ],
@@ -5920,12 +5920,12 @@
     "id": "pelekanon-1329",
     "tur": "az-bilinen",
     "baslik": [
-      "Pelekanon 1329: Orhan Bey Bizans İmparatoruna Karşı ⚔️",
+      "Pelekanon 1329: Orhan Bey'e Karşı İmparator ⚔️",
       "Bizans İmparatoru Orhan Bey'le Savaşınca Ne Oldu? ⚔️",
       "İznik'i Kurtarmaya Gelen İmparator: Pelekanon 1329 ⚔️"
     ],
     "kapak": "BACAĞINDAN YARALI",
-    "kanca": "Bir Bizans imparatoru Orhan Bey'e karşı bizzat savaştı. 1329'da yaralanıp geri döndü. Sence onu ne durdurdu?",
+    "kanca": "Bizans imparatoru Orhan'a karşı bizzat savaştı. 1329'da Pelekanon'da yaralanıp geri döndü. Sence onu ne durdurdu?",
     "kanca_gorsel": [
       "File:Orhan Gazi - Manyal Palace Museum.jpg"
     ],
@@ -6138,14 +6138,14 @@
       "Malazgirt'ten Sonra İkinci Darbe: Miryokefalon ⚔️"
     ],
     "kapak": "DAR GEÇİT",
-    "kanca": "Bizans imparatoru Konya'ya yürürken dar bir geçitte pusuya düştü. 1176'da Kılıç Arslan ona barış önerdi. Sence neden?",
+    "kanca": "Kazanan taraf barış önerdi. 1176'da Bizans imparatoru Konya yolunda dar bir geçitte pusuya düştü. Sence Kılıç Arslan neden durdu?",
     "kanca_gorsel": [
       "File:Walls of Constantinople 1.jpg"
     ],
     "sahneler": [
       {
         "yazi": "1176",
-        "metin": "1176'da Bizans İmparatoru Birinci Manuel Komnenos, Selçuklu başkenti Konya'ya yürüdü. Ordusunun arkasında kuşatma makineleri taşıyan uzun bir kol vardı.",
+        "metin": "1176'da Bizans İmparatoru Birinci Manuel Komnenos, Selçuklu başkenti Konya'ya yürüdü. Arkasında kuşatma makineli uzun bir kol vardı.",
         "gorsel": [
           "-"
         ],
@@ -6209,7 +6209,7 @@
       },
       {
         "yazi": "Pusu",
-        "metin": "17 Eylül 1176'da ordu, Miryokefalon kalesi yakınlarında dar bir geçide girdi. Yeri tartışmalıdır. Tepelerde Kılıç Arslan'ın askerleri bekliyordu.",
+        "metin": "17 Eylül 1176'da ordu, Miryokefalon kalesi yakınlarında dar bir geçide girdi. Tepelerde Kılıç Arslan'ın askerleri bekliyordu.",
         "gorsel": [
           "-"
         ],
@@ -6348,12 +6348,12 @@
     "id": "ankara-1402-sirp-sovalyeler",
     "tur": "az-bilinen",
     "baslik": [
-      "Ankara 1402: Yıldırım'ın Yanında Savaşan Sırp Şövalyeler ⚔️",
-      "Babası Kosova'da Öldü, O Ankara'da Osmanlı İçin Savaştı ⚔️",
+      "Ankara 1402: Yıldırım'ın Sırp Şövalyeleri ⚔️",
+      "Babası Kosova'da Öldü, O Osmanlı İçin Savaştı ⚔️",
       "Stefan Lazareviç ve Ankara Savaşı 1402 ⚔️"
     ],
     "kapak": "ENİŞTESİ İÇİN",
-    "kanca": "1402'de Ankara'da Osmanlı saflarında savaşan zırhlı şövalyelerin komutanı, babası Kosova'da Osmanlılara karşı ölmüş bir prensti. Sence neden savaştı?",
+    "kanca": "Babası Kosova'da öldü, o Osmanlı için savaştı. 1402'de Ankara'da zırhlı Sırp şövalyelerinin başında Stefan Lazareviç vardı. Sence neden?",
     "kanca_gorsel": [
       "File:A miniature depicting the capture of Bayezid I.jpg"
     ],
@@ -6505,7 +6505,7 @@
         ]
       }
     ],
-    "soru": "Sence Stefan Ankara'da eniştesi için mi savaştı, yoksa kendi ülkesi için mi?",
+    "soru": "Sence Stefan eniştesi için mi savaştı, ülkesi için mi?",
     "etiketler": [
       "ankara savaşı",
       "stefan lazareviç",
@@ -6523,7 +6523,7 @@
       "Hunyadi'nin Son Zaferi: Belgrad 1456 ⚔️"
     ],
     "kapak": "PAPA'NIN EMRİ",
-    "kanca": "1456'da Papa bütün Hristiyanlara her öğle vakti çan çalınmasını emretti, birkaç hafta sonra Belgrad'dan haber geldi. Sence bu çanlar neyi anıyor?",
+    "kanca": "Kiliseler her öğle aynı sebeple çan çalar. 1456'da Papa bunu emretti; birkaç hafta sonra Belgrad'dan haber geldi. Sence ne oldu?",
     "kanca_gorsel": [
       "File:Siege of Belgrade (1456), Ottoman miniature.jpg"
     ],
@@ -6799,7 +6799,7 @@
         ]
       }
     ],
-    "soru": "Sence Rodos'u kurtaran surlar mıydı, yoksa son anda verilen bir karar mı?",
+    "soru": "Sence Rodos'u surlar mı kurtardı, son anda verilen bir karar mı?",
     "etiketler": [
       "rodos kuşatması",
       "mesih paşa",
@@ -6817,7 +6817,7 @@
       "Sırp Ordusu Edirne'ye Yürüdü ve Dönmedi ⚔️"
     ],
     "kapak": "UYUYAN ORDU",
-    "kanca": "1371'de büyük bir Sırp ordusu Edirne'ye yürüdü, ama Meriç kıyısını geçemedi. Padişah o sırada savaş alanında bile değildi. Sence bu orduyu kim durdurdu?",
+    "kanca": "Ordu Edirne'ye yürüdü, Meriç'i geçemedi. 1371'de büyük bir Sırp ordusunu padişah değil, bir uç beyi durdurdu. Sence nasıl?",
     "kanca_gorsel": [
       "File:Murad I miniature.jpg"
     ],
@@ -7023,7 +7023,7 @@
         }
       }
     ],
-    "soru": "Sence küçük bir kuvvetin büyük orduyu gece baskınıyla yenmesi şans mıydı, taktik mi?",
+    "soru": "Sence o gece baskını şans mıydı, taktik mi?",
     "etiketler": [
       "çirmen savaşı",
       "sırpsındığı",
@@ -7041,14 +7041,14 @@
       "Yavuz Neden Dulkadir Beyine Döndü? ⚔️"
     ],
     "kapak": "GÖZDAĞI",
-    "kanca": "Çaldıran'dan bir yıl sonra Yavuz bir Türkmen beyine ordu gönderdi, ama asıl mesaj Kahire'ye gidiyordu. Sence bu savaş kime gözdağıydı?",
+    "kanca": "Savaş bir beyleydi, mesaj Kahire'yeydi. Çaldıran'dan bir yıl sonra Yavuz, Dulkadir beyi Alaüddevle'ye ordu gönderdi. Sence bu savaş kime gözdağıydı?",
     "kanca_gorsel": [
       "File:Portraits of Selim I, in 1524 (contemporary) and 1579.jpg"
     ],
     "sahneler": [
       {
         "yazi": "1514",
-        "metin": "1514'teki Çaldıran seferinde Dulkadir Beyi Alaüddevle, Osmanlı ordusuna yardım etmedi. Kaynaklara göre ordunun ikmal yollarını da tehdit etti. Yavuz bunu unutmadı.",
+        "metin": "1514'teki Çaldıran seferinde Dulkadir Beyi Alaüddevle, Osmanlı ordusuna yardım etmedi. Kaynaklara göre ordunun ikmal yollarını da tehdit etti.",
         "gorsel": [
           "-"
         ],
@@ -7215,7 +7215,7 @@
       },
       {
         "yazi": "Mısır'a yol",
-        "metin": "Dulkadirliler Memlüklerin koruduğu bir beylikti. Bu savaşla iki devlet arasındaki tampon kalktı. Bir yıl sonra Osmanlı ve Memlük orduları Mercidabık'ta karşı karşıya geldi.",
+        "metin": "Dulkadirliler Memlüklerin koruduğu bir beylikti. Bir yıl sonra Osmanlı ve Memlük orduları Mercidabık'ta karşı karşıya geldi.",
         "gorsel": [
           "File:Battle of Marj Dabiq (1516) (miniature). Selīm-nāma, by Şūkrī-i Bitlisī, 1524 (National Library of Israel, Ms. Yah. Ar. 1116) Folio 209.jpg"
         ]
@@ -7239,7 +7239,7 @@
       "Jurišić Kanuni'ye Neden Teslim Olmadı? ⚔️"
     ],
     "kapak": "BİR AVUÇ ASKER",
-    "kanca": "Kanuni 1532'de dev bir orduyla Viyana yönüne yürüdü, ama küçük bir kasabanın surlarında haftalarca takıldı. Kalede yalnızca birkaç yüz savunmacı vardı. Sence ordu neden geçemedi?",
+    "kanca": "Birkaç yüz kişi dev bir orduyu durdurdu. 1532'de Kanuni Viyana yönüne yürürken küçük bir kasabanın surlarında haftalarca takıldı. Sence neden geçemedi?",
     "kanca_gorsel": [
       "File:Suleiman the Magnificent by Dell'Altissimo.jpg"
     ],
@@ -7451,7 +7451,7 @@
       "Prens Eugen Petervaradin'de Ne Yaptı? ⚔️"
     ],
     "kapak": "DÖNMEDİ",
-    "kanca": "1716'da Osmanlı ordusunun başındaki sadrazam zafer bekliyordu, ama savaş alanından sağ dönemedi ve ordu bozguna uğradı. Sence Damat Ali Paşa nerede hata yaptı?",
+    "kanca": "Sadrazam zafer bekliyordu, savaş alanından dönemedi. 1716'da Damat Ali Paşa'nın ordusu bozguna uğradı. Sence nerede hata yaptı?",
     "kanca_gorsel": [
       "File:Prinz Eugene of Savoy.PNG"
     ],
@@ -7675,7 +7675,7 @@
       "Medine Müdafaası 1916-1919 ⚔️"
     ],
     "kapak": "İKİ AY DAHA",
-    "kanca": "Osmanlı Ekim 1918'de savaşı bitiren ateşkesi imzaladı, ama Medine'deki paşa teslim olmadı. Kuşatılmış şehirde iki aydan uzun direndi. Sence neden?",
+    "kanca": "Savaş bitti, ama Medine teslim olmadı. Osmanlı Ekim 1918'de ateşkes imzaladı; kuşatılmış şehir iki aydan uzun direndi. Sence neden?",
     "kanca_gorsel": [
       "File:Medina Güterbahnhof und Werkstätten. LCCN2002714727.jpg"
     ],
@@ -7829,7 +7829,7 @@
       "İkinci Keyhüsrev Ordusunu Neden Bıraktı? ⚔️"
     ],
     "kapak": "SULTAN KAÇTI",
-    "kanca": "Selçuklu ordusu 1243'te Moğollara karşı kaynaklara göre sayıca güçlüydü, ama savaş bir günde bitti ve sultan kaçtı. Sence ne oldu?",
+    "kanca": "Güçlü ordu bir günde dağıldı. 1243'te Kösedağ'da Selçuklu ordusu kaynaklara göre sayıca güçlüydü, ama sultan kaçtı. Sence ne oldu?",
     "kanca_gorsel": [
       "File:Ertugrul Gazi sends his son Savci Bey to the Sultan Alaeddin Keykubad with the request to be allowed to populate a new area.. Miniature, Turkish, 1616. Tadj al-Tawarikh (The Crown of Chronicles).jpg"
     ],
@@ -8134,7 +8134,7 @@
       "Yetmiş Gün Dayanan Kale: Kanije 1601 ⚔️"
     ],
     "kapak": "KIŞ GELDİ",
-    "kanca": "Kalede birkaç bin asker vardı, dışarıda kat kat büyük bir ordu. Yetmiş gün sonra kaçan taraf kuşatanlar oldu ve toplarını geride bıraktılar. Sence Tiryaki Hasan Paşa ne yaptı?",
+    "kanca": "Yetmiş gün sonra kaçan taraf kuşatanlardı. Kanije'de birkaç bin asker kat kat büyük bir orduya karşıydı. Sence Tiryaki Hasan Paşa ne yaptı?",
     "kanca_gorsel": [
       "File:An Officer of the Janissaries (Costume Plate) LACMA M.85.237.50.jpg"
     ],
@@ -8343,7 +8343,7 @@
       "Sadrazamın Düştüğü Hücum: Bağdat 1638 ⚔️"
     ],
     "kapak": "14 YIL SONRA",
-    "kanca": "Bağdat on dört yıldır Safevilerdeydi ve iki kuşatma boşa gitmişti. 1638'de padişah orduyu bizzat yürüttü; son hücumda sadrazamı öldü. Sence şehir nasıl düştü?",
+    "kanca": "Padişah orduyu bizzat Bağdat'a yürüttü. Şehir on dört yıldır Safevilerdeydi; son hücumda sadrazam öldü. Sence Bağdat nasıl düştü?",
     "kanca_gorsel": [
       "File:Verovering van Bagdad door de Turken, 1638, RP-P-1896-A-19368-1955.jpg"
     ],
@@ -8564,7 +8564,7 @@
       "Savaşın Ortasında Düşen Sadrazam 1691 ⚔️"
     ],
     "kapak": "TEK KURŞUN",
-    "kanca": "Osmanlı ordusu kaynaklara göre sayıca üstündü ve savaş sürüyordu. Sonra tek bir kurşun sadrazamı yere serdi ve ordu dağıldı. Sence bir komutanın ölümü orduyu neden bu kadar sarstı?",
+    "kanca": "Tek bir kurşun savaşı bitirdi. 1691'de Slankamen'de sayıca üstün Osmanlı ordusu, sadrazam vurulunca dağıldı. Sence bir ölüm orduyu neden bu kadar sarstı?",
     "kanca_gorsel": [
       "File:An Officer of the Janissaries (Costume Plate) LACMA M.85.237.50.jpg"
     ],

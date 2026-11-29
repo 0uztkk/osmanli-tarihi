@@ -2721,7 +2721,7 @@
       "Tuğrayı Padişah Değil Nişancı Çekerdi ✒️",
       "Tuğranın İçinde Saklı Kelimeler ✒️"
     ],
-    "kanca": "Hayal et: fermanın altındaki padişah imzasını çoğu zaman padişah değil, başka bir devlet adamı çekerdi. Sence bu adam kimdi ve ne kadar güçlüydü?",
+    "kanca": "Padişahın imzasını padişah atmazdı. Fermanların altındaki tuğrayı başka bir devlet adamı çekerdi; sahtesini çekmenin cezası ölüm olabilirdi. Sence bu adam kimdi?",
     "sahneler": [
       {
         "yazi": "Tuğra",
@@ -2895,7 +2895,7 @@
       "Güneş Batarken Ay Doğar 🌙",
       "Mimar Sinan ve Mihrimah Sultan 🌙"
     ],
-    "kanca": "Rivayete göre İstanbul'un iki yakasındaki iki camide güneş batarken ay doğar. Sence Mimar Sinan bunu bilerek mi yaptı?",
+    "kanca": "Bir cami güneşi, diğeri ayı karşılar. Rivayete göre Mimar Sinan, Mihrimah Sultan için İstanbul'un iki yakasına iki cami kurdu. Sence bunu bilerek mi yaptı?",
     "sahneler": [
       {
         "yazi": "Mihrimah Sultan",
@@ -3018,7 +3018,7 @@
       "Fatih ve Venedikli Ressam 🎨",
       "Bir Padişah Portresinin Yolculuğu 🎨"
     ],
-    "kanca": "Fatih Sultan Mehmed'in en ünlü portresi bugün Londra'da duruyor. Sence 1480'de onu kim ve neden yaptı?",
+    "kanca": "Fatih'in en ünlü portresi Londra'da duruyor. Ama onu bir Osmanlı nakkaşı değil, Venedikli bir usta yaptı. Sence Fatih onu neden çağırdı?",
     "sahneler": [
       {
         "yazi": "Sanata merak",
@@ -3138,7 +3138,7 @@
       "İbrahim Müteferrika'nın Hikâyesi 📜",
       "Osmanlı'da İlk Basılan Kitap 📜"
     ],
-    "kanca": "Osmanlı'da Arap harfleriyle basılan ilk Türkçe kitap 1729'da çıktı. Sence İbrahim Müteferrika ilk olarak neden bir sözlük bastı?",
+    "kanca": "Müteferrika'nın ilk kitabı bir sözlüktü. 1729'da tarih ve şiir dururken İbrahim Müteferrika işe sözlükle başladı. Sence neden?",
     "sahneler": [
       {
         "yazi": "Lale Devri",
@@ -3261,7 +3261,7 @@
       "Büyük İstanbul Yangını 🔥",
       "Yeni Cami Bir Yangından Sonra Bitti 🔥"
     ],
-    "kanca": "1660'ta bir yangın İstanbul'un büyük bölümünü günler içinde kül etti. Sence ahşap şehir bu felaketten nasıl kalktı?",
+    "kanca": "Bir yangın İstanbul'u günlerce yaktı. 1660'ta şehrin büyük bölümü kül oldu, ama ahşap şehir yeniden ayağa kalktı. Sence nasıl?",
     "sahneler": [
       {
         "yazi": "Temmuz 1660",
@@ -3386,7 +3386,7 @@
       "Saltanat Kayığı ve Bostancıbaşının Gücü 🚣",
       "Kırk Kürekçili Saltanat Kayığı 🚣"
     ],
-    "kanca": "Hayal et: padişahın kayığını onlarca kürekçi çekiyor, dümendeki bostancıbaşı ise padişahla baş başa konuşuyor. Sence bu yakınlık ona düşman kazandırır mıydı?",
+    "kanca": "Padişahın kulağı dümendeki adamdaydı. Saltanat kayığında bostancıbaşı padişahla baş başa konuşurdu. Sence bu yakınlık ona kaç düşman kazandırdı?",
     "sahneler": [
       {
         "yazi": "Su şehri",
@@ -3611,7 +3611,7 @@
         ]
       }
     ],
-    "soru": "Sence Valide Sultan olmak bir kadına padişahtan bile fazla güç verebilir miydi?",
+    "soru": "Sence Valide Sultan padişahtan güçlü olabilir miydi?",
     "etiketler": [
       "valide sultan",
       "osmanlı törenleri",
@@ -3808,7 +3808,7 @@
       "Padişaha En Yakın Ağa 🏰"
     ],
     "kapak": "GÖRÜNMEZ GÜÇ",
-    "kanca": "Sence bir padişahın en güçlü adamı neden bir harem ağası olurdu? Darüssaade Ağası yüzyıllarca sarayın kapısını tuttu.",
+    "kanca": "Sarayın en güçlü adamı bir harem ağasıydı. Darüssaade Ağası yüzyıllarca haremin kapısını tuttu, ama gücü kapının çok ötesine uzandı. Sence nasıl?",
     "kanca_gorsel": [
       "File:Gate of Felicity Topkapi Istanbul 2007 007.jpg"
     ],
@@ -3880,7 +3880,7 @@
       "Anna Komnene ve Bizans Sarayının Mor Odası 🏛️"
     ],
     "kapak": "DOĞUŞTAN TAHT",
-    "kanca": "Sence bir Bizans şehzadesinin doğduğu oda neden tahta giden yolu belirlerdi? Bu odanın duvarları mor taşlarla kaplıydı.",
+    "kanca": "Bir oda, kimin imparator olacağını belirlerdi. Bizans sarayındaki bu odanın duvarları mor taşla kaplıydı. Sence orada doğmayan şehzade tahtı kaybeder miydi?",
     "kanca_gorsel": [
       "File:Harald Jerichau - Konstantins søjle, den egyptiske obelisk, den blå Moske og Hagia Sophia.png"
     ],
@@ -4107,7 +4107,7 @@
         ]
       }
     ],
-    "soru": "Sence bu tören bir ikram mıydı, yoksa yeniçerinin gönlünü alma yolu mu?",
+    "soru": "Sence bu tören ikram mıydı, yoksa gönül alma mı?",
     "etiketler": [
       "baklava alayı",
       "yeniçeri",
@@ -4125,7 +4125,7 @@
       "Kubadabad Çinileri ve Alaeddin Keykubad 🏛️"
     ],
     "kapak": "KARTALLI DUVARLAR",
-    "kanca": "Sence bir Selçuklu sultanı neden Konya'dan uzakta, bir göl kıyısına saray yaptırdı? Bu sarayın duvarları yıldız biçimli çinilerle kaplıydı.",
+    "kanca": "Sultan sarayını başkentten uzağa kurdu. Alaeddin Keykubad, Konya yerine Beyşehir Gölü kıyısını seçti; duvarlar yıldız çinilerle kaplandı. Sence neden?",
     "kanca_gorsel": [
       "File:Ertugrul Gazi sends his son Savci Bey to the Sultan Alaeddin Keykubad with the request to be allowed to populate a new area.. Miniature, Turkish, 1616. Tadj al-Tawarikh (The Crown of Chronicles).jpg"
     ],
@@ -4252,11 +4252,11 @@
     "tur": "az-bilinen",
     "baslik": [
       "Topkapı'da Elçi Kabulü: Kolundan Tutulan Elçiler 🏛️",
-      "Osmanlı Elçi Kabulü: Elçiler Neden Kolundan Tutulurdu? 🏛️",
+      "Elçiler Neden Kolundan Tutulurdu? 1389 🏛️",
       "Arz Odası: Sultanın Elçileri Kabul Ettiği Oda 🏰"
     ],
     "kapak": "TEK KELİME YOK",
-    "kanca": "Padişahın önüne çıkan elçiyi iki adam kollarından tutardı. Rivayete göre sebep 1389'daki bir suikastti. Sence ne olmuştu?",
+    "kanca": "Elçinin kollarını iki adam tutardı. Padişahın önüne çıkan her elçi böyle getirilirdi; rivayete göre sebep 1389'daki bir suikastti. Sence ne olmuştu?",
     "kanca_gorsel": [
       "File:Lucjan Wędrychowski - Audience of a Polish envoy before the Ottoman Sultan.jpg"
     ],
@@ -4340,7 +4340,7 @@
         }
       }
     ],
-    "soru": "Sence elçileri kolundan tutmak bir güvenlik önlemi miydi, yoksa bir güç gösterisi mi?",
+    "soru": "Sence bu bir güvenlik önlemi miydi, yoksa güç gösterisi mi?",
     "etiketler": [
       "elçi kabulü",
       "arz odası",
@@ -4358,7 +4358,7 @@
       "Bizans İmparatorunu Koruyan Baltalı Vikingler 🏰"
     ],
     "kapak": "KUZEYDEN GELDİLER",
-    "kanca": "Hayal et: Bizans imparatorunu suikastten koruyan yüzlerce muhafız, kuzeyden gelmiş baltalı Vikinglerdi. Sence imparator canını neden onlara emanet etti?",
+    "kanca": "İmparatoru Vikingler koruyordu. Bizans sarayında yüzlerce baltalı muhafız kuzeyden gelmişti. Sence imparator suikast korkusuyla canını neden onlara emanet etti?",
     "kanca_gorsel": [
       "File:Harald Jerichau - Konstantins søjle, den egyptiske obelisk, den blå Moske og Hagia Sophia.png"
     ],
@@ -4483,7 +4483,7 @@
       "1481'de Yerleşen Gelenek: Cülus Bahşişi 👑"
     ],
     "kapak": "KESE AÇILDI",
-    "kanca": "1481'de Fatih ölünce yeniçeriler İstanbul'u karıştırdı ve yeni padişahtan para istedi. Sence İkinci Bayezid bu parayı neden ödedi?",
+    "kanca": "Yeni padişah ilk iş askere para ödedi. 1481'de Fatih ölünce yeniçeriler İstanbul'u karıştırdı. Sence İkinci Bayezid bu parayı neden ödedi?",
     "kanca_gorsel": [
       "File:Konstantin Kapidagli. Jülüs ceremony (Enthronement ceremony) of Selim III. c. 1789. Topkapi Saray museum..jpg"
     ],
@@ -4508,7 +4508,7 @@
       },
       {
         "yazi": "Amasya'dan İstanbul'a",
-        "metin": "Amasya'daki Şehzade Bayezid hızla İstanbul'a geldi. Tahta çıkarken yeniçerilere bahşiş verdi. Kaynaklara göre bu bahşiş bundan sonra bir geleneğe dönüştü.",
+        "metin": "Amasya'daki Şehzade Bayezid hızla İstanbul'a geldi. Tahta çıkarken yeniçerilere bahşiş verdi.",
         "gorsel": [
           "-"
         ],
@@ -4574,7 +4574,7 @@
       },
       {
         "yazi": "Her tahtın bedeli",
-        "metin": "Artık her yeni padişah tahta çıkınca bahşiş dağıtırdı. 1566'da İkinci Selim'in tahta çıkışında da yeniçeriler bahşiş için ayaklandı.",
+        "metin": "Kaynaklara göre bu bahşiş bir geleneğe dönüştü. 1566'da İkinci Selim'in tahta çıkışında da yeniçeriler bahşiş için ayaklandı.",
         "gorsel": [
           "File:Konstantin Kapidagli. Jülüs ceremony (Enthronement ceremony) of Selim III. c. 1789. Topkapi Saray museum..jpg"
         ]
@@ -4614,7 +4614,7 @@
       "Magnaura Sarayı: Elçileri Şaşırtan Mekanik Taht 🏛️"
     ],
     "kapak": "ÜÇ KEZ EĞİLDİ",
-    "kanca": "Hayal et: 949'da bir elçi Bizans imparatorunun önünde yere kapandı, başını kaldırdığında taht havaya yükselmişti. Sence bu nasıl oldu?",
+    "kanca": "Elçi başını kaldırdığında taht havadaydı. 949'da Bizans imparatorunun önünde yere kapanan bir elçi bunu gördü. Sence nasıl oldu?",
     "kanca_gorsel": [
       "File:Harald Jerichau - Konstantins søjle, den egyptiske obelisk, den blå Moske og Hagia Sophia.png"
     ],
@@ -4755,7 +4755,7 @@
       "1554'te Halep ve Şam'dan Gelen İki Kahveci ☕"
     ],
     "kapak": "SERVETLE DÖNDÜ",
-    "kanca": "1554'te Halep'ten ve Şam'dan gelen iki adam Tahtakale'de bir dükkân açtı ve İstanbul'un alışkanlıkları değişti. Sence ne satıyorlardı?",
+    "kanca": "İki yabancı bir dükkân açtı, şehir değişti. 1554'te Halep'ten ve Şam'dan gelen iki adam Tahtakale'de yeni bir şey satmaya başladı. Sence ne?",
     "kanca_gorsel": [
       "File:Ivan Constantinovich Aivazovsky - Coffee-house by the Ortaköy Mosque in Constantinople.JPG"
     ],
@@ -4926,7 +4926,7 @@
       "İkinci Mahmud Sancak-ı Şerif'i Neden Çıkardı? 🏴"
     ],
     "kapak": "HALK TOPLANDI",
-    "kanca": "Kutsal sancak 1826'da yeniçerilere karşı açıldı ve yüzyıllık ocak birkaç günde yıkıldı. Sence İkinci Mahmud neden bu sancağı çıkardı?",
+    "kanca": "Yüzyıllık ocak birkaç günde yıkıldı. 1826'da İkinci Mahmud yeniçerilere karşı kutsal sancağı açtırdı. Sence bu sancağı neden çıkardı?",
     "kanca_gorsel": [
       "File:Mahmud II by John Young.jpg"
     ],
@@ -5025,14 +5025,14 @@
       "Thomas Dallam ve Kaybolan Saray Orgu 🎹"
     ],
     "kapak": "SAHİPSİZ MÜZİK",
-    "kanca": "1599'da Topkapı'da kimse dokunmadan bir müzik başladı ve padişah yerinden kalktı. Sence bu makine sonra neden ortadan kayboldu?",
+    "kanca": "Kimse dokunmadan müzik başladı. 1599'da Topkapı'da bir İngiliz hediyesi kendi kendine çaldı ve padişah yerinden kalktı. Sence bu makine sonra nereye gitti?",
     "kanca_gorsel": [
       "File:Unknown - Portrait of sultan Mehmed III (1595–1603) - MP 4089 - National Museum in Warsaw.jpg"
     ],
     "sahneler": [
       {
         "yazi": "Londra → İstanbul",
-        "metin": "1599'da İngiltere Kraliçesi Birinci Elizabeth, Üçüncü Mehmed'e büyük bir hediye gönderdi: saatli, kendi kendine çalan bir org. Onu kuracak kişi orgcu Thomas Dallam'dı.",
+        "metin": "1599'da Kraliçe Birinci Elizabeth, Üçüncü Mehmed'e kendi kendine çalan saatli bir org gönderdi. Onu kuracak kişi orgcu Thomas Dallam'dı.",
         "gorsel": [
           "-"
         ],
@@ -5125,7 +5125,7 @@
       },
       {
         "yazi": "Bozulan hediye",
-        "metin": "Uzun deniz yolculuğunda org nemden ve sarsıntıdan zarar gördü. Dallam sarayda haftalarca onu onardı. Bu hikâyeyi çoğunlukla onun kendi tuttuğu günlükten biliyoruz.",
+        "metin": "Uzun deniz yolculuğunda org nemden ve sarsıntıdan zarar gördü. Dallam sarayda haftalarca onu onardı. Hikâyeyi onun günlüğünden biliyoruz.",
         "gorsel": [
           "-"
         ],
@@ -5141,14 +5141,14 @@
       },
       {
         "yazi": "Eylül 1599",
-        "metin": "Sonunda org padişahın önünde kendi kendine çaldı. Dallam'ın anlattığına göre Üçüncü Mehmed çok etkilendi ve onun İstanbul'da kalmasını istedi. Dallam kabul etmedi, ülkesine döndü.",
+        "metin": "Sonunda org padişahın önünde kendi kendine çaldı. Dallam'a göre padişah onun İstanbul'da kalmasını istedi. Dallam ülkesine döndü.",
         "gorsel": [
           "File:Unknown - Portrait of sultan Mehmed III (1595–1603) - MP 4089 - National Museum in Warsaw.jpg"
         ]
       },
       {
         "yazi": "Kayıp org",
-        "metin": "Org bugüne ulaşmadı. Sonraki yıllarda İstanbul'a gelen gezginlerin aktardığına göre Birinci Ahmed onu kırdırdı. Gerçekte ne olduğu kesin bilinmiyor.",
+        "metin": "Org bugüne ulaşmadı. Gezginlere göre Birinci Ahmed onu kırdırdı. Gerçekte ne olduğu kesin bilinmiyor.",
         "gorsel": [
           "File:Privy Chamber Topkapi March 2008.JPG"
         ]
@@ -5172,7 +5172,7 @@
       "Ahizade Hüseyin Efendi'nin Sonu 1634 ⚖️"
     ],
     "kapak": "FETVA SUSTU",
-    "kanca": "Padişahlar sadrazamlarını idam ettirirdi ama şeyhülislama dokunmazdı. 1634'te Dördüncü Murad bu kuralı bozdu. Sence Ahizade Hüseyin Efendi'nin suçu neydi?",
+    "kanca": "Şeyhülislama dokunulmazdı. Ama 1634'te Dördüncü Murad onu idam ettirdi. Sence Ahizade Hüseyin Efendi'nin suçu neydi?",
     "kanca_gorsel": [
       "File:Murad IV portrait. Topkapi Palace Museum Library, H. 2148, 11b.jpg"
     ],
@@ -5228,7 +5228,7 @@
         ]
       }
     ],
-    "soru": "Sence bir padişahın şeyhülislamı idam ettirmesi gücünü artırır mı, yoksa zayıflatır mı?",
+    "soru": "Sence bu idam Dördüncü Murad'ı güçlendirdi mi?",
     "etiketler": [
       "ahizade hüseyin efendi",
       "şeyhülislam",
@@ -5246,7 +5246,7 @@
       "Kafesten Tahta Uzanan Yol: İkinci Süleyman 👑"
     ],
     "kapak": "ÖLÜM SANDI",
-    "kanca": "1687'de kapısına gelen adamlar onu tahta çıkarmak istiyordu, ama o öldürüleceğini sandı. İkinci Süleyman yaklaşık kırk yıldır kafesteydi. Sence bu korku nereden geliyordu?",
+    "kanca": "Onu tahta çıkarmaya geldiler, o ölüm sandı. 1687'de İkinci Süleyman yaklaşık kırk yıldır kafesteydi. Sence bu korku nereden geliyordu?",
     "kanca_gorsel": [
       "File:Sultan's Throne, Imperial Hall, Topkapı Palace Harem.jpg"
     ],
@@ -5319,7 +5319,7 @@
       "Kraliçeye Mektup Yazan Saray Aracısı 👑"
     ],
     "kapak": "KİMSE KORUMADI",
-    "kanca": "1600 baharında ayaklanan askerler padişahtan bir paşayı değil, bir kadını istedi. Esperanza Malchi sarayın içinde yaşamıyordu, ama Valide Sultan'ın sırlarını biliyordu. Sence onu neden hedef seçtiler?",
+    "kanca": "Askerler padişahtan bir kadını istedi. 1600 baharında hedef, Valide Sultan'ın sırlarını bilen Esperanza Malchi'ydi. Sence neden o?",
     "kanca_gorsel": [
       "File:Imperial Harem, Topkapı Palace, Istanbul.jpg"
     ],
@@ -5414,7 +5414,7 @@
       "Kafesten Tahta, Tahttan Kafese: 1618 👑"
     ],
     "kapak": "ÜÇ AY",
-    "kanca": "Tahta iki kez çıktı, ikisinde de kısa süre sonra indirildi. Birinci Mustafa'yı tahta taşıyan ne ordusuydu ne de bir zaferi. Sence onu oraya kim çıkardı?",
+    "kanca": "İki kez tahta çıktı, iki kez indirildi. Birinci Mustafa'yı oraya ne ordusu taşıdı ne de bir zafer. Sence onu tahta kim çıkardı?",
     "kanca_gorsel": [
       "File:Sultan's Throne, Imperial Hall, Topkapı Palace Harem.jpg"
     ],
@@ -5518,7 +5518,7 @@
       "Abdülmecid'i İndirmek İsteyenler 1859 👑"
     ],
     "kapak": "İHBAR",
-    "kanca": "Padişahı tahttan indirmek için gizlice toplanıyorlardı, ama aralarına aldıkları paşa onları ele verdi. Yakalandılar ve idama mahkûm edildiler. Sonra padişah beklenmedik bir karar verdi. Sence ne?",
+    "kanca": "Padişahı indirmek istediler, paşa ele verdi. 1859'da cemiyet yakalandı ve idam kararı çıktı. Ama padişah beklenmedik bir karar verdi. Sence ne?",
     "kanca_gorsel": [
       "File:Chandelier of the Crystal Staircase, Dolmabahçe Palace, Istanbul.jpg"
     ],

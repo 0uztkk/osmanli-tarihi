@@ -2,6 +2,8 @@
 
 YouTube Agent Skill (Jakeschincariol/youtube-agent-skill) şablonuna göre kanalın ses profili.
 Senaryo, başlık, açıklama ve yorum yanıtı yazan her araç ve her yazar önce bunu okur.
+Shorts için ayrıca `SHORTS_KURALLARI.md` geçerlidir (kanca, ilk 3 saniye, güvenli alan, süre, soru döngüsü);
+her yeni ya da değişen Shorts konusu `araclar/shorts_kontrol.py`'den kırmızısız geçmeden bankaya girmez.
 
 ## Kime konuşuyoruz
 Tek bir kişi: 16-35 yaş arası, telefonda Shorts kaydıran, okulda Osmanlı tarihini ezber olarak
@@ -11,7 +13,7 @@ görmüş ve sıkılmış biri. "Bunu bilmiyordum" dediği anda kalır. Tarihçi
 - Belgesel anlatıcısı ama soğuk değil. Kısa cümleler. Bir cümlede bir bilgi.
 - Şimdiki zamanı sahneye taşır gibi anlatırız: "Sabah uyanan Bizanslılar gemileri surların dibinde gördü."
 - Kanca ilk cümlede, başlığın vaadini doğrular. Kanal tanıtımı, "merhaba", "bugün sizlere" YOK.
-- Videonun sonunda tek bir soru: izleyiciyi yoruma çağırır. Abone ol çağrısı videoda yok, açıklamada var.
+- Videonun sonunda tek bir soru: izleyiciyi yoruma çağırır. Abone/takip çağrısı seslendirmede yok (ekranda kart ve açıklamada olabilir).
 
 ## Asla kullanmadığımız kelimeler
 "inanılmaz", "şok", "şok eden", "çılgın", "efsane" (rivayet anlamı dışında), "akılalmaz",
@@ -53,8 +55,16 @@ görmüş ve sıkılmış biri. "Bunu bilmiyordum" dediği anda kalır. Tarihçi
 - Seri kimliği: videonun üstünde ve başlık sonunda "Saray Sırları / Padişahlar ve Paşalar / Savaş Günlüğü #N"
   (N = konu sırasının ilk gününden bu yana gün + 1). Elle seçilen konu numara almaz.
 - İki bölümlük hikâye: 1. bölüme "devam": "<2. bölümün id'si>" yazılır ve iki konu bankada art arda durur.
-  1. bölüm tek istekle biter: "Hikâyenin devamı yarın aynı saatte. Kaçırmamak için takip et." (takip çağrısı yalnızca burada).
+  1. bölüm tek istekle biter: sesli "Hikâyenin devamı yarın aynı saatte." + kısa soru; "TAKİP ET" yalnızca ekrandaki kartta
+  (29.11.2026: SHORTS_KURALLARI.md, seslendirmede takip çağrısı yok).
 - Kanal geneli (28 gün): izlemeye devam eden %42,8, kaydırıp geçen %57,2. İlk 2 saniye en büyük kaldıraç.
 - Görsel kaynağı: Wikimedia Commons'a ek olarak The Met Open Access (yalnızca isPublicDomain). Sahne "gorsel"
   listesine "Met:<kimlik>" yazılır. Adaylar met-ara.yml ile aranır, numaralı sayfalar met-adaylar dalına gelir.
   Eserin gösterdiği olay/kişi kontrol edilir; başka bir olayın tablosu o olayın görseli olarak kullanılmaz.
+
+## 29 Kasım 2026: Shorts kuralları (SHORTS_KURALLARI.md)
+- Açık kaynak Shorts skill'lerinden derlenen kurallar eklendi: 6+ kanca/3+ tip, ilk cümle ≤8 kelime, ilk karede ≤7 kelimelik
+  kanca yazısı, güvenli alan (üst %20 / alt %25 boş), 5-8. sn dönemeç, 35-55 sn hedef (65 asla), seslendirmede takip çağrısı yok,
+  son cümle kısa soru (döngü), başlık ≤50 karakter.
+- build.py/animasyon.py: yazılar güvenli alana taşındı, kapanışta soru en sona alındı ve kart soru boyunca ekranda kalıyor.
+- Denetim: `python3 osmanli/araclar/shorts_kontrol.py --sira --kirmizi` (kırmızı = yayına girmez).
