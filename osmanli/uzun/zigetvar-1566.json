@@ -1,0 +1,859 @@
+{
+ "id": "zigetvar-1566",
+ "stil": "animasyon",
+ "baslik": [
+  "Zigetvar 1566: Kanuni'nin Ölümü Neden Gizlendi?",
+  "Kanuni'nin Son Seferi: Zigetvar'da Saklanan Ölüm",
+  "Sokullu ve Kanuni: Zigetvar Önünde Gizlenen Kırk İki Gün"
+ ],
+ "kapak": "ÇADIRDAKİ SIR",
+ "kanca": "Eylül 1566'da Kanuni Sultan Süleyman, Macaristan'da bir çadırın içinde öldü. Ama dışarıdaki ordu bunu kırk iki gün boyunca bilmedi. Sadrazam Sokullu o gece bir karar vermişti. Peki koca bir ordudan bu sır nasıl saklandı?",
+ "kanca_gorsel": [
+  "File:Grand Vizier Sokollu Mehmed Pasha (portrait) mourning the sultan’s death; Nüzhet, fol. 41a.jpg"
+ ],
+ "bolumler": [
+  {
+   "ad": "Çadırdaki ölü padişah",
+   "sahneler": [
+    {
+     "yazi": "6-7 Eylül 1566",
+     "metin": "Gece yarısı, Zigetvar Kalesi'nin önü. Bir aydır süren kuşatma bitmek üzere. Ordugâhın ortasındaki büyük çadırda, Osmanlı'nın en uzun süre tahtta kalan padişahı son nefesini veriyor. Dışarıda nöbetçiler ateşlerin başında bekliyor ve hiçbiri olanlardan haberdar değil.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "takvim",
+      "filo": false,
+      "arka": "gece",
+      "yil": "1566",
+      "aylar": [
+       "6 Eylül",
+       "7 Eylül"
+      ],
+      "cevir_bit": 0.5,
+      "rozet": "Son gece"
+     }
+    },
+    {
+     "yazi": "Sokullu",
+     "metin": "Çadırda sadrazam Sokullu Mehmed Paşa var. Kale henüz düşmedi, şehzade çok uzakta. Ordu bu haberi şimdi duyarsa kuşatma da, ordunun düzeni de dağılabilir. Üstelik sınırın öte yanında Habsburg ordusu da var. Sokullu'nun birkaç saat içinde karar vermesi gerekiyor.",
+     "gorsel": [
+      "File:Grand Vizier Sokollu Mehmed Pasha (portrait) mourning the sultan’s death; Nüzhet, fol. 41a.jpg"
+     ]
+    },
+    {
+     "yazi": "Sır",
+     "metin": "Sokullu haberi bilen birkaç kişiye susmalarını emrediyor. Kaynaklara göre padişahın yatağına hasta gibi biri yatırılıyor. Ordugâhtaki binlerce askere göre padişah yalnızca hasta. Ama böyle bir sır bir ordunun içinde ne kadar saklanabilir?",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "harita",
+      "tema": "gece",
+      "kamera": "yaklas",
+      "merkez": [
+       17.9,
+       46.0
+      ],
+      "genislik": 4.2,
+      "zoom": 1.1,
+      "odak": [
+       17.79,
+       46.05
+      ],
+      "etiketler": [
+       {
+        "ad": "Zigetvar",
+        "lon": 17.79,
+        "lat": 46.05,
+        "yan": "sag",
+        "bas": 0.05
+       }
+      ],
+      "vurgu": {
+       "lon": 17.79,
+       "lat": 46.05,
+       "bas": 0.2
+      },
+      "damga": {
+       "yazi": "Sır",
+       "lon": 17.79,
+       "lat": 46.05,
+       "bas": 0.55,
+       "tip": "muhur",
+       "dx": -380,
+       "dy": -40
+      }
+     }
+    }
+   ]
+  },
+  {
+   "ad": "Son sefere çıkan padişah",
+   "sahneler": [
+    {
+     "yazi": "1566",
+     "metin": "Bu geceye nasıl gelindi? 1566 baharında Kanuni yetmiş yaşını geçmişti ve gut hastalığı yüzünden ata zor biniyordu. Yine de bir sefere daha çıkmaya karar verdi. Kanuni, gençliğinde Belgrad'ı, Rodos'u ve Mohaç'ı görmüş bir padişahtı. Şimdi son kez Macaristan'a gidecekti.",
+     "gorsel": [
+      "File:Portrait Suleiman Magnificent.jpg"
+     ]
+    },
+    {
+     "yazi": "Yalnız padişah",
+     "metin": "Sarayda eskisi gibi kalabalık değildi. Hürrem Sultan sekiz yıl önce ölmüştü. Şehzade Mustafa ve Şehzade Bayezid de hayatta değildi. Geriye tek bir varis kalmıştı: Kütahya'daki Şehzade Selim. Osmanlı tahtının geleceği artık bu tek şehzadeye bağlıydı.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "basamak",
+      "baslik": "Kanuni'nin ailesi · 1566",
+      "ogeler": [
+       "Mustafa · 1553",
+       "Hürrem · 1558",
+       "Bayezid · 1561",
+       "Tek varis: Selim"
+      ]
+     }
+    },
+    {
+     "yazi": "29 Nisan 1566",
+     "metin": "Kaynaklara göre ordu 29 Nisan 1566'da İstanbul'dan yola çıktı. Edirne, Sofya ve Niş üzerinden haftalarca yürüyerek Tuna kıyısındaki Belgrad'a ulaştı. Padişah yolun bir kısmını at yerine arabayla gitmek zorunda kaldı. Haziran sonunda ordu Tuna'yı geçmeye hazırdı.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "sefer",
+      "tema": "parsomen",
+      "cizgi": "akan",
+      "yakinlik": 1.7,
+      "zaman": [
+       {
+        "yazi": "Mayıs 1566",
+        "bas": 0.0
+       },
+       {
+        "yazi": "Haziran 1566",
+        "bas": 0.6
+       }
+      ],
+      "rotalar": [
+       {
+        "yol": [
+         [
+          28.98,
+          41.01
+         ],
+         [
+          27.6,
+          41.4
+         ],
+         [
+          26.56,
+          41.68
+         ],
+         [
+          24.75,
+          42.15
+         ],
+         [
+          23.32,
+          42.7
+         ],
+         [
+          21.9,
+          43.32
+         ],
+         [
+          21.2,
+          44.0
+         ],
+         [
+          20.46,
+          44.82
+         ]
+        ],
+        "taraf": "osmanli",
+        "bas": 0.06,
+        "bit": 0.84,
+        "takip": true
+       }
+      ],
+      "etiketler": [
+       {
+        "ad": "İstanbul",
+        "lon": 28.98,
+        "lat": 41.01
+       },
+       {
+        "ad": "Edirne",
+        "lon": 26.56,
+        "lat": 41.68
+       },
+       {
+        "ad": "Sofya",
+        "lon": 23.32,
+        "lat": 42.7
+       },
+       {
+        "ad": "Niş",
+        "lon": 21.9,
+        "lat": 43.32,
+        "yan": "sol"
+       },
+       {
+        "ad": "Belgrad",
+        "lon": 20.46,
+        "lat": 44.82
+       }
+      ],
+      "son": "genel"
+     }
+    }
+   ]
+  },
+  {
+   "ad": "Hedef neden değişti?",
+   "sahneler": [
+    {
+     "yazi": "Zemun",
+     "metin": "Belgrad'ın karşısındaki Zemun'da Kanuni, Osmanlı'ya bağlı Erdel'in genç hükümdarı Yanoş Sigismund'u kabul etti. Asıl rakip ise Viyana'daki Habsburg imparatoru Maksimilyan'dı. Macaristan'ın büyük kısmı için iki imparatorluk yıllardır savaşıyordu.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "taraflar",
+      "taraflar": [
+       {
+        "ad": "Kanuni",
+        "desen": "hilal"
+       },
+       {
+        "ad": "Erdel",
+        "desen": "anahtar"
+       }
+      ],
+      "bant": "Macaristan için",
+      "karsi": {
+       "ad": "Habsburg",
+       "desen": "kartal"
+      },
+      "arka": {
+       "merkez": [
+        19.5,
+        46.0
+       ],
+       "genislik": 9,
+       "tema": "antika"
+      }
+     }
+    },
+    {
+     "yazi": "Eğri mi, Zigetvar mı?",
+     "metin": "Başta hedef Eğri Kalesi'ydi. Ama sınırdan gelen haberler Zigetvar'ı daha büyük tehdit gösteriyordu. Kaynaklara göre kale komutanı Zrinyi'nin bir Osmanlı birliğine yaptığı baskın da kararı etkiledi.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "harita",
+      "tema": "antika",
+      "kamera": "yaklas",
+      "cizgi": "kalin",
+      "merkez": [
+       19.2,
+       46.35
+      ],
+      "genislik": 11,
+      "zoom": 1.04,
+      "odak": [
+       19.2,
+       46.35
+      ],
+      "etiketler": [
+       {
+        "ad": "Belgrad",
+        "lon": 20.46,
+        "lat": 44.82,
+        "yan": "sag",
+        "bas": 0.05
+       },
+       {
+        "ad": "Eğri",
+        "lon": 20.38,
+        "lat": 47.9,
+        "yan": "sag",
+        "bas": 0.1
+       },
+       {
+        "ad": "Zigetvar",
+        "lon": 17.79,
+        "lat": 46.05,
+        "yan": "sol",
+        "bas": 0.45
+       }
+      ],
+      "rotalar": [
+       {
+        "yol": [
+         [
+          20.46,
+          44.82
+         ],
+         [
+          19.6,
+          45.3
+         ],
+         [
+          18.7,
+          45.75
+         ],
+         [
+          17.85,
+          46.03
+         ]
+        ],
+        "taraf": "osmanli",
+        "ikon": "yok",
+        "bas": 0.4,
+        "bit": 0.85
+       }
+      ],
+      "damga": {
+       "yazi": "Yeni hedef",
+       "lon": 17.79,
+       "lat": 46.05,
+       "bas": 0.8,
+       "tip": "murekkep",
+       "dx": 60,
+       "dy": -260
+      }
+     }
+    },
+    {
+     "yazi": "Zrinyi",
+     "metin": "Zrinyi Miklós, Hırvat asıllı bir soyluydu ve yıllardır sınırda Osmanlı'ya karşı savaşıyordu. Kaleyi teslim etmeyeceğini herkes biliyordu. Kalede kaynaklara göre birkaç bin asker vardı. Karşılarındaki ordu ise kat kat kalabalıktı.",
+     "gorsel": [
+      "File:Siege of Szigetvár 1566 B.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Bataklıktaki kale",
+   "sahneler": [
+    {
+     "yazi": "7 Ağustos 1566",
+     "metin": "Kaynaklara göre kuşatma 7 Ağustos'ta başladı. Zigetvar suyla çevrili, birbirine bağlı kalelerden oluşuyordu. Bataklık yüzünden toplar ve askerler surlara kolayca yaklaşamıyordu.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "plan",
+      "baslik": "Zigetvar · Ağustos 1566",
+      "bataklik": [
+       540,
+       560
+      ],
+      "birlikler": [
+       {
+        "xy": [
+         960,
+         540
+        ],
+        "wh": [
+         300,
+         220
+        ],
+        "taraf": "dusman",
+        "etiket": "İç kale"
+       },
+       {
+        "xy": [
+         560,
+         820
+        ],
+        "wh": [
+         320,
+         120
+        ],
+        "taraf": "dusman",
+        "etiket": "Şehir",
+        "etiket_ust": false
+       },
+       {
+        "xy": [
+         1600,
+         300
+        ],
+        "hedef": [
+         1300,
+         450
+        ],
+        "wh": [
+         260,
+         140
+        ],
+        "taraf": "osmanli",
+        "etiket": "Rumeli askeri",
+        "bas": 0.15,
+        "bit": 0.6
+       },
+       {
+        "xy": [
+         1600,
+         900
+        ],
+        "hedef": [
+         1050,
+         860
+        ],
+        "wh": [
+         300,
+         140
+        ],
+        "taraf": "osmanli",
+        "etiket": "Yeniçeriler",
+        "etiket_ust": false,
+        "bas": 0.25,
+        "bit": 0.7
+       }
+      ],
+      "toplar": [
+       {
+        "xy": [
+         1320,
+         640
+        ],
+        "bas": 0.45
+       },
+       {
+        "xy": [
+         1240,
+         760
+        ],
+        "bas": 0.55
+       }
+      ],
+      "oklar": [
+       {
+        "bas_xy": [
+         1500,
+         700
+        ],
+        "son_xy": [
+         1150,
+         600
+        ],
+        "taraf": "osmanli",
+        "bas": 0.5
+       }
+      ]
+     }
+    },
+    {
+     "yazi": "Bataklığı doldurmak",
+     "metin": "Askerler bataklığa çalı, toprak ve kütük yığarak yol açtı. Gün boyu top atışları sürdü. Dış kısımlar tek tek düştü, ama savunmacılar her seferinde daha içerideki surlara çekildi.",
+     "gorsel": [
+      "File:Siege of Szigetvár 1566 A.jpg"
+     ]
+    },
+    {
+     "yazi": "Hasta padişah",
+     "metin": "Kanuni bu sırada çadırından çok az çıkıyordu. Kuşatmayı Sokullu ve komutanlar yürütüyordu. Padişahın sağlığı her geçen gün kötüleşiyordu. Kaynaklara göre ordu onu artık neredeyse hiç görmüyordu, ama kimse bunu tuhaf bulmuyordu.",
+     "gorsel": [
+      "File:Suleiman the Magnificent by Dell'Altissimo.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Bir ay süren direniş",
+   "sahneler": [
+    {
+     "yazi": "Ağustos",
+     "metin": "Ağustos boyunca hücumlar birbirini izledi. Lağımcılar surların altını kazdı, yeniçeriler gediklere yüklendi. Her hücum iki taraf için de ağır kayıpla bitiyordu. Kale beklenenden çok daha uzun dayanıyordu ve yaz bitmek üzereydi.",
+     "gorsel": [
+      "File:An officer of the Janissaries - Dalvimart Octavien - 1804.jpg"
+     ]
+    },
+    {
+     "yazi": "5 Eylül",
+     "metin": "Kaynaklara göre 5 Eylül'de surların altına yerleştirilen bir patlayıcı büyük bir gedik açtı. Zrinyi kalan adamlarıyla en içteki kaleye çekildi. Dış surlar artık Osmanlı'nın elindeydi.",
+     "gorsel": [
+      "File:Siege of Szigetvár 1566 B.jpg"
+     ]
+    },
+    {
+     "yazi": "Son kale",
+     "metin": "Artık her şey birkaç gün meselesiydi. Ama ordugâhın ortasında, kaleden çok daha önemli bir şey bitmek üzereydi.",
+     "gorsel": [
+      "File:An Officer of the Janissaries (Costume Plate) LACMA M.85.237.50.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Padişahın son gecesi",
+   "sahneler": [
+    {
+     "yazi": "Ölüm",
+     "metin": "Kanuni Sultan Süleyman, 6'yı 7 Eylül'e bağlayan gece çadırında öldü. Kırk altı yıl tahtta kalmıştı. Osmanlı tarihinin en uzun saltanatı, kalenin düşüşünü göremeden sona erdi. Belgrad'dan Bağdat'a kadar seferlere çıkmış bir hükümdar, yatağında ve sessizce ölmüştü.",
+     "gorsel": [
+      "File:Tughra Suleiman.jpg"
+     ]
+    },
+    {
+     "yazi": "Gizli cenaze",
+     "metin": "Kaynaklara göre naaşın iç organları çıkarıldı, beden kokularla korundu ve gizlice cenaze namazı kılındı. Sonra geçici olarak çadırda saklandı. Bunu bilenler, Sokullu'nun güvendiği birkaç kişiden ibaretti.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "mekan",
+      "yer": "Zigetvar Kalesi",
+      "bina": "kale",
+      "alt": "7 Eylül 1566",
+      "lon": 17.79,
+      "lat": 46.05,
+      "arka": "gece"
+     }
+    },
+    {
+     "yazi": "Her şey olağan",
+     "metin": "Ertesi sabah ordugâhta hiçbir şey değişmemiş gibiydi. Emirler yine padişah adına çıkıyor, divan yine toplanıyordu. Sokullu herkese padişahın hasta olduğunu söylüyordu.",
+     "gorsel": [
+      "File:Grand Vizier Sokollu Mehmed Pasha (portrait) mourning the sultan’s death; Nüzhet, fol. 41a.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Zrinyi'nin son hücumu",
+   "sahneler": [
+    {
+     "yazi": "7 Eylül 1566",
+     "metin": "Aynı gün iç kale de çökmek üzereydi. Zrinyi teslim olmak yerine kalan adamlarıyla kapıyı açıp Osmanlı saflarına doğru son bir hücuma çıktı. Kaynaklara göre yanındaki askerler birkaç yüz kişiyi geçmiyordu.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "harita",
+      "tema": "kizil",
+      "kamera": "uzaklas",
+      "cizgi": "kesikli",
+      "bulut": true,
+      "merkez": [
+       17.79,
+       46.05
+      ],
+      "genislik": 1.2,
+      "zoom": 1.06,
+      "etiketler": [
+       {
+        "ad": "Zigetvar",
+        "lon": 17.79,
+        "lat": 46.05,
+        "yan": "sol",
+        "bas": 0.05
+       }
+      ],
+      "rotalar": [
+       {
+        "yol": [
+         [
+          17.79,
+          46.05
+         ],
+         [
+          17.84,
+          46.07
+         ],
+         [
+          17.9,
+          46.09
+         ]
+        ],
+        "taraf": "dusman",
+        "ikon": "yok",
+        "bas": 0.1,
+        "bit": 0.45
+       }
+      ],
+      "carpisma": {
+       "lon": 17.9,
+       "lat": 46.09,
+       "bas": 0.55
+      }
+     }
+    },
+    {
+     "yazi": "Zrinyi'nin sonu",
+     "metin": "Zrinyi bu hücumda vurularak öldü. Kaynaklara göre kaleye giren askerlerin bir kısmı, geride bırakılan barut deposunun patlamasıyla hayatını kaybetti. Bu hücum, Hırvatistan'da ve Macaristan'da yüzyıllarca anlatılacak bir hikâyeye dönüştü.",
+     "gorsel": [
+      "File:Siege of Szigetvár 1566 A.jpg"
+     ]
+    },
+    {
+     "yazi": "Zafer haberi",
+     "metin": "Zigetvar düşmüştü. Ama zafer, padişahını kaybetmiş bir ordunun zaferiydi ve bunu hâlâ çok az kişi biliyordu. Sokullu zafer haberini padişah adına bütün ülkeye duyurdu.",
+     "gorsel": [
+      "File:Janissary Recruitment in the Balkans-Suleymanname.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Kırk günden uzun sır",
+   "sahneler": [
+    {
+     "yazi": "Mektup",
+     "metin": "Sokullu, Kütahya'daki Şehzade Selim'e gizlice mektup gönderdi. Ondan hemen yola çıkmasını istedi. Ordu bu sırada bir süre kale çevresinde bekletildi. Mektup yanlış ellere düşerse her şey açığa çıkabilirdi. Bu yüzden haber, kalenin alındığı müjdesinin içine gizlendi.",
+     "gorsel": [
+      "File:Portrait of Sultan Selim II (reigned 1566-1574) circa 1600-1610.jpg"
+     ]
+    },
+    {
+     "yazi": "İki yol",
+     "metin": "Selim önce İstanbul'a gelip tahta oturdu, sonra Belgrad'a geçti. Ordu ise padişahın naaşını taşıyan kapalı arabayla ağır ağır Tuna'ya doğru yürüyordu. Arabanın içinde kimin olduğunu soran olursa, padişahın hasta olduğu söyleniyordu.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "sefer",
+      "tema": "antika",
+      "cizgi": "kesikli",
+      "yakinlik": 1.35,
+      "zaman": [
+       {
+        "yazi": "Eylül 1566",
+        "bas": 0.0
+       },
+       {
+        "yazi": "Ekim 1566",
+        "bas": 0.7
+       }
+      ],
+      "rotalar": [
+       {
+        "yol": [
+         [
+          29.98,
+          39.42
+         ],
+         [
+          29.6,
+          40.4
+         ],
+         [
+          28.98,
+          41.01
+         ],
+         [
+          26.56,
+          41.68
+         ],
+         [
+          23.32,
+          42.7
+         ],
+         [
+          21.9,
+          43.32
+         ],
+         [
+          20.6,
+          44.7
+         ]
+        ],
+        "taraf": "osmanli",
+        "bas": 0.06,
+        "bit": 0.8,
+        "takip": true
+       },
+       {
+        "yol": [
+         [
+          17.79,
+          46.05
+         ],
+         [
+          18.7,
+          45.8
+         ],
+         [
+          19.5,
+          45.4
+         ],
+         [
+          20.3,
+          44.95
+         ]
+        ],
+        "taraf": "osmanli",
+        "bas": 0.45,
+        "bit": 0.85
+       }
+      ],
+      "etiketler": [
+       {
+        "ad": "Kütahya",
+        "lon": 29.98,
+        "lat": 39.42
+       },
+       {
+        "ad": "İstanbul",
+        "lon": 28.98,
+        "lat": 41.01
+       },
+       {
+        "ad": "Zigetvar",
+        "lon": 17.79,
+        "lat": 46.05,
+        "yan": "sag"
+       },
+       {
+        "ad": "Belgrad",
+        "lon": 20.46,
+        "lat": 44.82
+       }
+      ],
+      "son": "genel"
+     }
+    },
+    {
+     "yazi": "Kara kaftan",
+     "metin": "Kaynaklara göre Selim, Belgrad yakınında cenaze alayını kara kaftanla karşıladı. Ancak o zaman ordu padişahının öldüğünü öğrendi. Kaynaklara göre sır kırk iki gün saklanmıştı.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "takvim",
+      "filo": false,
+      "arka": "safak",
+      "yil": "1566",
+      "aylar": [
+       "7 Eylül",
+       "Ekim"
+      ],
+      "cevir_bit": 0.55,
+      "rozet": "42 gün"
+     }
+    },
+    {
+     "yazi": "Bahşiş",
+     "metin": "Yas kısa sürdü. Yeniçeriler yeni padişahtan cülus bahşişi istedi ve İstanbul'a döndüklerinde huzursuzluk çıkardı. Sokullu'nun saklamaya çalıştığı tehlike buydu. Tahta çıkan her padişahın askere bahşiş dağıtması artık bir gelenek hâline gelmişti.",
+     "gorsel": [
+      "File:Galanterieen der Turken-p203-Janissary Captain in ceremonial costume-large.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Kalbi orada kaldı",
+   "sahneler": [
+    {
+     "yazi": "Süleymaniye",
+     "metin": "Kanuni'nin naaşı İstanbul'a getirildi ve Süleymaniye Camii'nin yanındaki türbe yerine gömüldü. Cenaze namazını Şeyhülislam Ebussuud Efendi kıldırdı. Böylece padişah, kendi adını taşıyan ve Mimar Sinan'ın yaptığı caminin gölgesine gömüldü.",
+     "gorsel": [
+      "File:Amédée Rosier - The Golden Horn with the Süleymaniye Mosque.jpg"
+     ]
+    },
+    {
+     "yazi": "Turbék",
+     "metin": "Rivayete göre padişahın iç organları ise çadırının kurulduğu yere gömüldü. Sonraki yıllarda oraya bir türbe ve çevresinde küçük bir kasaba kuruldu. Burası Osmanlı döneminde bir ziyaret yerine dönüştü.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "harita",
+      "tema": "parsomen",
+      "kamera": "yaklas",
+      "merkez": [
+       17.8,
+       46.06
+      ],
+      "genislik": 0.9,
+      "zoom": 1.1,
+      "odak": [
+       17.84,
+       46.07
+      ],
+      "rotalar": [
+       {
+        "yol": [
+         [
+          17.79,
+          46.05
+         ],
+         [
+          17.84,
+          46.07
+         ]
+        ],
+        "taraf": "osmanli",
+        "ikon": "yok",
+        "bas": 0.05,
+        "bit": 0.3
+       }
+      ],
+      "etiketler": [
+       {
+        "ad": "Zigetvar",
+        "lon": 17.79,
+        "lat": 46.05,
+        "yan": "sol",
+        "bas": 0.05
+       },
+       {
+        "ad": "Turbék",
+        "lon": 17.84,
+        "lat": 46.07,
+        "yan": "sag",
+        "bas": 0.3
+       }
+      ],
+      "vurgu": {
+       "lon": 17.84,
+       "lat": 46.07,
+       "bas": 0.4
+      },
+      "damga": {
+       "yazi": "Türbe",
+       "lon": 17.84,
+       "lat": 46.07,
+       "bas": 0.65,
+       "tip": "ferman",
+       "dx": 0,
+       "dy": -240
+      }
+     }
+    },
+    {
+     "yazi": "Kazılar",
+     "metin": "Türbe zamanla yıkıldı ve yeri unutuldu. 2010'larda Macar arkeologlar Turbék'te kalıntıları buldu. Kazılar bugün de sürüyor ve kasabanın sınırları yeni yeni ortaya çıkıyor.",
+     "gorsel": [
+      "-"
+     ]
+    },
+    {
+     "yazi": "Son sefer",
+     "metin": "Kanuni ömrünün büyük kısmını seferlerde geçirdi ve son nefesini de bir kuşatmada verdi. Ama onu tarihe geçiren son anlarından biri, ölümünün saklandığı o kırk iki gündü.",
+     "gorsel": [
+      "File:Sueleymaniye painting by Osman.jpg"
+     ]
+    }
+   ]
+  }
+ ],
+ "soru": "Sence Sokullu bu ölümü saklamasaydı ordu dağılır mıydı? Yorumlarda yaz.",
+ "etiketler": [
+  "zigetvar",
+  "kanuni sultan süleyman",
+  "sokullu mehmed paşa",
+  "1566",
+  "zrinyi miklós",
+  "ikinci selim",
+  "turbék",
+  "osmanlı tarihi belgesel",
+  "osmanlı padişahları"
+ ]
+}

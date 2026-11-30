@@ -5660,5 +5660,362 @@
       "gizli cemiyet"
     ],
     "stil": "animasyon"
+  },
+  {
+    "id": "fatih-divan-kafes",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Fatih Divanı Neden Bıraktı? Köylünün Sorusu 👑",
+      "Fatih ve Divandaki Köylü: Hanginiz? 👑",
+      "Topkapı'daki Kafesli Pencere ve Fatih 👑"
+    ],
+    "kapak": "KİM PADİŞAH?",
+    "kanca": "Divandaki köylü padişahı tanıyamadı. Rivayete göre Fatih'e bakıp sordu: Hanginiz padişah? Ama bu soru bir geleneğin sonu oldu. Sence neden?",
+    "kanca_gorsel": [
+      "File:Vue de la Seconde Cour intérieur du Sérail - Melling Antoine Ignace - 1819.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Divan-ı Hümayun",
+        "metin": "İlk padişahlar devletin işlerini konuşan divana kendileri başkanlık ederdi. Halk da derdini oraya gelip doğrudan anlatabilirdi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "basamak",
+          "baslik": "Divan-ı Hümayun",
+          "ogeler": [
+            "Kâtipler",
+            "Defterdarlar",
+            "Kazaskerler",
+            "Vezirler",
+            "Padişah"
+          ]
+        }
+      },
+      {
+        "yazi": "Hanginiz?",
+        "metin": "Rivayete göre bir gün divana bir köylü girdi. Vezirlerin arasında padişahı seçemedi ve yüksek sesle sordu: Hanginiz padişah?",
+        "gorsel": [
+          "File:Vue de la Seconde Cour intérieur du Sérail - Melling Antoine Ignace - 1819.jpg"
+        ]
+      },
+      {
+        "yazi": "Kafesin ardında",
+        "metin": "Kaynaklara göre Fatih bundan sonra divanın başkanlığını sadrazama bıraktı. Padişah artık toplantılara oturmayacaktı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "mekan",
+          "yer": "Topkapı Sarayı",
+          "alt": "Kubbealtı",
+          "lon": 28.983,
+          "lat": 41.0115,
+          "arka": "safak"
+        }
+      },
+      {
+        "yazi": "Pencere",
+        "metin": "Sonra divan odasının duvarına kafesli bir pencere yapıldı. Padişah dilediğinde arkasından görünmeden dinliyordu. Vezirler onun orada olup olmadığını hiç bilemiyordu.",
+        "gorsel": [
+          "File:Vue de la seconde Porte du Sérai appellée Orta-Kapousi - Choiseul-gouffier Gabriel Florent Auguste De - 1822.jpg"
+        ]
+      }
+    ],
+    "soru": "Sence o pencere varken vezirler rahat konuşabilir miydi?",
+    "etiketler": [
+      "fatih sultan mehmed",
+      "divan-ı hümayun",
+      "topkapı sarayı",
+      "kubbealtı"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "kara-ahmed-pasa-1555",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Kara Ahmed Paşa 1555: Divandan Dönemeyen Sadrazam 🏰",
+      "Kara Ahmed Paşa Neden Boğduruldu? 1555 🏰",
+      "Rüstem'in Yerine Geçen Vezirin Sonu 1555 🏰"
+    ],
+    "kapak": "İKİ YILLIK MÜHÜR",
+    "kanca": "Sadrazam divandan bir daha dönmedi. 1555'te Kara Ahmed Paşa, Kanuni'nin emriyle boğduruldu. Sence onu suçu mu bitirdi, Rüstem Paşa mı?",
+    "kanca_gorsel": [
+      "File:Suleiman the Magnificent by Dell'Altissimo.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "1553",
+        "metin": "Ama hikâye iki yıl önce başlar. Şehzade Mustafa'nın idamı orduyu öfkelendirince Kanuni sadrazam Rüstem Paşa'yı azletti. Mühür Kara Ahmed Paşa'ya geçti.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "takvim",
+          "filo": false,
+          "arka": "parsomen",
+          "yil": "1553",
+          "aylar": [
+            "Mustafa'nın idamı",
+            "Rüstem azledildi",
+            "Yeni sadrazam"
+          ],
+          "cevir_bit": 0.6,
+          "rozet": "Mühür el değiştirdi"
+        }
+      },
+      {
+        "yazi": "Mihrimah",
+        "metin": "Rüstem Paşa, Kanuni'nin kızı Mihrimah Sultan'ın kocasıydı. Kaynaklara göre Mihrimah ve Hürrem Sultan onu yeniden mühre kavuşturmak istiyordu.",
+        "gorsel": [
+          "File:İmparator Süleyman’ın Kızı Cameria (Mihrimah Sultan).jpg"
+        ]
+      },
+      {
+        "yazi": "Şikâyetler",
+        "metin": "Padişaha Kara Ahmed hakkında rüşvet şikâyetleri ulaştı. Oysa o da Yavuz'un kızı Fatma Sultan'la evliydi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "taraflar",
+          "taraflar": [
+            {
+              "ad": "Hürrem",
+              "desen": "halka"
+            },
+            {
+              "ad": "Rüstem",
+              "desen": "anahtar"
+            }
+          ],
+          "bant": "Mühür kavgası",
+          "karsi": {
+            "ad": "Kara Ahmed",
+            "desen": "hilal"
+          },
+          "arka": {
+            "merkez": [
+              28.98,
+              41.01
+            ],
+            "genislik": 2.2,
+            "tema": "gece"
+          }
+        }
+      },
+      {
+        "yazi": "Eylül 1555",
+        "metin": "Eylül 1555'te Kara Ahmed sarayda boğduruldu ve mühür yeniden Rüstem'e geçti. Asıl sebep hâlâ tartışılıyor.",
+        "gorsel": [
+          "File:Suleiman the Magnificent by Dell'Altissimo.jpg"
+        ]
+      }
+    ],
+    "soru": "Sence o mührün asıl sahibi kimdi?",
+    "etiketler": [
+      "kara ahmed paşa",
+      "rüstem paşa",
+      "kanuni sultan süleyman",
+      "1555"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "cevri-kalfa-1808",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Cevri Kalfa 1808: Şehzade Mahmud'u Kurtaran Cariye 🏰",
+      "Topkapı 1808: Son Şehzadeyi Saklayan Kadın 🏰",
+      "İkinci Mahmud'un Hayatını Kurtaran Cariye 🏰"
+    ],
+    "kapak": "BİR AVUÇ KÜL",
+    "kanca": "Bir avuç kül padişahı kurtardı. 1808'de katiller son şehzade Mahmud'u arıyordu. Ama önlerine bir cariye çıktı. Sence ne yaptı?",
+    "kanca_gorsel": [
+      "File:Walls of the Topkapı Palace Harem, Istanbul.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "28 Temmuz 1808",
+        "metin": "Alemdar Mustafa Paşa, tahttan indirilen Üçüncü Selim'i geri getirmek için saraya yürüdü. Dördüncü Mustafa tahtını korumak için iki şehzadenin de öldürülmesini emretti.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "mekan",
+          "yer": "Topkapı Sarayı",
+          "alt": "28 Temmuz 1808",
+          "lon": 28.983,
+          "lat": 41.0115,
+          "arka": "gunbatimi"
+        }
+      },
+      {
+        "yazi": "Selim",
+        "metin": "Üçüncü Selim yakalanıp öldürüldü. Sıra tahtın son erkek varisi Şehzade Mahmud'daydı.",
+        "gorsel": [
+          "File:Head of Selim III thrown in front of Mustafa Bayraktar, 1813.jpg"
+        ]
+      },
+      {
+        "yazi": "Kül",
+        "metin": "Kaynaklara göre Mahmud'u arayanların önüne Cevri Kalfa çıktı ve yüzlerine kül attı. O kargaşada Mahmud damlara çıkıp saklandı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "plan",
+          "birlikler": [
+            {
+              "xy": [
+                540,
+                520
+              ],
+              "hedef": [
+                540,
+                780
+              ],
+              "wh": [
+                360,
+                120
+              ],
+              "taraf": "dusman",
+              "etiket": "Katiller",
+              "bas": 0.05,
+              "bit": 0.4
+            },
+            {
+              "xy": [
+                540,
+                960
+              ],
+              "wh": [
+                200,
+                90
+              ],
+              "taraf": "osmanli",
+              "etiket": "Cevri Kalfa",
+              "etiket_ust": false,
+              "gor": 0.3
+            },
+            {
+              "xy": [
+                540,
+                1150
+              ],
+              "hedef": [
+                860,
+                1300
+              ],
+              "wh": [
+                150,
+                80
+              ],
+              "taraf": "osmanli",
+              "etiket": "Mahmud",
+              "etiket_ust": false,
+              "bas": 0.55,
+              "bit": 0.85
+            }
+          ],
+          "carpisma": {
+            "xy": [
+              540,
+              870
+            ],
+            "bas": 0.5
+          }
+        }
+      },
+      {
+        "yazi": "İkinci Mahmud",
+        "metin": "Alemdar'ın adamları Mahmud'u buldu ve aynı gün tahta çıkardı. İkinci Mahmud otuz bir yıl hüküm sürdü ve Cevri Kalfa adına bir okul yaptırdı.",
+        "gorsel": [
+          "File:Mahmud II by John Young.jpg"
+        ]
+      }
+    ],
+    "soru": "Sence o gün tahtı bir avuç kül mü kurtardı?",
+    "etiketler": [
+      "cevri kalfa",
+      "ikinci mahmud",
+      "alemdar mustafa paşa",
+      "1808"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "ucuncu-osman-nallar",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Üçüncü Osman: Haremde Görünmek İstemeyen Padişah 👑",
+      "Haremde Çivili Ayakkabıyla Dolaşan Padişah 👑",
+      "Üçüncü Osman 1754: Sessiz Sarayın Padişahı 👑"
+    ],
+    "kapak": "DEMİR NALLAR",
+    "kanca": "Padişah haremde demir nallarla yürürdü. Rivayete göre Üçüncü Osman, ayakkabılarına çivi çaktırmıştı. Ama neden? Sence kimden kaçıyordu?",
+    "kanca_gorsel": [
+      "File:Topkapi harem Istanbul 2013 1.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "1754",
+        "metin": "Üçüncü Osman tahta çıktığında elli yaşını geçmişti. Hayatının çoğunu sarayın kafes denen dairelerinde, dünyadan uzak geçirmişti.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "takvim",
+          "filo": false,
+          "arka": "gece",
+          "yil": "1754",
+          "aylar": [
+            "Kafes",
+            "Tahta çıkış"
+          ],
+          "cevir_bit": 0.5,
+          "rozet": "Yarım asır"
+        }
+      },
+      {
+        "yazi": "Sessizlik",
+        "metin": "Musikiden hoşlanmıyordu. Kaynaklara göre saraydaki sazendeleri dağıttı ve sarayı sessiz bir yere çevirdi.",
+        "gorsel": [
+          "File:Detail of Turkish musicians from Surname 17b.jpg"
+        ]
+      },
+      {
+        "yazi": "Nallar",
+        "metin": "Rivayete göre koridorlarda kadınlarla karşılaşmak istemiyordu. Ayakkabılarına demir çiviler çaktırdı; sesi duyan herkes kenara çekilirdi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "mekan",
+          "yer": "Topkapı Sarayı",
+          "alt": "Harem",
+          "lon": 28.983,
+          "lat": 41.0115,
+          "arka": "gece"
+        }
+      },
+      {
+        "yazi": "1757",
+        "metin": "Saltanatı yalnızca üç yıl sürdü ve bu sürede sadrazamları sık sık değiştirdi. 1757'de öldüğünde geride en çok demir nalların hikâyesi kaldı.",
+        "gorsel": [
+          "File:Sultan's Throne, Imperial Hall, Topkapı Palace Harem.jpg"
+        ]
+      }
+    ],
+    "soru": "Sence kafesteki yıllar onu nasıl değiştirdi?",
+    "etiketler": [
+      "üçüncü osman",
+      "harem",
+      "kafes",
+      "1754"
+    ],
+    "stil": "animasyon"
   }
 ]

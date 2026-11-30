@@ -8779,5 +8779,778 @@
       "1691"
     ],
     "stil": "animasyon"
+  },
+  {
+    "id": "sisak-1593",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Sisak 1593: Telli Hasan Paşa'nın Son Kuşatması ⚔️",
+      "Uzun Savaş'ı Başlatan Bozgun: Sisak 1593 ⚔️",
+      "Telli Hasan Paşa Sisak'ta Nasıl Öldü? ⚔️"
+    ],
+    "kapak": "SUYA GÖMÜLEN ORDU",
+    "kanca": "Beylerbeyi düşmandan değil, nehirden kaçamadı. 1593'te Sisak önünde Telli Hasan Paşa Kupa Nehri'ne sıkıştı. Sence bu bozgun neyi başlattı?",
+    "kanca_gorsel": [
+      "File:Battle of Mezőkeresztes 1596.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Haziran 1593",
+        "metin": "Bosna beylerbeyi Telli Hasan Paşa, Kupa ve Sava nehirlerinin birleştiği yerdeki Sisak Kalesi'ni kuşattı. Ama yardım ordusu yoldaydı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "antika",
+          "cizgi": "akan",
+          "yakinlik": 1.8,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  17.19,
+                  44.77
+                ],
+                [
+                  16.9,
+                  45.0
+                ],
+                [
+                  16.55,
+                  45.25
+                ],
+                [
+                  16.39,
+                  45.45
+                ]
+              ],
+              "taraf": "osmanli",
+              "bas": 0.05,
+              "bit": 0.6,
+              "takip": true
+            },
+            {
+              "yol": [
+                [
+                  15.98,
+                  45.81
+                ],
+                [
+                  16.15,
+                  45.66
+                ],
+                [
+                  16.3,
+                  45.53
+                ]
+              ],
+              "taraf": "dusman",
+              "bas": 0.45,
+              "bit": 0.8
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "Banja Luka",
+              "lon": 17.19,
+              "lat": 44.77
+            },
+            {
+              "ad": "Zagreb",
+              "lon": 15.98,
+              "lat": 45.81,
+              "yan": "sol"
+            },
+            {
+              "ad": "Sisak",
+              "lon": 16.37,
+              "lat": 45.48
+            }
+          ],
+          "carpisma": {
+            "lon": 16.35,
+            "lat": 45.5,
+            "bas": 0.82
+          },
+          "son": "carpisma"
+        }
+      },
+      {
+        "yazi": "22 Haziran 1593",
+        "metin": "Habsburg yardım ordusu Osmanlı birliklerine saldırdı. Askerlerin arkasında nehir, önünde düşman vardı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "plan",
+          "nehir": "Kupa",
+          "birlikler": [
+            {
+              "xy": [
+                440,
+                520
+              ],
+              "hedef": [
+                440,
+                760
+              ],
+              "wh": [
+                520,
+                140
+              ],
+              "taraf": "dusman",
+              "etiket": "Habsburglar",
+              "bas": 0.1,
+              "bit": 0.5
+            },
+            {
+              "xy": [
+                440,
+                1000
+              ],
+              "hedef": [
+                700,
+                1180
+              ],
+              "wh": [
+                480,
+                160
+              ],
+              "taraf": "osmanli",
+              "etiket": "Hasan Paşa",
+              "etiket_ust": false,
+              "bas": 0.55,
+              "bit": 0.9
+            }
+          ],
+          "oklar": [
+            {
+              "bas_xy": [
+                440,
+                620
+              ],
+              "son_xy": [
+                440,
+                900
+              ],
+              "taraf": "dusman",
+              "bas": 0.3
+            }
+          ],
+          "carpisma": {
+            "xy": [
+              440,
+              880
+            ],
+            "bas": 0.48
+          }
+        }
+      },
+      {
+        "yazi": "Kupa",
+        "metin": "Saflar bozulunca askerler nehre kaçtı. Kaynaklara göre binlercesi Kupa'da boğuldu. Telli Hasan Paşa da kurtulamayanlar arasındaydı.",
+        "gorsel": [
+          "File:Battle of Mezőkeresztes, 1596, B.jpg"
+        ]
+      },
+      {
+        "yazi": "1593-1606",
+        "metin": "İstanbul bu yenilgiyi savaş sebebi saydı ve Habsburglara savaş ilan etti. Uzun Savaş on üç yıl sürdü ve 1606'da Zitvatorok'ta bitti.",
+        "gorsel": [
+          "File:Battle of Mezőkeresztes 1596.jpg"
+        ]
+      }
+    ],
+    "soru": "Sence tek bir bozgun on üç yıllık savaşa değer miydi?",
+    "etiketler": [
+      "sisak",
+      "telli hasan paşa",
+      "uzun savaş",
+      "1593"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "raab-1664",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Raab 1664: Yenilen Sadrazamın Kazandığı Barış ⚔️",
+      "Fazıl Ahmed Paşa Raab'da Ne Kaybetti? ⚔️",
+      "Raab Nehri 1664 ve Vasvar Antlaşması ⚔️"
+    ],
+    "kapak": "ON GÜN SONRA",
+    "kanca": "Savaşı kaybetti, barışı kazandı. 1664'te Fazıl Ahmed Paşa Raab Nehri'nde yenildi. Ama on gün sonra ne oldu, biliyor musun?",
+    "kanca_gorsel": [
+      "File:Mehmed IV by John Young.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "1664",
+        "metin": "Sadrazam Köprülüzade Fazıl Ahmed Paşa bir yıl önce Uyvar Kalesi'ni almıştı. 1664 yazında ordu Kanije'den batıya, Raab Nehri'ne yürüdü.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "parsomen",
+          "cizgi": "kalin",
+          "yakinlik": 1.7,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  18.69,
+                  45.55
+                ],
+                [
+                  17.9,
+                  45.95
+                ],
+                [
+                  16.99,
+                  46.45
+                ],
+                [
+                  16.6,
+                  46.75
+                ],
+                [
+                  16.3,
+                  46.93
+                ]
+              ],
+              "taraf": "osmanli",
+              "bas": 0.05,
+              "bit": 0.75,
+              "takip": true
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "Ösek",
+              "lon": 18.69,
+              "lat": 45.55
+            },
+            {
+              "ad": "Kanije",
+              "lon": 16.99,
+              "lat": 46.45
+            },
+            {
+              "ad": "Raab",
+              "lon": 16.27,
+              "lat": 46.95,
+              "yan": "sol"
+            }
+          ],
+          "carpisma": {
+            "lon": 16.27,
+            "lat": 46.95,
+            "bas": 0.8
+          },
+          "son": "carpisma"
+        }
+      },
+      {
+        "yazi": "1 Ağustos 1664",
+        "metin": "Birlikler nehri geçti ve ilk hücumda düşmanı geri itti. Ama Montecuccoli'nin ordusu toparlanıp karşı saldırıya geçti.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "plan",
+          "nehir": "Raab",
+          "birlikler": [
+            {
+              "xy": [
+                460,
+                1200
+              ],
+              "hedef": [
+                460,
+                820
+              ],
+              "wh": [
+                460,
+                140
+              ],
+              "taraf": "osmanli",
+              "etiket": "Geçen birlikler",
+              "etiket_ust": false,
+              "bas": 0.05,
+              "bit": 0.35
+            },
+            {
+              "xy": [
+                460,
+                480
+              ],
+              "hedef": [
+                460,
+                660
+              ],
+              "wh": [
+                560,
+                140
+              ],
+              "taraf": "dusman",
+              "etiket": "Montecuccoli",
+              "bas": 0.45,
+              "bit": 0.75
+            }
+          ],
+          "oklar": [
+            {
+              "bas_xy": [
+                300,
+                560
+              ],
+              "son_xy": [
+                300,
+                900
+              ],
+              "taraf": "dusman",
+              "bas": 0.55
+            },
+            {
+              "bas_xy": [
+                640,
+                560
+              ],
+              "son_xy": [
+                640,
+                900
+              ],
+              "taraf": "dusman",
+              "bas": 0.6
+            }
+          ],
+          "carpisma": {
+            "xy": [
+              460,
+              760
+            ],
+            "bas": 0.78
+          }
+        }
+      },
+      {
+        "yazi": "Kabaran nehir",
+        "metin": "Kaynaklara göre yağmurla kabaran nehir yüzünden takviye geçemedi. Geri çekilenlerin çoğu sularda boğuldu.",
+        "gorsel": [
+          "File:Yeniçeri.jpg"
+        ]
+      },
+      {
+        "yazi": "Vasvar",
+        "metin": "Ama Habsburglar savaşı sürdürmek istemedi. On gün sonra Vasvar'da imzalanan antlaşmayla Uyvar Osmanlı'da kaldı. Sadrazam sahada kaybettiğini masada aldı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "takvim",
+          "filo": false,
+          "arka": "safak",
+          "yil": "1664",
+          "aylar": [
+            "1 Ağustos",
+            "10 Ağustos"
+          ],
+          "cevir_bit": 0.5,
+          "rozet": "Vasvar Antlaşması"
+        }
+      }
+    ],
+    "soru": "Sence Raab'ı kim kazandı: sahadakiler mi, masadakiler mi?",
+    "etiketler": [
+      "raab savaşı",
+      "köprülüzade fazıl ahmed paşa",
+      "vasvar antlaşması",
+      "1664"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "azak-1696",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Azak 1696: Deli Petro'nun Nehirden Gelen Filosu ⚔️",
+      "Azak 1696: Rusya Karadeniz'e Nasıl İndi? ⚔️",
+      "Bir Kışta Donanma Kuran Çar: Azak 1696 ⚔️"
+    ],
+    "kapak": "VORONEJ TERSANESİ",
+    "kanca": "Petro bir kışta donanma yaptırdı. 1695'te Azak önünde yenilen çar, ertesi yıl nehirden geldi. Sence kale teslim olur muydu?",
+    "kanca_gorsel": [
+      "File:Kadırga Minyatür.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "1695",
+        "metin": "Genç çar Birinci Petro, Don Nehri'nin ağzındaki Azak Kalesi'ni kuşattı. Ama kale denizden erzak alıyordu ve kuşatma başarısız oldu.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "harita",
+          "tema": "antika",
+          "kamera": "yaklas",
+          "cizgi": "akan",
+          "merkez": [
+            37.6,
+            46.0
+          ],
+          "genislik": 7,
+          "zoom": 1.08,
+          "odak": [
+            38.4,
+            46.6
+          ],
+          "etiketler": [
+            {
+              "ad": "Kefe",
+              "lon": 35.38,
+              "lat": 45.03,
+              "yan": "sol",
+              "bas": 0.05
+            },
+            {
+              "ad": "Azak",
+              "lon": 39.42,
+              "lat": 47.1,
+              "yan": "sag",
+              "bas": 0.1
+            }
+          ],
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  35.38,
+                  45.03
+                ],
+                [
+                  36.2,
+                  45.4
+                ],
+                [
+                  37.2,
+                  46.4
+                ],
+                [
+                  38.4,
+                  46.9
+                ],
+                [
+                  39.3,
+                  47.05
+                ]
+              ],
+              "taraf": "osmanli",
+              "gemi": 2,
+              "bas": 0.15,
+              "bit": 0.6
+            }
+          ],
+          "damga": {
+            "yazi": "Ayakta",
+            "lon": 39.42,
+            "lat": 47.1,
+            "bas": 0.7,
+            "tip": "muhur",
+            "dx": -200,
+            "dy": -240
+          }
+        }
+      },
+      {
+        "yazi": "Voronej",
+        "metin": "Petro pes etmedi. Kış boyunca Don kıyısındaki Voronej'de tersaneler kurdurdu ve kadırgalar yaptırdı. Baharda bu gemiler nehirden aşağı indi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "parsomen",
+          "cizgi": "kesikli",
+          "yakinlik": 1.5,
+          "merkez": [
+            40.2,
+            49.5
+          ],
+          "genislik": 15,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  39.2,
+                  51.67
+                ],
+                [
+                  40.6,
+                  50.6
+                ],
+                [
+                  41.6,
+                  49.6
+                ],
+                [
+                  41.2,
+                  48.4
+                ],
+                [
+                  40.2,
+                  47.5
+                ],
+                [
+                  39.45,
+                  47.15
+                ]
+              ],
+              "taraf": "dusman",
+              "ikon": "gemi",
+              "gemi": 3,
+              "bas": 0.05,
+              "bit": 0.85,
+              "takip": true
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "Voronej",
+              "lon": 39.2,
+              "lat": 51.67
+            },
+            {
+              "ad": "Azak",
+              "lon": 39.42,
+              "lat": 47.1,
+              "yan": "sol"
+            }
+          ],
+          "son": "genel"
+        }
+      },
+      {
+        "yazi": "Temmuz 1696",
+        "metin": "Rus gemileri kalenin deniz yolunu kesti, yardım gelemedi. Azak Temmuz 1696'da teslim oldu. On beş yıl sonra Prut Antlaşması'yla geri alındı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "takvim",
+          "filo": false,
+          "arka": "gece",
+          "yil": "1696",
+          "aylar": [
+            "Haziran",
+            "Temmuz"
+          ],
+          "cevir_bit": 0.5,
+          "rozet": "Teslim"
+        }
+      },
+      {
+        "yazi": "İlk kapı",
+        "metin": "Azak, Rusya'nın Karadeniz kıyısındaki ilk kalesi oldu. Bir kışta kurulan o filo, büyük bir donanmanın başlangıcıydı.",
+        "gorsel": [
+          "File:Kadırga Minyatür.jpg"
+        ]
+      }
+    ],
+    "soru": "Sence Azak'ı gemiler mi aldı, yoksa açlık mı?",
+    "etiketler": [
+      "azak",
+      "deli petro",
+      "voronej",
+      "1696"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "bender-1713",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Demirbaş Şarl 1713: Osmanlı'ya Kılıç Çeken Misafir ⚔️",
+      "İsveç Kralı Bender'de Neden Kuşatıldı? ⚔️",
+      "Bender 1713: İsveççeye Geçen Kalabalık ⚔️"
+    ],
+    "kapak": "EV YANIYORDU",
+    "kanca": "Misafir kral ev sahibine kılıç çekti. 1713'te Bender'de İsveç kralı Karl, evini Osmanlı askerlerine karşı savundu. Ama ev yandı. Sence neden teslim olmadı?",
+    "kanca_gorsel": [
+      "File:1711 map of the Battle of Stănileşti of the Pruth River Campaign by Nicolaes Visscher II.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "1709",
+        "metin": "Poltava'da Ruslara yenilen İsveç kralı On İkinci Karl, Osmanlı'ya sığındı. Bender'de yıllarca padişahın misafiri oldu.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "kizil",
+          "cizgi": "akan",
+          "yakinlik": 1.7,
+          "merkez": [
+            32.0,
+            48.4
+          ],
+          "genislik": 13,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  34.55,
+                  49.59
+                ],
+                [
+                  33.4,
+                  48.6
+                ],
+                [
+                  32.3,
+                  47.6
+                ],
+                [
+                  31.5,
+                  47.0
+                ],
+                [
+                  30.4,
+                  46.9
+                ],
+                [
+                  29.48,
+                  46.83
+                ]
+              ],
+              "taraf": "dusman",
+              "bas": 0.05,
+              "bit": 0.8,
+              "takip": true
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "Poltava",
+              "lon": 34.55,
+              "lat": 49.59
+            },
+            {
+              "ad": "Bender",
+              "lon": 29.48,
+              "lat": 46.83,
+              "yan": "sol"
+            }
+          ],
+          "son": "genel"
+        }
+      },
+      {
+        "yazi": "Misafir",
+        "metin": "Karl, Osmanlı'yı Rusya'yla savaşa sokmak için yıllarca uğraştı. 1711'de Prut'ta barış yapılınca da ülkesine dönmeyi reddetti.",
+        "gorsel": [
+          "File:1711 map of the Battle of Stănileşti of the Pruth River Campaign by Nicolaes Visscher II.jpg"
+        ]
+      },
+      {
+        "yazi": "Şubat 1713",
+        "metin": "İstanbul sonunda zorla gönderilmesini emretti. Osmanlı askerleri ve Kırım Tatarları evini kuşattı; Karl birkaç düzine adamla direndi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "plan",
+          "birlikler": [
+            {
+              "xy": [
+                540,
+                900
+              ],
+              "wh": [
+                220,
+                160
+              ],
+              "taraf": "dusman",
+              "etiket": "Karl'ın evi"
+            },
+            {
+              "xy": [
+                140,
+                600
+              ],
+              "hedef": [
+                330,
+                780
+              ],
+              "wh": [
+                200,
+                120
+              ],
+              "taraf": "osmanli",
+              "etiket": "Askerler",
+              "bas": 0.1,
+              "bit": 0.5
+            },
+            {
+              "xy": [
+                940,
+                1300
+              ],
+              "hedef": [
+                760,
+                1060
+              ],
+              "wh": [
+                200,
+                120
+              ],
+              "taraf": "osmanli",
+              "etiket": "Tatarlar",
+              "etiket_ust": false,
+              "bas": 0.2,
+              "bit": 0.6
+            }
+          ],
+          "oklar": [
+            {
+              "bas_xy": [
+                900,
+                560
+              ],
+              "son_xy": [
+                660,
+                820
+              ],
+              "taraf": "osmanli",
+              "bas": 0.4
+            }
+          ],
+          "carpisma": {
+            "xy": [
+              540,
+              900
+            ],
+            "bas": 0.7
+          }
+        }
+      },
+      {
+        "yazi": "Kalabalık",
+        "metin": "Ev ateşe verilince Karl yakalandı. İsveççeye o günden kalabalik, yani kargaşa kelimesi geçti. Türkler ona Demirbaş Şarl dedi.",
+        "gorsel": [
+          "File:Square of the Fountain, Adrianople.jpg"
+        ]
+      }
+    ],
+    "soru": "Sence Karl neden kaçmak yerine savaşmayı seçti?",
+    "etiketler": [
+      "demirbaş şarl",
+      "bender",
+      "on ikinci karl",
+      "1713"
+    ],
+    "stil": "animasyon"
   }
 ]

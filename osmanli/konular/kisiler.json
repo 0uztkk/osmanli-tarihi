@@ -6488,5 +6488,553 @@
       "1644"
     ],
     "stil": "animasyon"
+  },
+  {
+    "id": "hain-ahmed-pasa-1524",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Hain Ahmed Paşa 1524: Mısır'da Sultanlık Denemesi 👑",
+      "Kendini Mısır Sultanı İlan Eden Paşa 1524 👑",
+      "Ahmed Paşa Kanuni'ye Neden İsyan Etti? 👑"
+    ],
+    "kapak": "YARIM TIRAŞ",
+    "kanca": "Sultan olmak istedi, hamamda yakalandı. 1524'te Mısır valisi Ahmed Paşa kendini sultan ilan etti. Sence bu isyan neden çöktü?",
+    "kanca_gorsel": [
+      "File:Istanbul, Topkapi Palace Museum MS Hazine 1517 fol. 149r Suleiman Siege of Rhodes (1522) cropped.png"
+    ],
+    "sahneler": [
+      {
+        "yazi": "1523",
+        "metin": "Rodos kuşatmasında öne çıkan Ahmed Paşa sadrazamlığı bekliyordu. Ama Kanuni mührü İbrahim'e verdi. Kırgın paşa Mısır valiliğini istedi.",
+        "gorsel": [
+          "File:Istanbul, Topkapi Palace Museum MS Hazine 1517 fol. 149r Suleiman Siege of Rhodes (1522) cropped.png"
+        ]
+      },
+      {
+        "yazi": "Kahire",
+        "metin": "Kahire'de gücünü topladı ve 1524'te kendini sultan ilan etti. Kaynaklara göre adına hutbe okutup para bastırdı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "harita",
+          "tema": "kizil",
+          "kamera": "uzaklas",
+          "cizgi": "akan",
+          "merkez": [
+            30.0,
+            35.6
+          ],
+          "genislik": 14,
+          "zoom": 1.08,
+          "etiketler": [
+            {
+              "ad": "İstanbul",
+              "lon": 28.98,
+              "lat": 41.01,
+              "yan": "sag",
+              "bas": 0.05
+            },
+            {
+              "ad": "Kahire",
+              "lon": 31.24,
+              "lat": 30.04,
+              "yan": "sag",
+              "bas": 0.45
+            }
+          ],
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  28.98,
+                  41.0
+                ],
+                [
+                  26.4,
+                  40.1
+                ],
+                [
+                  25.6,
+                  38.4
+                ],
+                [
+                  27.2,
+                  36.4
+                ],
+                [
+                  29.6,
+                  33.0
+                ],
+                [
+                  31.0,
+                  31.5
+                ],
+                [
+                  31.24,
+                  30.1
+                ]
+              ],
+              "taraf": "osmanli",
+              "gemi": 2,
+              "bas": 0.05,
+              "bit": 0.5
+            }
+          ],
+          "damga": {
+            "yazi": "Sultan mı?",
+            "lon": 31.24,
+            "lat": 30.04,
+            "bas": 0.6,
+            "tip": "ferman",
+            "dx": 0,
+            "dy": -260
+          }
+        }
+      },
+      {
+        "yazi": "Hamam",
+        "metin": "Ama yanındakilerin bir kısmı ona ihanet etti. Rivayete göre baskın geldiğinde hamamdaydı ve sakalı yarım tıraşlı kaçtı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "taraflar",
+          "taraflar": [
+            {
+              "ad": "Ahmed Paşa",
+              "desen": "kazan"
+            }
+          ],
+          "bant": "İhanet",
+          "karsi": {
+            "ad": "Eski adamları",
+            "desen": "carpi"
+          },
+          "arka": {
+            "merkez": [
+              31.24,
+              30.04
+            ],
+            "genislik": 3,
+            "tema": "gece"
+          }
+        }
+      },
+      {
+        "yazi": "Mart 1524",
+        "metin": "Kısa süre sonra yakalanıp öldürüldü ve başı İstanbul'a gönderildi. Tarih ona Hain lakabını verdi. Kanuni de Mısır'ı düzene sokması için İbrahim Paşa'yı yolladı.",
+        "gorsel": [
+          "File:Portret van Ibrahim Bascia, RP-P-1905-4832 (cropped).jpg"
+        ]
+      }
+    ],
+    "soru": "Sence Ahmed Paşa'yı kırgınlık mı yaktı, hırs mı?",
+    "etiketler": [
+      "hain ahmed paşa",
+      "kanuni sultan süleyman",
+      "mısır",
+      "1524"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "nefi-1635",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Nef'i 1635: Hicvi Yüzünden Boğdurulan Şair ✒️",
+      "Dördüncü Murad'ın Sevdiği Şair Neden Öldü? ✒️",
+      "Nef'i ve Bayram Paşa: Bir Beytin Bedeli ✒️"
+    ],
+    "kapak": "KAZA OKLARI",
+    "kanca": "Bir şiir yüzünden boğduruldu. 1635'te Nef'i, Dördüncü Murad'ın sevdiği şairdi. Ama tek bir yasağı dinlemedi. Sence hangisini?",
+    "kanca_gorsel": [
+      "File:IV. Murat.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Nef'i",
+        "metin": "Erzurumlu Nef'i devrinin en güçlü kaside şairlerindendi. Ama asıl korkulan yanı, vezirleri alaya alan hicivleriydi.",
+        "gorsel": [
+          "File:Persian calligraphy from an Ottoman album (CBL T 439.7v).jpg"
+        ]
+      },
+      {
+        "yazi": "Kaza Okları",
+        "metin": "Hicivlerini topladığı kitabın adı Siham-ı Kaza, yani Kaza Oklarıydı. Rivayete göre Dördüncü Murad bu kitabı okurken yakınına yıldırım düştü.",
+        "gorsel": [
+          "File:IV. Murat.jpg"
+        ]
+      },
+      {
+        "yazi": "Yasak",
+        "metin": "Padişah bunu bir işaret saydı ve Nef'i'ye hiciv yazmayı yasakladı. Ama şair kendini tutamadı ve padişahın eniştesi Bayram Paşa'yı hicvetti.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "taraflar",
+          "taraflar": [
+            {
+              "ad": "Nef'i",
+              "desen": "kanat"
+            }
+          ],
+          "bant": "Hiciv",
+          "karsi": {
+            "ad": "Bayram Paşa",
+            "desen": "anahtar"
+          },
+          "arka": {
+            "merkez": [
+              28.98,
+              41.02
+            ],
+            "genislik": 1.6,
+            "tema": "antika"
+          }
+        }
+      },
+      {
+        "yazi": "1635",
+        "metin": "1635'te Nef'i boğduruldu ve cesedi denize atıldı. Kaynaklara göre onu bitiren, kendi kaleminden çıkan birkaç beyit oldu.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "takvim",
+          "filo": false,
+          "arka": "parsomen",
+          "yil": "1635",
+          "aylar": [
+            "Yasak",
+            "Son hiciv"
+          ],
+          "cevir_bit": 0.5,
+          "rozet": "Son beyit"
+        }
+      }
+    ],
+    "soru": "Sence Nef'i o beyti yazarken sonunu biliyor muydu?",
+    "etiketler": [
+      "nef'i",
+      "dördüncü murad",
+      "siham-ı kaza",
+      "1635"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "sehzade-mehmed-1543",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Şehzade Mehmed 1543: Kanuni'nin Yasını Tutan Cami 🕌",
+      "Kanuni'nin Veliahtı Şehzade Mehmed Nasıl Öldü? 👑",
+      "Şehzade Camii Kimin İçin Yapıldı? 1543 🕌"
+    ],
+    "kapak": "MANİSA'DAN HABER",
+    "kanca": "Kanuni'nin veliahtı yirmi iki yaşında öldü. 1543'te Manisa'dan gelen haber padişahı yıktı. Sence bu ölüm tahtı nasıl değiştirdi?",
+    "kanca_gorsel": [
+      "File:1853 illustration of the Şehzade Mosque in Istanbul.png"
+    ],
+    "sahneler": [
+      {
+        "yazi": "1542",
+        "metin": "Şehzade Mehmed, Kanuni ile Hürrem'in ilk oğluydu ve 1542'de Manisa sancağına gönderildi. Ama bir yıl sonra her şey değişti.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "harita",
+          "tema": "antika",
+          "kamera": "yaklas",
+          "cizgi": "kesikli",
+          "merkez": [
+            28.6,
+            39.8
+          ],
+          "genislik": 6,
+          "zoom": 1.1,
+          "odak": [
+            27.8,
+            39.0
+          ],
+          "etiketler": [
+            {
+              "ad": "İstanbul",
+              "lon": 28.98,
+              "lat": 41.01,
+              "yan": "sag",
+              "bas": 0.05
+            },
+            {
+              "ad": "Manisa",
+              "lon": 27.43,
+              "lat": 38.61,
+              "yan": "sol",
+              "bas": 0.5
+            }
+          ],
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  28.98,
+                  41.01
+                ],
+                [
+                  29.1,
+                  40.4
+                ],
+                [
+                  28.4,
+                  39.6
+                ],
+                [
+                  27.43,
+                  38.61
+                ]
+              ],
+              "taraf": "osmanli",
+              "ikon": "ordu",
+              "bas": 0.05,
+              "bit": 0.55
+            }
+          ],
+          "damga": {
+            "yazi": "Sancak",
+            "lon": 27.43,
+            "lat": 38.61,
+            "bas": 0.65,
+            "tip": "muhur",
+            "dx": 200,
+            "dy": -230
+          }
+        }
+      },
+      {
+        "yazi": "Kasım 1543",
+        "metin": "1543 sonbaharında Manisa'da hastalandı ve kısa sürede öldü. Kaynakların çoğu ölüm sebebi olarak çiçek hastalığını gösterir.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "takvim",
+          "filo": false,
+          "arka": "gece",
+          "yil": "1543",
+          "aylar": [
+            "Ekim",
+            "Kasım"
+          ],
+          "cevir_bit": 0.5,
+          "rozet": "Yirmi iki yaşında"
+        }
+      },
+      {
+        "yazi": "Yas",
+        "metin": "Kanuni oğlunun ölümüyle sarsıldı. Ona bir tarih mısrası yazdığı anlatılır: Şehzadeler güzidesi Sultan Mehmedüm.",
+        "gorsel": [
+          "File:Portrait Suleiman Magnificent.jpg"
+        ]
+      },
+      {
+        "yazi": "Şehzade Camii",
+        "metin": "Sonra Mimar Sinan'a oğlunun adına cami yaptırdı. Sinan'ın çıraklık eseri dediği Şehzade Camii hâlâ ayakta. Taht yarışı ise kardeşlerine kaldı.",
+        "gorsel": [
+          "File:1853 illustration of the Şehzade Mosque in Istanbul.png"
+        ]
+      }
+    ],
+    "soru": "Sence Mehmed yaşasaydı tahta kim çıkardı?",
+    "etiketler": [
+      "şehzade mehmed",
+      "kanuni sultan süleyman",
+      "şehzade camii",
+      "1543"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "romen-diyojen-1072",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Romen Diyojen 1072: Kör Edilen İmparator 🏛️",
+      "Malazgirt'ten Sonra Romen Diyojen'e Ne Oldu? 🏛️",
+      "Romen Diyojen: Alparslan'ın Bıraktığı İmparator 🏛️"
+    ],
+    "kapak": "DÖNÜŞ YOLU",
+    "kanca": "Sultan onu bıraktı, kendi sarayı kör etti. 1071'de Malazgirt'te esir düşen Romen Diyojen serbest kaldı. Sence onu ne bekliyordu?",
+    "kanca_gorsel": [
+      "File:Walls of Constantinople 1.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Ağustos 1071",
+        "metin": "Malazgirt'te yenilen Bizans imparatoru esir düştü. Ama Alparslan onu öldürmedi; antlaşma yapıp kısa süre sonra serbest bıraktı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "harita",
+          "tema": "gece",
+          "kamera": "uzaklas",
+          "merkez": [
+            38.5,
+            39.6
+          ],
+          "genislik": 14,
+          "zoom": 1.08,
+          "etiketler": [
+            {
+              "ad": "Malazgirt",
+              "lon": 42.53,
+              "lat": 39.14,
+              "yan": "sol",
+              "bas": 0.05
+            },
+            {
+              "ad": "İstanbul",
+              "lon": 28.98,
+              "lat": 41.01,
+              "yan": "sag",
+              "bas": 0.3
+            }
+          ],
+          "vurgu": {
+            "lon": 42.53,
+            "lat": 39.14,
+            "bas": 0.15
+          },
+          "damga": {
+            "yazi": "Serbest",
+            "lon": 42.53,
+            "lat": 39.14,
+            "bas": 0.55,
+            "tip": "murekkep",
+            "dx": -300,
+            "dy": -220
+          }
+        }
+      },
+      {
+        "yazi": "Saray darbesi",
+        "metin": "O yokken İstanbul'da Doukas ailesi genç Yedinci Mihail'i tek imparator ilan etti. Romen Diyojen artık tahtın düşmanıydı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "taraflar",
+          "taraflar": [
+            {
+              "ad": "Doukaslar",
+              "desen": "kanat"
+            },
+            {
+              "ad": "VII. Mihail",
+              "desen": "kartal"
+            }
+          ],
+          "bant": "Saray darbesi",
+          "karsi": {
+            "ad": "Romen Diyojen",
+            "desen": "bizans"
+          },
+          "arka": {
+            "merkez": [
+              29.0,
+              41.0
+            ],
+            "genislik": 6,
+            "tema": "parsomen"
+          }
+        }
+      },
+      {
+        "yazi": "1072",
+        "metin": "Ordu topladı ama yenildi. Adana'da canına dokunulmayacağı sözüyle teslim oldu ve keşiş olmaya zorlandı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "kizil",
+          "cizgi": "kesikli",
+          "yakinlik": 1.6,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  35.32,
+                  37.0
+                ],
+                [
+                  34.0,
+                  37.6
+                ],
+                [
+                  32.5,
+                  38.4
+                ],
+                [
+                  31.0,
+                  39.0
+                ],
+                [
+                  29.98,
+                  39.42
+                ],
+                [
+                  29.5,
+                  40.3
+                ],
+                [
+                  29.05,
+                  40.85
+                ]
+              ],
+              "taraf": "dusman",
+              "bas": 0.05,
+              "bit": 0.85,
+              "takip": true
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "Adana",
+              "lon": 35.32,
+              "lat": 37.0
+            },
+            {
+              "ad": "Kütahya",
+              "lon": 29.98,
+              "lat": 39.42
+            },
+            {
+              "ad": "Kınalıada",
+              "lon": 29.05,
+              "lat": 40.91,
+              "yan": "sol"
+            }
+          ],
+          "son": "genel"
+        }
+      },
+      {
+        "yazi": "Kınalıada",
+        "metin": "Ama söz tutulmadı. Kütahya yakınında gözlerine mil çekildi, yarası iltihaplandı ve Kınalıada'daki sürgünde öldü. Onu bitiren düşmanı değil, kendi sarayıydı.",
+        "gorsel": [
+          "File:Walls of Constantinople 1.jpg"
+        ]
+      }
+    ],
+    "soru": "Sence Romen Diyojen'in asıl düşmanı kimdi?",
+    "etiketler": [
+      "romen diyojen",
+      "malazgirt",
+      "bizans",
+      "1072"
+    ],
+    "stil": "animasyon"
   }
 ]
