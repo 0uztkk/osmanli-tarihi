@@ -9552,5 +9552,614 @@
       "1713"
     ],
     "stil": "animasyon"
+  },
+  {
+    "id": "sarikamis-1914",
+    "tur": "bilinen",
+    "baslik": [
+      "Sarıkamış 1914: Düşmandan Önce Kar Geldi ⚔️",
+      "Sarıkamış Harekâtı Neden Çöktü? 1914 ⚔️",
+      "Allahuekber Dağları 1914: Donan Kolordular ⚔️"
+    ],
+    "kapak": "KARDAKİ ORDU",
+    "kanca": "Bu orduyu en çok kar yendi. Aralık 1914'te Enver Paşa, Sarıkamış'ta Rusları kuşatmak istedi. Ama yol karlı dağlardan geçiyordu. Sence ne oldu?",
+    "kanca_gorsel": [
+      "-"
+    ],
+    "sahneler": [
+      {
+        "yazi": "22 Aralık 1914",
+        "metin": "Üçüncü Ordu harekete geçti. Kolordular karlı Allahuekber Dağları'nı aşıp Sarıkamış'ın arkasına çıkacaktı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "antika",
+          "cizgi": "kesikli",
+          "yakinlik": 2.0,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  41.55,
+                  39.95
+                ],
+                [
+                  41.8,
+                  40.2
+                ],
+                [
+                  42.05,
+                  40.45
+                ],
+                [
+                  42.3,
+                  40.55
+                ],
+                [
+                  42.59,
+                  40.33
+                ]
+              ],
+              "taraf": "osmanli",
+              "bas": 0.05,
+              "bit": 0.8,
+              "takip": true
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "Allahuekber",
+              "lon": 42.15,
+              "lat": 40.5,
+              "yan": "sol"
+            },
+            {
+              "ad": "Sarıkamış",
+              "lon": 42.59,
+              "lat": 40.33
+            }
+          ],
+          "carpisma": {
+            "lon": 42.59,
+            "lat": 40.33,
+            "bas": 0.85
+          },
+          "son": "carpisma"
+        }
+      },
+      {
+        "yazi": "Tipi",
+        "metin": "Ama askerlerin çoğunun kış giysisi yoktu. Tipide yollar kayboldu ve binlerce asker dağda yürürken dondu.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "harita",
+          "tema": "gece",
+          "kamera": "yaklas",
+          "bulut": true,
+          "merkez": [
+            42.3,
+            40.4
+          ],
+          "genislik": 4,
+          "zoom": 1.12,
+          "etiketler": [
+            {
+              "ad": "Allahuekber Dağları",
+              "lon": 41.95,
+              "lat": 40.8,
+              "tip": "bolge",
+              "bas": 0.1
+            },
+            {
+              "ad": "Sarıkamış",
+              "lon": 42.59,
+              "lat": 40.33,
+              "yan": "sag",
+              "bas": 0.35
+            }
+          ],
+          "vurgu": {
+            "lon": 42.15,
+            "lat": 40.55,
+            "bas": 0.2
+          }
+        }
+      },
+      {
+        "yazi": "Sarıkamış",
+        "metin": "Ulaşabilen birlikler aç ve yorgun hâlde saldırdı. Rus takviyeleri gelince kuşatmaya giden ordu kendisi kuşatıldı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "plan",
+          "birlikler": [
+            {
+              "xy": [
+                540,
+                1000
+              ],
+              "wh": [
+                240,
+                150
+              ],
+              "taraf": "dusman",
+              "etiket": "Sarıkamış",
+              "etiket_ust": false
+            },
+            {
+              "xy": [
+                200,
+                520
+              ],
+              "hedef": [
+                330,
+                820
+              ],
+              "wh": [
+                220,
+                110
+              ],
+              "taraf": "osmanli",
+              "etiket": "Kolordu",
+              "bas": 0.05,
+              "bit": 0.4
+            },
+            {
+              "xy": [
+                880,
+                520
+              ],
+              "hedef": [
+                750,
+                820
+              ],
+              "wh": [
+                220,
+                110
+              ],
+              "taraf": "osmanli",
+              "etiket": "Kolordu",
+              "bas": 0.1,
+              "bit": 0.45
+            },
+            {
+              "xy": [
+                540,
+                1420
+              ],
+              "hedef": [
+                540,
+                1290
+              ],
+              "wh": [
+                520,
+                120
+              ],
+              "taraf": "dusman",
+              "etiket": "Takviye",
+              "etiket_ust": false,
+              "bas": 0.5,
+              "bit": 0.85
+            }
+          ],
+          "oklar": [
+            {
+              "bas_xy": [
+                150,
+                1330
+              ],
+              "son_xy": [
+                250,
+                960
+              ],
+              "taraf": "dusman",
+              "bas": 0.6
+            },
+            {
+              "bas_xy": [
+                930,
+                1330
+              ],
+              "son_xy": [
+                830,
+                960
+              ],
+              "taraf": "dusman",
+              "bas": 0.65
+            }
+          ],
+          "carpisma": {
+            "xy": [
+              540,
+              850
+            ],
+            "bas": 0.4
+          }
+        }
+      },
+      {
+        "yazi": "Ocak 1915",
+        "metin": "Ocak başında Dokuzuncu Kolordu teslim oldu. Kayıp sayısı kaynaktan kaynağa değişir ama on binlerce asker dönmedi; çoğunu kurşun değil soğuk ve hastalık öldürdü.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "takvim",
+          "filo": false,
+          "arka": "gece",
+          "yil": "1914-1915",
+          "aylar": [
+            "22 Aralık",
+            "Ocak"
+          ],
+          "cevir_bit": 0.5,
+          "rozet": "Teslim"
+        }
+      }
+    ],
+    "soru": "Sence Sarıkamış'ı kaybettiren plan mıydı, kış mı?",
+    "etiketler": [
+      "sarıkamış",
+      "allahuekber dağları",
+      "enver paşa",
+      "1914"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "budin-1686",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Budin 1686: Abdurrahman Paşa'nın Son Savunması ⚔️",
+      "Budin 145 Yıl Sonra Nasıl Düştü? 1686 ⚔️",
+      "Abdurrahman Abdi Paşa: Budin'i Teslim Etmedi ⚔️"
+    ],
+    "kapak": "GEDİKTE KILIÇ",
+    "kanca": "Kuşatanlar teslim istedi, paşa kılıcını çekti. 1686'da Budin yüz kırk beş yıldır Osmanlı'daydı. Ama surda gedik açılmıştı. Sence ne oldu?",
+    "kanca_gorsel": [
+      "File:C. 1650 Ottoman Empire.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Haziran 1686",
+        "metin": "1541'den beri Osmanlı'da olan Budin'i Kutsal İttifak ordusu kuşattı. Savunma, Budin beylerbeyi Abdurrahman Abdi Paşa'daydı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "parsomen",
+          "cizgi": "akan",
+          "yakinlik": 1.7,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  16.37,
+                  48.2
+                ],
+                [
+                  17.1,
+                  48.1
+                ],
+                [
+                  17.7,
+                  47.8
+                ],
+                [
+                  18.4,
+                  47.78
+                ],
+                [
+                  18.8,
+                  47.75
+                ],
+                [
+                  19.04,
+                  47.5
+                ]
+              ],
+              "taraf": "dusman",
+              "bas": 0.05,
+              "bit": 0.78,
+              "takip": true
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "Viyana",
+              "lon": 16.37,
+              "lat": 48.2
+            },
+            {
+              "ad": "Estergon",
+              "lon": 18.74,
+              "lat": 47.79
+            },
+            {
+              "ad": "Budin",
+              "lon": 19.04,
+              "lat": 47.5,
+              "yan": "sol"
+            }
+          ],
+          "carpisma": {
+            "lon": 19.04,
+            "lat": 47.5,
+            "bas": 0.84
+          },
+          "son": "carpisma"
+        }
+      },
+      {
+        "yazi": "Barut deposu",
+        "metin": "Ama Temmuz'da kaledeki barut deposu patladı ve surlarda gedik açıldı. Paşa teslim çağrılarını yine reddetti.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "plan",
+          "nehir": "Tuna",
+          "birlikler": [
+            {
+              "xy": [
+                460,
+                900
+              ],
+              "wh": [
+                280,
+                200
+              ],
+              "taraf": "osmanli",
+              "etiket": "Budin Kalesi"
+            },
+            {
+              "xy": [
+                140,
+                560
+              ],
+              "hedef": [
+                200,
+                620
+              ],
+              "wh": [
+                200,
+                110
+              ],
+              "taraf": "dusman",
+              "etiket": "Lorraine",
+              "bas": 0.05,
+              "bit": 0.4
+            },
+            {
+              "xy": [
+                200,
+                1350
+              ],
+              "hedef": [
+                280,
+                1130
+              ],
+              "wh": [
+                220,
+                110
+              ],
+              "taraf": "dusman",
+              "etiket": "Bavyera",
+              "etiket_ust": false,
+              "bas": 0.1,
+              "bit": 0.45
+            }
+          ],
+          "toplar": [
+            {
+              "xy": [
+                180,
+                820
+              ],
+              "bas": 0.2
+            },
+            {
+              "xy": [
+                200,
+                1000
+              ],
+              "bas": 0.3
+            }
+          ],
+          "carpisma": {
+            "xy": [
+              460,
+              900
+            ],
+            "bas": 0.6
+          }
+        }
+      },
+      {
+        "yazi": "Yardım ordusu",
+        "metin": "Sadrazam Sarı Süleyman Paşa yardıma geldi ama kuşatma hattını yaramadı. Kale yalnız kaldı.",
+        "gorsel": [
+          "File:C. 1650 Ottoman Empire.jpg"
+        ]
+      },
+      {
+        "yazi": "2 Eylül 1686",
+        "metin": "Son hücum günü Abdurrahman Abdi Paşa gedikte savaşarak öldü. Budin, yüz kırk beş yıl sonra Osmanlı'dan çıktı.",
+        "gorsel": [
+          "File:Yeniçeri.jpg"
+        ]
+      }
+    ],
+    "soru": "Sence paşa teslim olsaydı Budin'de ne değişirdi?",
+    "etiketler": [
+      "budin",
+      "abdurrahman abdi paşa",
+      "budin kuşatması",
+      "1686"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "astrahan-1569",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Astrahan 1569: Sokullu'nun Yarım Kalan Kanalı ⚔️",
+      "Don-Volga Kanalı 1569: Osmanlı Neden Kazdı? ⚔️",
+      "Sokullu Hazar'a Gemi Göndermek İstedi ⚔️ 1569"
+    ],
+    "kapak": "İKİ NEHİR",
+    "kanca": "Osmanlı Don'u Volga'ya bağlamak istedi. 1569'da Sokullu, kanalla gemileri Hazar'a çıkaracaktı. Ama bir sorun vardı. Sence neydi?",
+    "kanca_gorsel": [
+      "File:Retranchement entre le Don et la Volga à Tzaritzin - btv1b55003066w (3 of 3).jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "1569",
+        "metin": "Hedef Ruslardan Astrahan'ı almak ve Hazar üzerinden yeni bir yol açmaktı. Kasım Bey'in ordusu ve Kırım hanı Devlet Giray Don boyunca yürüdü.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "kizil",
+          "cizgi": "kalin",
+          "yakinlik": 1.5,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  39.42,
+                  47.1
+                ],
+                [
+                  40.5,
+                  47.6
+                ],
+                [
+                  41.8,
+                  48.1
+                ],
+                [
+                  43.2,
+                  48.6
+                ],
+                [
+                  44.3,
+                  48.7
+                ],
+                [
+                  45.5,
+                  47.8
+                ],
+                [
+                  46.8,
+                  46.9
+                ],
+                [
+                  48.03,
+                  46.35
+                ]
+              ],
+              "taraf": "osmanli",
+              "bas": 0.05,
+              "bit": 0.8,
+              "takip": true
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "Azak",
+              "lon": 39.42,
+              "lat": 47.1
+            },
+            {
+              "ad": "Don-Volga",
+              "lon": 44.0,
+              "lat": 48.7
+            },
+            {
+              "ad": "Astrahan",
+              "lon": 48.03,
+              "lat": 46.35,
+              "yan": "sol"
+            }
+          ],
+          "son": "genel"
+        }
+      },
+      {
+        "yazi": "Kanal",
+        "metin": "Ordu iki nehrin birbirine en çok yaklaştığı yerde kazmaya başladı. Ama toprak zorluydu, kış yaklaşıyordu ve kazı kısa sürede bırakıldı.",
+        "gorsel": [
+          "File:Retranchement entre le Don et la Volga à Tzaritzin - btv1b55003066w (3 of 3).jpg"
+        ]
+      },
+      {
+        "yazi": "Astrahan",
+        "metin": "Astrahan önüne gelen ordu kaleyi alamadı. Kaynaklara göre Kırım hanı, bölgede Osmanlı'nın güçlenmesini istemiyordu.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "taraflar",
+          "taraflar": [
+            {
+              "ad": "Osmanlı",
+              "desen": "hilal"
+            },
+            {
+              "ad": "Kırım Hanlığı",
+              "desen": "halka"
+            }
+          ],
+          "bant": "Gönülsüz ittifak",
+          "karsi": {
+            "ad": "Rus Çarlığı",
+            "desen": "kartal"
+          },
+          "arka": {
+            "merkez": [
+              44.0,
+              47.5
+            ],
+            "genislik": 14,
+            "tema": "antika"
+          }
+        }
+      },
+      {
+        "yazi": "Dönüş",
+        "metin": "Geri dönen ordu bozkırda büyük kayıp verdi. Don ile Volga'yı birleştiren kanal ise ancak yaklaşık dört yüz yıl sonra açıldı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "takvim",
+          "filo": false,
+          "arka": "safak",
+          "yil": "Don-Volga",
+          "aylar": [
+            "1569",
+            "1952"
+          ],
+          "cevir_bit": 0.5,
+          "rozet": "383 yıl sonra"
+        }
+      }
+    ],
+    "soru": "Sence kanal bitseydi Hazar'da ne değişirdi?",
+    "etiketler": [
+      "astrahan seferi",
+      "sokullu mehmed paşa",
+      "don volga kanalı",
+      "1569"
+    ],
+    "stil": "animasyon"
   }
 ]

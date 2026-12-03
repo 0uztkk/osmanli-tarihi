@@ -7036,5 +7036,486 @@
       "1072"
     ],
     "stil": "animasyon"
+  },
+  {
+    "id": "hezarpare-ahmed-pasa-1648",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Hezarpare Ahmed Paşa 1648: Vergiyle Gelen Son 👑",
+      "Sultan İbrahim'in Sadrazamına 1648'de Ne Oldu? 👑",
+      "Hezarpare Ahmed Paşa: Vergi Koyan Sadrazamın Sonu 👑"
+    ],
+    "kapak": "ÖLÜMDEN SONRA",
+    "kanca": "Lakabını ancak öldükten sonra aldı. 1648'de Sadrazam Ahmed Paşa ağır bir vergi koydu. Ama bedelini o ödedi. Sence lakabı neydi?",
+    "kanca_gorsel": [
+      "File:Sultans of the Ottoman Empire - Murad IV - Ibrahim I - Mehmed IV.jpeg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Eylül 1647",
+        "metin": "Defterdar Ahmed Paşa, Sultan İbrahim'in sadrazamı oldu. Sarayın harcamalarını karşılamak için halka yeni ve ağır vergiler koydu.",
+        "gorsel": [
+          "File:Sultans of the Ottoman Empire - Murad IV - Ibrahim I - Mehmed IV.jpeg"
+        ]
+      },
+      {
+        "yazi": "Ağustos 1648",
+        "metin": "Ama öfke büyüdü. Yeniçeriler ve ulema ayaklandı, sadrazamın kendilerine verilmesini istedi. Ahmed Paşa saklandı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "plan",
+          "birlikler": [
+            {
+              "xy": [
+                540,
+                1320
+              ],
+              "hedef": [
+                540,
+                1000
+              ],
+              "wh": [
+                520,
+                130
+              ],
+              "taraf": "dusman",
+              "etiket": "Yeniçeriler",
+              "etiket_ust": false,
+              "bas": 0.05,
+              "bit": 0.45
+            },
+            {
+              "xy": [
+                160,
+                1000
+              ],
+              "hedef": [
+                180,
+                780
+              ],
+              "wh": [
+                240,
+                110
+              ],
+              "taraf": "dusman",
+              "etiket": "Ulema",
+              "etiket_ust": false,
+              "bas": 0.15,
+              "bit": 0.5
+            },
+            {
+              "xy": [
+                540,
+                640
+              ],
+              "wh": [
+                260,
+                110
+              ],
+              "taraf": "osmanli",
+              "etiket": "Saray"
+            },
+            {
+              "xy": [
+                800,
+                620
+              ],
+              "hedef": [
+                900,
+                470
+              ],
+              "wh": [
+                160,
+                80
+              ],
+              "taraf": "osmanli",
+              "etiket": "Sadrazam",
+              "etiket_ust": false,
+              "bas": 0.5,
+              "bit": 0.85
+            }
+          ],
+          "oklar": [
+            {
+              "bas_xy": [
+                540,
+                900
+              ],
+              "son_xy": [
+                540,
+                730
+              ],
+              "taraf": "dusman",
+              "bas": 0.45
+            }
+          ]
+        }
+      },
+      {
+        "yazi": "8 Ağustos 1648",
+        "metin": "Saklandığı yer bulundu. Ahmed Paşa öldürüldü ve cesedi öfkeli kalabalık tarafından parça parça edildi.",
+        "gorsel": [
+          "File:Yeniçeri.jpg"
+        ]
+      },
+      {
+        "yazi": "Hezarpare",
+        "metin": "Ona ölümünden sonra Hezarpare dendi: Farsçada bin parça. Aynı günlerde Sultan İbrahim de tahttan indirildi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "takvim",
+          "filo": false,
+          "arka": "parsomen",
+          "yil": "1647-1648",
+          "aylar": [
+            "Eylül",
+            "Ağustos"
+          ],
+          "cevir_bit": 0.45,
+          "rozet": "Bin parça"
+        }
+      }
+    ],
+    "soru": "Sence asıl suçlu sadrazam mıydı, padişah mı?",
+    "etiketler": [
+      "hezarpare ahmed paşa",
+      "sultan ibrahim",
+      "sadrazam",
+      "1648"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "abaza-mehmed-pasa-1634",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Abaza Mehmed Paşa: İsyan Edip Vali Olan Paşa 👑",
+      "Abaza Mehmed Paşa Genç Osman İçin Neden Ayaklandı? 👑",
+      "Abaza Mehmed Paşa 1622: Yeniçerilere Savaş Açtı 👑"
+    ],
+    "kapak": "AFFEDİLEN ASİ",
+    "kanca": "İsyan etti, ama padişah onu affetti. Abaza Mehmed Paşa, Genç Osman'ın intikamı için yeniçerilere savaş açmıştı. Sence af sürdü mü?",
+    "kanca_gorsel": [
+      "File:Osman II by John Young.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "1622",
+        "metin": "Genç Osman yeniçeriler tarafından öldürülünce Erzurum valisi Abaza Mehmed Paşa ayaklandı. Anadolu'da eline geçen yeniçerileri öldürttü.",
+        "gorsel": [
+          "File:Osman II by John Young.jpg"
+        ]
+      },
+      {
+        "yazi": "1628",
+        "metin": "İsyan yıllarca bastırılamadı. Sonunda Sadrazam Hüsrev Paşa'nın ordusu Erzurum'u kuşattı ve Abaza teslim oldu.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "antika",
+          "cizgi": "kalin",
+          "yakinlik": 1.8,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  36.5,
+                  39.9
+                ],
+                [
+                  37.8,
+                  39.8
+                ],
+                [
+                  39.0,
+                  39.75
+                ],
+                [
+                  39.5,
+                  39.75
+                ],
+                [
+                  40.4,
+                  39.85
+                ],
+                [
+                  41.27,
+                  39.9
+                ]
+              ],
+              "taraf": "osmanli",
+              "bas": 0.05,
+              "bit": 0.78,
+              "takip": true
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "Erzincan",
+              "lon": 39.49,
+              "lat": 39.75,
+              "yan": "sol"
+            },
+            {
+              "ad": "Erzurum",
+              "lon": 41.27,
+              "lat": 39.9
+            }
+          ],
+          "carpisma": {
+            "lon": 41.27,
+            "lat": 39.9,
+            "bas": 0.82
+          },
+          "son": "carpisma"
+        }
+      },
+      {
+        "yazi": "Af",
+        "metin": "Ama Dördüncü Murad onu öldürtmedi. Rivayete göre genç padişah, ağabeyinin intikamını alan bu paşayı sevdi ve ona Bosna valiliğini verdi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "taraflar",
+          "taraflar": [
+            {
+              "ad": "Murad",
+              "desen": "hilal"
+            },
+            {
+              "ad": "Abaza",
+              "desen": "kanat"
+            }
+          ],
+          "bant": "Af",
+          "karsi": {
+            "ad": "Yeniçeriler",
+            "desen": "carpi"
+          },
+          "arka": {
+            "merkez": [
+              33.0,
+              41.0
+            ],
+            "genislik": 18,
+            "tema": "kizil"
+          }
+        }
+      },
+      {
+        "yazi": "1634",
+        "metin": "Sınırda Lehlere karşı savaştı. Ama 1634'te İstanbul'da, onu affeden padişahın emriyle boğduruldu.",
+        "gorsel": [
+          "File:Murad IV portrait. Topkapi Palace Museum Library, H. 2148, 11b.jpg"
+        ]
+      }
+    ],
+    "soru": "Sence Murad affettiği paşayı neden öldürttü?",
+    "etiketler": [
+      "abaza mehmed paşa",
+      "genç osman",
+      "dördüncü murad",
+      "1634"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "ikinci-justinianos-705",
+    "tur": "az-bilinen",
+    "baslik": [
+      "İkinci Justinianos: Burnu Kesilen İmparator 🏛️",
+      "Bizans 705: Sürgünden Tahta Dönen İmparator 🏛️",
+      "Justinianos İstanbul'a Nasıl Geri Girdi? 705 🏛️"
+    ],
+    "kapak": "KESİK BURUN",
+    "kanca": "Geleneğe göre kusurlu yüz Bizans tahtına çıkamazdı. 695'te İkinci Justinianos'un burnu kesildi. Ama on yıl sonra döndü. Sence nasıl?",
+    "kanca_gorsel": [
+      "File:Walls of Constantinople 1.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "695",
+        "metin": "Sert yönetimiyle nefret kazanan imparator bir darbeyle devrildi. Burnu kesildi ve Kırım'daki Kherson'a sürüldü.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "harita",
+          "tema": "gece",
+          "kamera": "yaklas",
+          "cizgi": "kesikli",
+          "merkez": [
+            31.0,
+            43.0
+          ],
+          "genislik": 12,
+          "zoom": 1.1,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  28.98,
+                  41.01
+                ],
+                [
+                  30.0,
+                  42.3
+                ],
+                [
+                  31.8,
+                  43.6
+                ],
+                [
+                  33.5,
+                  44.6
+                ]
+              ],
+              "taraf": "dusman",
+              "ikon": "gemi",
+              "gemi": 1,
+              "bas": 0.2,
+              "bit": 0.75
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "İstanbul",
+              "lon": 28.98,
+              "lat": 41.01,
+              "yan": "sol",
+              "bas": 0.05
+            },
+            {
+              "ad": "Kherson",
+              "lon": 33.5,
+              "lat": 44.6,
+              "yan": "sol",
+              "bas": 0.4
+            }
+          ],
+          "damga": {
+            "yazi": "Sürgün",
+            "lon": 33.5,
+            "lat": 44.6,
+            "bas": 0.8,
+            "tip": "murekkep",
+            "dx": -120,
+            "dy": 260
+          }
+        }
+      },
+      {
+        "yazi": "Kaçış",
+        "metin": "Ama sürgünde durmadı. Hazar hakanına sığınıp kız kardeşiyle evlendi. Hakan onu öldürtmek isteyince Bulgar hanı Tervel'e kaçtı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "taraflar",
+          "taraflar": [
+            {
+              "ad": "Justinianos",
+              "desen": "bizans"
+            },
+            {
+              "ad": "Tervel",
+              "desen": "carpi"
+            }
+          ],
+          "bant": "Bulgar ittifakı",
+          "karsi": {
+            "ad": "Üçüncü Tiberios",
+            "desen": "kartal"
+          },
+          "arka": {
+            "merkez": [
+              29.0,
+              43.0
+            ],
+            "genislik": 14,
+            "tema": "parsomen"
+          }
+        }
+      },
+      {
+        "yazi": "705",
+        "metin": "Tervel'in ordusuyla İstanbul surlarına geldi. Ama şehir kapılarını açmadı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "kizil",
+          "cizgi": "akan",
+          "yakinlik": 1.9,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  27.1,
+                  43.4
+                ],
+                [
+                  27.3,
+                  42.7
+                ],
+                [
+                  27.6,
+                  42.0
+                ],
+                [
+                  28.2,
+                  41.4
+                ],
+                [
+                  28.93,
+                  41.03
+                ]
+              ],
+              "taraf": "dusman",
+              "bas": 0.05,
+              "bit": 0.8,
+              "takip": true
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "Pliska",
+              "lon": 27.1,
+              "lat": 43.4
+            },
+            {
+              "ad": "İstanbul",
+              "lon": 28.98,
+              "lat": 41.01,
+              "yan": "sol"
+            }
+          ],
+          "son": "genel"
+        }
+      },
+      {
+        "yazi": "Su kanalı",
+        "metin": "Kaynaklara göre bir su kanalından gizlice şehre girdi ve tahtı geri aldı. Kesik burunla taç giyen imparator altı yıl daha hüküm sürdü.",
+        "gorsel": [
+          "File:Walls of Constantinople 1.jpg"
+        ]
+      }
+    ],
+    "soru": "Sence Bizans o kuralı neden onun için çiğnedi?",
+    "etiketler": [
+      "ikinci justinianos",
+      "bizans",
+      "tervel",
+      "705"
+    ],
+    "stil": "animasyon"
   }
 ]

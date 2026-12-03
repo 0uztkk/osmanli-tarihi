@@ -6017,5 +6017,381 @@
       "1754"
     ],
     "stil": "animasyon"
+  },
+  {
+    "id": "sehzade-mahmud-1603",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Şehzade Mahmud 1603: Babasının Okuduğu Fal 👑",
+      "Üçüncü Mehmed Oğlunu Neden Boğdurdu? 1603 👑",
+      "Şehzade Mahmud ve Altı Aylık Kehanet 👑"
+    ],
+    "kapak": "YANLIŞ MEKTUP",
+    "kanca": "Kâhinin cevabı yanlış kişinin eline geçti. 1603'te Şehzade Mahmud'un annesi bir fal sordurdu. Ama cevabı padişah okudu. Sence ne yazıyordu?",
+    "kanca_gorsel": [
+      "File:Unknown - Portrait of sultan Mehmed III (1595–1603) - MP 4089 - National Museum in Warsaw.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "1603",
+        "metin": "Üçüncü Mehmed'in oğlu Mahmud on beş, on altı yaşındaydı. Celalilere karşı ordu istiyordu; babası bundan kuşkulandı.",
+        "gorsel": [
+          "File:Coronation of Mehmet III in the Topkapi Palace in 1595 Fol. 15v-16r. Manuscript written by Seyyid Lokman on Mehmed III's campaign in Hungary, Istanbul circa 1600.jpg"
+        ]
+      },
+      {
+        "yazi": "Mektubun yolu",
+        "metin": "Annesi Halime Sultan bir kâhine oğlunun ne zaman padişah olacağını sordu. Cevabı Kızlarağası Abdürrezzak Ağa yakaladı ve padişaha götürdü.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "basamak",
+          "ogeler": [
+            "Halime Sultan",
+            "Kâhin",
+            "Kızlarağası",
+            "Üçüncü Mehmed"
+          ]
+        }
+      },
+      {
+        "yazi": "7 Haziran 1603",
+        "metin": "Cevapta padişahın altı ay içinde öleceği, yerine Mahmud'un geçeceği yazıyordu. Üçüncü Mehmed, oğlunu haremde boğdurdu.",
+        "gorsel": [
+          "File:Imperial Harem, Topkapı Palace, Istanbul.jpg"
+        ]
+      },
+      {
+        "yazi": "Aralık 1603",
+        "metin": "Ama kehanetin yarısı tuttu. Yaklaşık altı ay sonra, Aralık 1603'te Üçüncü Mehmed öldü. Tahta Mahmud değil, kardeşi Birinci Ahmed çıktı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "takvim",
+          "filo": false,
+          "arka": "gece",
+          "yil": "1603",
+          "aylar": [
+            "Haziran",
+            "Aralık"
+          ],
+          "cevir_bit": 0.5,
+          "rozet": "Altı ay sonra"
+        }
+      }
+    ],
+    "soru": "Sence padişahı korkutan kehanet miydi, oğlu mu?",
+    "etiketler": [
+      "şehzade mahmud",
+      "üçüncü mehmed",
+      "halime sultan",
+      "1603"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "nurbanu-ikinci-selim-1574",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Nurbanu 1574: Padişahın Ölümünü Saklayan Kadın 👑",
+      "İkinci Selim'in Ölümü Neden Gizlendi? 1574 👑",
+      "İkinci Selim 1574: Cesedi Saklanan Padişah 👑"
+    ],
+    "kapak": "BUZDAKİ SIR",
+    "kanca": "Rivayete göre padişahın cesedi buzda saklandı. 1574'te İkinci Selim ölmüştü ama Nurbanu Sultan bunu günlerce gizledi. Sence neden?",
+    "kanca_gorsel": [
+      "File:Portrait of Sultan Selim II (reigned 1566-1574) circa 1600-1610.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "15 Aralık 1574",
+        "metin": "Kaynaklara göre İkinci Selim, Topkapı'da mermer zeminde kayıp düştü ve kısa süre sonra öldü. Sarayda ölümü bilenler bir avuç insandı.",
+        "gorsel": [
+          "File:Sultan's Throne, Imperial Hall, Topkapı Palace Harem.jpg"
+        ]
+      },
+      {
+        "yazi": "Manisa",
+        "metin": "Ama varis Şehzade Murad, Manisa'daydı. O İstanbul'a varmadan ölüm duyulursa yeniçeriler ayaklanabilir, taht karışabilirdi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "harita",
+          "tema": "antika",
+          "kamera": "kaydir",
+          "cizgi": "akan",
+          "merkez": [
+            28.4,
+            39.8
+          ],
+          "genislik": 6,
+          "zoom": 1.06,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  27.43,
+                  38.61
+                ],
+                [
+                  27.9,
+                  39.2
+                ],
+                [
+                  28.3,
+                  39.9
+                ],
+                [
+                  28.9,
+                  40.4
+                ],
+                [
+                  29.0,
+                  40.98
+                ]
+              ],
+              "taraf": "osmanli",
+              "ikon": "ordu",
+              "bas": 0.15,
+              "bit": 0.8
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "Manisa",
+              "lon": 27.43,
+              "lat": 38.61,
+              "yan": "sol",
+              "bas": 0.05
+            },
+            {
+              "ad": "İstanbul",
+              "lon": 28.98,
+              "lat": 41.01,
+              "yan": "sag",
+              "bas": 0.3
+            }
+          ],
+          "damga": {
+            "yazi": "Acele",
+            "lon": 28.98,
+            "lat": 41.01,
+            "bas": 0.82,
+            "tip": "ferman",
+            "dx": -260,
+            "dy": 260
+          }
+        }
+      },
+      {
+        "yazi": "Sır",
+        "metin": "Nurbanu Sultan ve Sadrazam Sokullu sırrı sakladı. Rivayete göre ceset, haremde buzla dolu bir yerde bekletildi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "taraflar",
+          "taraflar": [
+            {
+              "ad": "Nurbanu",
+              "desen": "halka"
+            },
+            {
+              "ad": "Sokullu",
+              "desen": "anahtar"
+            }
+          ],
+          "bant": "Sır tutuldu",
+          "karsi": {
+            "ad": "Yeniçeriler",
+            "desen": "kazan"
+          },
+          "arka": {
+            "merkez": [
+              28.98,
+              41.0
+            ],
+            "genislik": 4,
+            "tema": "gece"
+          }
+        }
+      },
+      {
+        "yazi": "Üçüncü Murad",
+        "metin": "Sır tuttu. Murad İstanbul'a ulaşıp tahta oturduktan sonra ölüm duyuruldu. Aynı gün beş kardeşi boğduruldu.",
+        "gorsel": [
+          "File:Gate of Felicity Topkapi Istanbul 2007 007.jpg"
+        ]
+      }
+    ],
+    "soru": "Sence Nurbanu susmasaydı tahta kim otururdu?",
+    "etiketler": [
+      "nurbanu sultan",
+      "ikinci selim",
+      "üçüncü murad",
+      "1574"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "sehzade-selim-paris-1786",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Şehzade Selim 1786: Fransa Kralına Mektup ✒️",
+      "Üçüncü Selim Tahttan Önce Paris'e Ne Yazdı? ✒️",
+      "İshak Bey 1786: Şehzadenin Paris'teki Elçisi ✒️"
+    ],
+    "kapak": "GİZLİ YOLCU",
+    "kanca": "Tahtı olmayan şehzadenin Paris'te elçisi vardı. Ama tahtta amcası oturuyordu. 1786'da Şehzade Selim, İshak Bey'i gizlice Fransa kralına yolladı. Sence ne istedi?",
+    "kanca_gorsel": [
+      "File:Sultan lll. Selim.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Şehzade Selim",
+        "metin": "Selim, ordunun Ruslar karşısında neden geri kaldığını düşünüyordu. Kırım 1783'te elden çıkmıştı.",
+        "gorsel": [
+          "File:Sultan lll. Selim.jpg"
+        ]
+      },
+      {
+        "yazi": "31 Temmuz 1786",
+        "metin": "İshak Bey bir Fransız gemisine bindi. Yanında biri krala, biri bakanına iki mektup vardı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "harita",
+          "tema": "parsomen",
+          "kamera": "uzaklas",
+          "cizgi": "kesikli",
+          "bulut": true,
+          "merkez": [
+            16.0,
+            44.0
+          ],
+          "genislik": 34,
+          "zoom": 1.08,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  28.98,
+                  41.01
+                ],
+                [
+                  26.0,
+                  39.0
+                ],
+                [
+                  22.0,
+                  36.6
+                ],
+                [
+                  15.0,
+                  37.5
+                ],
+                [
+                  9.0,
+                  41.0
+                ],
+                [
+                  5.5,
+                  43.2
+                ],
+                [
+                  3.5,
+                  46.0
+                ],
+                [
+                  2.35,
+                  48.85
+                ]
+              ],
+              "taraf": "osmanli",
+              "ikon": "yok",
+              "bas": 0.1,
+              "bit": 0.8
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "İstanbul",
+              "lon": 28.98,
+              "lat": 41.01,
+              "yan": "sag",
+              "bas": 0.05
+            },
+            {
+              "ad": "Paris",
+              "lon": 2.35,
+              "lat": 48.85,
+              "yan": "sag",
+              "bas": 0.6
+            }
+          ],
+          "damga": {
+            "yazi": "Gizli",
+            "lon": 2.35,
+            "lat": 48.85,
+            "bas": 0.82,
+            "tip": "murekkep",
+            "dx": 260,
+            "dy": 240
+          }
+        }
+      },
+      {
+        "yazi": "Paris",
+        "metin": "On Altıncı Louis onu kabul etti. İshak Bey yaklaşık on ay Paris'te kaldı; cevaplar İstanbul'a gizlice ulaştı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "taraflar",
+          "taraflar": [
+            {
+              "ad": "Şehzade Selim",
+              "desen": "hilal"
+            },
+            {
+              "ad": "İshak Bey",
+              "desen": "anahtar"
+            }
+          ],
+          "bant": "Gizli yazışma",
+          "karsi": {
+            "ad": "On Altıncı Louis",
+            "desen": "halka"
+          },
+          "arka": {
+            "merkez": [
+              12.0,
+              45.0
+            ],
+            "genislik": 30,
+            "tema": "antika"
+          }
+        }
+      },
+      {
+        "yazi": "1789",
+        "metin": "Beklenen yardım gelmedi; Fransa kendi devrimine sürüklendi. 1789'da tahta çıkan Selim, Nizam-ı Cedid için yine Avrupa'dan uzman getirtti.",
+        "gorsel": [
+          "File:Enthronement ceremony of Selim III, Topkapi Palace.jpg"
+        ]
+      }
+    ],
+    "soru": "Sence şehzade bu mektupları neden gizli yazdı?",
+    "etiketler": [
+      "üçüncü selim",
+      "şehzade selim",
+      "on altıncı louis",
+      "1786"
+    ],
+    "stil": "animasyon"
   }
 ]
