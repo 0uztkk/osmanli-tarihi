@@ -10161,5 +10161,836 @@
       "1569"
     ],
     "stil": "animasyon"
+  },
+  {
+    "id": "koyunhisar-1302",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Koyunhisar 1302: Osman Bey'in İlk Büyük Zaferi ⚔️",
+      "Osman Bey Bizans'a Karşı: Koyunhisar 1302 ⚔️",
+      "Bafeus 1302: Osman Bey'i Durdurmaya Gelen Ordu ⚔️"
+    ],
+    "kapak": "MUZALON GELİYOR",
+    "kanca": "Bizans ordusu bir beyliği ezmeye geldi. Ama 27 Temmuz 1302'de Koyunhisar'da Osman Bey'in süvarileri onu dağıttı. Sence Bizans neden kaybetti?",
+    "kanca_gorsel": [
+      "File:Osman Gazi2.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "1302",
+        "metin": "Osman Bey'in akınları İzmit'e kadar ulaşmıştı. Bizans imparatoru üzerine bir ordu gönderdi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "kizil",
+          "cizgi": "akan",
+          "yakinlik": 1.9,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  30.18,
+                  40.02
+                ],
+                [
+                  30.1,
+                  40.25
+                ],
+                [
+                  29.95,
+                  40.45
+                ],
+                [
+                  29.8,
+                  40.62
+                ],
+                [
+                  29.72,
+                  40.7
+                ]
+              ],
+              "taraf": "osmanli",
+              "bas": 0.05,
+              "bit": 0.72,
+              "takip": true
+            },
+            {
+              "yol": [
+                [
+                  29.03,
+                  41.0
+                ],
+                [
+                  29.25,
+                  40.88
+                ],
+                [
+                  29.45,
+                  40.8
+                ],
+                [
+                  29.66,
+                  40.74
+                ]
+              ],
+              "taraf": "dusman",
+              "bas": 0.15,
+              "bit": 0.74
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "Söğüt",
+              "lon": 30.18,
+              "lat": 40.02
+            },
+            {
+              "ad": "İznik",
+              "lon": 29.72,
+              "lat": 40.43,
+              "yan": "sol"
+            },
+            {
+              "ad": "İzmit",
+              "lon": 29.92,
+              "lat": 40.77
+            },
+            {
+              "ad": "Konstantinopolis",
+              "lon": 28.98,
+              "lat": 41.01,
+              "yan": "sol"
+            }
+          ],
+          "carpisma": {
+            "lon": 29.7,
+            "lat": 40.72,
+            "bas": 0.78
+          },
+          "son": "carpisma"
+        }
+      },
+      {
+        "yazi": "Muzalon",
+        "metin": "Ordunun başında Georgios Muzalon vardı. Bizanslı tarihçi Pakhimeres'e göre ordu kalabalık değildi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "taraflar",
+          "taraflar": [
+            {
+              "ad": "Osman Bey",
+              "desen": "kazan"
+            }
+          ],
+          "bant": "Koyunhisar",
+          "karsi": {
+            "ad": "Bizans · Muzalon",
+            "desen": "bizans"
+          },
+          "arka": {
+            "merkez": [
+              29.6,
+              40.6
+            ],
+            "genislik": 3.5,
+            "tema": "parsomen"
+          }
+        }
+      },
+      {
+        "yazi": "27 Temmuz",
+        "metin": "Osman Bey'in süvarileri hızla yüklendi. Bizans ordusu dağıldı ve kalanlar İzmit'e sığındı.",
+        "gorsel": [
+          "File:Sultan Gazi ʻUthmān Han I - السُلطان الغازي عُثمان خان الأوَّل.png"
+        ]
+      },
+      {
+        "yazi": "Sonuç",
+        "metin": "Küçük bir savaştı ama sonrası büyüktü. Osman Bey'in adı bölgede duyuldu ve bu zafer devlete giden yolun ilk adımı sayıldı.",
+        "gorsel": [
+          "File:Imaginary portrait of Sultan Osman I. 18th century.jpg"
+        ]
+      }
+    ],
+    "soru": "Sence Bizans, Osman Bey'i neden hafife aldı?",
+    "etiketler": [
+      "koyunhisar savaşı",
+      "osman bey",
+      "bafeus",
+      "1302"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "mesale-savasi-1583",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Meşale Savaşı 1583: Karanlıkta Süren Çarpışma 🔥",
+      "Özdemiroğlu Osman Paşa: Derbent'te Üç Gün 🔥",
+      "Derbent 1583: Karanlıkta Durmayan Ordular 🔥"
+    ],
+    "kapak": "GECE BOYU",
+    "kanca": "Savaş gece bitmedi, meşalelerle sürdü. 1583'te Özdemiroğlu Osman Paşa, Derbent'te Safevilerle karşılaştı. Ama ilk gün kimse kazanamadı. Sence sonu ne oldu?",
+    "kanca_gorsel": [
+      "File:Ottoman soldiers.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Derbent",
+        "metin": "Osman Paşa yıllardır Hazar kıyısında, İstanbul'dan çok uzakta savaşıyordu. Safeviler büyük bir orduyla geldi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "harita",
+          "tema": "antika",
+          "kamera": "yaklas",
+          "cizgi": "kalin",
+          "bulut": true,
+          "merkez": [
+            48.0,
+            41.2
+          ],
+          "genislik": 7,
+          "zoom": 1.08,
+          "odak": [
+            48.29,
+            42.06
+          ],
+          "etiketler": [
+            {
+              "ad": "Derbent",
+              "lon": 48.29,
+              "lat": 42.06,
+              "yan": "sol",
+              "bas": 0.05
+            },
+            {
+              "ad": "Şamahı",
+              "lon": 48.64,
+              "lat": 40.63,
+              "yan": "sol",
+              "bas": 0.25
+            }
+          ],
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  47.0,
+                  40.4
+                ],
+                [
+                  47.6,
+                  41.0
+                ],
+                [
+                  48.0,
+                  41.6
+                ],
+                [
+                  48.2,
+                  41.95
+                ]
+              ],
+              "taraf": "dusman",
+              "ikon": "yok",
+              "bas": 0.3,
+              "bit": 0.7
+            }
+          ],
+          "damga": {
+            "yazi": "Uzak cephe",
+            "lon": 48.29,
+            "lat": 42.06,
+            "bas": 0.75,
+            "tip": "murekkep",
+            "dx": 0,
+            "dy": -300
+          }
+        }
+      },
+      {
+        "yazi": "9 Mayıs 1583",
+        "metin": "9 Mayıs'ta iki ordu Baştepe'de karşılaştı. Çarpışma karanlık çöktüğünde bile durmadı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "plan",
+          "birlikler": [
+            {
+              "xy": [
+                540,
+                1250
+              ],
+              "wh": [
+                280,
+                130
+              ],
+              "taraf": "osmanli",
+              "etiket": "Osman Paşa",
+              "etiket_ust": false
+            },
+            {
+              "xy": [
+                220,
+                1150
+              ],
+              "wh": [
+                200,
+                110
+              ],
+              "taraf": "osmanli",
+              "etiket": "Cafer Paşa",
+              "etiket_ust": false
+            },
+            {
+              "xy": [
+                860,
+                1150
+              ],
+              "wh": [
+                200,
+                110
+              ],
+              "taraf": "osmanli",
+              "etiket": "Haydar Paşa",
+              "etiket_ust": false
+            },
+            {
+              "xy": [
+                540,
+                480
+              ],
+              "hedef": [
+                540,
+                800
+              ],
+              "wh": [
+                320,
+                140
+              ],
+              "taraf": "dusman",
+              "etiket": "Safevi ordusu",
+              "bas": 0.1,
+              "bit": 0.6
+            }
+          ],
+          "oklar": [
+            {
+              "bas_xy": [
+                540,
+                1150
+              ],
+              "son_xy": [
+                540,
+                900
+              ],
+              "taraf": "osmanli",
+              "bas": 0.65
+            }
+          ]
+        }
+      },
+      {
+        "yazi": "Meşaleler",
+        "metin": "Askerler meşaleler yakarak gece boyunca savaştı. Savaş adını bu geceden aldı: Meşale Savaşı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "takvim",
+          "filo": false,
+          "arka": "gece",
+          "yil": "1583",
+          "aylar": [
+            "9 Mayıs",
+            "11 Mayıs"
+          ],
+          "cevir_bit": 0.55,
+          "rozet": "Üç gün"
+        }
+      },
+      {
+        "yazi": "Zafer",
+        "metin": "Üçüncü gün Osmanlı hücuma geçti ve Safeviler çekildi. Şirvan savaşın sonuna kadar Osmanlı'da kaldı.",
+        "gorsel": [
+          "File:Ottoman soldiers.jpg"
+        ]
+      }
+    ],
+    "soru": "Sence gece savaşmak kimin işine yaradı?",
+    "etiketler": [
+      "meşale savaşı",
+      "özdemiroğlu osman paşa",
+      "derbent",
+      "1583"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "egriboz-1470",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Eğriboz 1470: Venedik Donanması Neden Bekledi? ⚔️",
+      "Fatih ve Eğriboz 1470: Adaya Uzanan Yol ⚔️",
+      "Eğriboz Kuşatması: Venedik'in Ege'deki Kalesi ⚔️"
+    ],
+    "kapak": "YÜZEN KÖPRÜ",
+    "kanca": "Fatih denizi köprüyle geçti. 1470'te Eğriboz Adası'na gemilerden köprü kurdu. Ama Venedik donanması karşıdaydı. Sence neden saldırmadı?",
+    "kanca_gorsel": [
+      "File:Bellini, Gentile - Sultan Mehmet II.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Haziran 1470",
+        "metin": "Eğriboz, Venedik'in Ege'deki en önemli üssüydü. 1470'te donanma denizden, Fatih karadan geldi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "parsomen",
+          "cizgi": "kalin",
+          "yakinlik": 1.5,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  22.94,
+                  40.64
+                ],
+                [
+                  22.6,
+                  40.1
+                ],
+                [
+                  22.42,
+                  39.64
+                ],
+                [
+                  22.43,
+                  38.9
+                ],
+                [
+                  23.0,
+                  38.6
+                ],
+                [
+                  23.55,
+                  38.48
+                ]
+              ],
+              "taraf": "osmanli",
+              "bas": 0.05,
+              "bit": 0.8,
+              "takip": true
+            },
+            {
+              "yol": [
+                [
+                  25.4,
+                  39.7
+                ],
+                [
+                  24.8,
+                  39.3
+                ],
+                [
+                  24.2,
+                  39.0
+                ],
+                [
+                  23.8,
+                  38.85
+                ],
+                [
+                  23.62,
+                  38.55
+                ]
+              ],
+              "taraf": "osmanli",
+              "bas": 0.1,
+              "bit": 0.8,
+              "ikon": "gemi",
+              "gemi": 6
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "Selanik",
+              "lon": 22.94,
+              "lat": 40.64
+            },
+            {
+              "ad": "Eğriboz",
+              "lon": 23.6,
+              "lat": 38.46,
+              "yan": "sag"
+            }
+          ],
+          "son": "genel"
+        }
+      },
+      {
+        "yazi": "Köprü",
+        "metin": "Dar boğazda gemiler yan yana bağlandı. Askerler adaya yürüyerek geçti.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "harita",
+          "tema": "gece",
+          "kamera": "yaklas",
+          "cizgi": "akan",
+          "bulut": false,
+          "merkez": [
+            23.55,
+            38.5
+          ],
+          "genislik": 1.4,
+          "zoom": 1.1,
+          "odak": [
+            23.59,
+            38.46
+          ],
+          "etiketler": [
+            {
+              "ad": "Eğriboz",
+              "lon": 23.6,
+              "lat": 38.46,
+              "yan": "sag",
+              "bas": 0.05
+            }
+          ],
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  23.5,
+                  38.49
+                ],
+                [
+                  23.59,
+                  38.465
+                ]
+              ],
+              "taraf": "osmanli",
+              "ikon": "yok",
+              "bas": 0.2,
+              "bit": 0.5
+            }
+          ],
+          "damga": {
+            "yazi": "Köprü",
+            "lon": 23.55,
+            "lat": 38.47,
+            "bas": 0.6,
+            "tip": "ferman",
+            "dx": -120,
+            "dy": 320
+          }
+        }
+      },
+      {
+        "yazi": "Bekleyiş",
+        "metin": "Venedik donanması geldi ama komutanı Niccolò da Canal saldırıyı geciktirdi. Surlardakiler gemileri gördü, yardım gelmedi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "taraflar",
+          "taraflar": [
+            {
+              "ad": "Eğriboz",
+              "desen": "halka"
+            },
+            {
+              "ad": "Venedik",
+              "desen": "kanat"
+            }
+          ],
+          "bant": "Gelmeyen yardım",
+          "karsi": {
+            "ad": "Fatih",
+            "desen": "hilal"
+          },
+          "arka": {
+            "merkez": [
+              23.6,
+              38.6
+            ],
+            "genislik": 5,
+            "tema": "kizil"
+          }
+        }
+      },
+      {
+        "yazi": "12 Temmuz 1470",
+        "metin": "12 Temmuz'da şehir düştü. Da Canal ise Venedik'e dönünce yargılandı ve sürgüne gönderildi.",
+        "gorsel": [
+          "File:Bellini, Gentile - Portrait of Mehmed II - National Gallery, London.jpg"
+        ]
+      }
+    ],
+    "soru": "Sence da Canal neden saldırmadı?",
+    "etiketler": [
+      "eğriboz kuşatması",
+      "fatih sultan mehmed",
+      "venedik",
+      "1470"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "ayn-calut-1260",
+    "tur": "bilinen",
+    "baslik": [
+      "Ayn Calut 1260: Moğolları Durduran Memlükler ⚔️",
+      "Kutuz ve Baybars: Ayn Calut'tan Sonraki İhanet ⚔️",
+      "Ayn Calut 1260: Zaferin Sultanı Neden Öldü? ⚔️"
+    ],
+    "kapak": "51 GÜN",
+    "kanca": "Moğolları yenen sultan, eve dönemedi. 1260'ta Ayn Calut'ta Memlükler Moğolları durdurdu. Ama sultan Kutuz birkaç hafta sonra öldürüldü. Sence kim öldürdü?",
+    "kanca_gorsel": [
+      "-"
+    ],
+    "sahneler": [
+      {
+        "yazi": "1260",
+        "metin": "Moğollar Bağdat'ı ve Şam'ı almıştı. Hülagü, Kutuz'dan teslim olmasını istedi. Kutuz elçileri öldürttü ve yürüdü.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "antika",
+          "cizgi": "akan",
+          "yakinlik": 1.6,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  31.24,
+                  30.04
+                ],
+                [
+                  32.3,
+                  30.85
+                ],
+                [
+                  33.6,
+                  31.1
+                ],
+                [
+                  34.45,
+                  31.5
+                ],
+                [
+                  34.8,
+                  32.1
+                ],
+                [
+                  35.3,
+                  32.5
+                ]
+              ],
+              "taraf": "osmanli",
+              "bas": 0.05,
+              "bit": 0.75,
+              "takip": true
+            },
+            {
+              "yol": [
+                [
+                  36.29,
+                  33.51
+                ],
+                [
+                  35.95,
+                  33.1
+                ],
+                [
+                  35.6,
+                  32.75
+                ],
+                [
+                  35.4,
+                  32.58
+                ]
+              ],
+              "taraf": "dusman",
+              "bas": 0.3,
+              "bit": 0.76
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "Kahire",
+              "lon": 31.24,
+              "lat": 30.04
+            },
+            {
+              "ad": "Gazze",
+              "lon": 34.45,
+              "lat": 31.5,
+              "yan": "sol"
+            },
+            {
+              "ad": "Şam",
+              "lon": 36.29,
+              "lat": 33.51
+            },
+            {
+              "ad": "Ayn Calut",
+              "lon": 35.35,
+              "lat": 32.55,
+              "yan": "sol"
+            }
+          ],
+          "carpisma": {
+            "lon": 35.35,
+            "lat": 32.55,
+            "bas": 0.8
+          },
+          "son": "carpisma"
+        }
+      },
+      {
+        "yazi": "3 Eylül 1260",
+        "metin": "Hülagü ordunun çoğuyla geri dönmüştü. Memlükler Kitbuga'nın Moğollarıyla karşılaştı. Öncüleri Baybars yönetiyordu.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "plan",
+          "birlikler": [
+            {
+              "xy": [
+                540,
+                1280
+              ],
+              "wh": [
+                320,
+                130
+              ],
+              "taraf": "osmanli",
+              "etiket": "Kutuz",
+              "etiket_ust": false
+            },
+            {
+              "xy": [
+                540,
+                860
+              ],
+              "hedef": [
+                540,
+                1080
+              ],
+              "wh": [
+                220,
+                110
+              ],
+              "taraf": "osmanli",
+              "etiket": "Baybars",
+              "bas": 0.1,
+              "bit": 0.5
+            },
+            {
+              "xy": [
+                540,
+                470
+              ],
+              "hedef": [
+                540,
+                760
+              ],
+              "wh": [
+                320,
+                130
+              ],
+              "taraf": "dusman",
+              "etiket": "Kitbuga",
+              "bas": 0.15,
+              "bit": 0.6
+            }
+          ],
+          "oklar": [
+            {
+              "bas_xy": [
+                280,
+                1200
+              ],
+              "son_xy": [
+                330,
+                840
+              ],
+              "taraf": "osmanli",
+              "bas": 0.6
+            },
+            {
+              "bas_xy": [
+                800,
+                1200
+              ],
+              "son_xy": [
+                750,
+                840
+              ],
+              "taraf": "osmanli",
+              "bas": 0.65
+            }
+          ]
+        }
+      },
+      {
+        "yazi": "Dönüş",
+        "metin": "Moğollar yenildi, Kitbuga öldü. Ordu Kahire'ye dönerken yolda bir av molası verdi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "takvim",
+          "filo": false,
+          "arka": "gunbatimi",
+          "yil": "1260",
+          "aylar": [
+            "3 Eylül",
+            "24 Ekim"
+          ],
+          "cevir_bit": 0.55,
+          "rozet": "51 gün sonra"
+        }
+      },
+      {
+        "yazi": "24 Ekim 1260",
+        "metin": "Kaynaklara göre Baybars ve bazı emirler burada Kutuz'u öldürdü. Yeni sultan Baybars oldu.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "mekan",
+          "yer": "Salihiye",
+          "bina": "sehir",
+          "alt": "Ekim 1260",
+          "lon": 31.97,
+          "lat": 30.78,
+          "arka": "gece"
+        }
+      }
+    ],
+    "soru": "Sence Baybars bunu neden yaptı?",
+    "etiketler": [
+      "ayn calut savaşı",
+      "kutuz",
+      "baybars",
+      "1260"
+    ],
+    "stil": "animasyon"
   }
 ]

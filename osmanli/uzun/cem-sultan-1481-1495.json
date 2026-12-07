@@ -1,0 +1,885 @@
+{
+ "id": "cem-sultan-1481-1495",
+ "stil": "animasyon",
+ "baslik": [
+  "Cem Sultan: Avrupa'da Pazarlık Edilen Osmanlı Şehzadesi",
+  "Cem Sultan 1495: Napoli'de Ölen Rehine Şehzade",
+  "Cem ile Bayezid: Tahtı Kaybeden Kardeşin On Üç Yılı"
+ ],
+ "kapak": "KRALLARIN ESİRİ",
+ "kanca": "Düşün: Fatih'in oğlu, bir Fransız kralının esiri. Şubat 1495'te Cem Sultan Napoli'de öldü. Rivayete göre zehirlenmişti. On üç yıl boyunca papalar ve krallar onun için pazarlık yapmıştı. Peki neden?",
+ "kanca_gorsel": [
+  "File:Cem-in-italy.jpg"
+ ],
+ "bolumler": [
+  {
+   "ad": "Napoli'de son nefes",
+   "sahneler": [
+    {
+     "yazi": "Şubat 1495",
+     "metin": "Napoli, 1495 kışı. Fransa Kralı Sekizinci Charles'ın ordusu şehre yeni girmiş. Kralın yanında, yıllardır Avrupa'da elden ele geçen bir Türk şehzadesi var. Otuz beş yaşındaki Cem, ateşler içinde yatıyor. Fransızlar onu, Osmanlı'ya karşı bir koz olarak yanlarında taşıyordu.",
+     "gorsel": [
+      "File:Cem-in-italy.jpg"
+     ]
+    },
+    {
+     "yazi": "Napoli",
+     "metin": "Kaynaklara göre Cem 25 Şubat'ta Napoli'de öldü. Haber kısa sürede bütün İtalya'ya yayıldı. Herkesin aklında aynı soru vardı: Bu ölüm doğal mıydı?",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "harita",
+      "tema": "gece",
+      "kamera": "yaklas",
+      "cizgi": "akan",
+      "bulut": false,
+      "merkez": [
+       13.7,
+       41.4
+      ],
+      "genislik": 6,
+      "zoom": 1.08,
+      "odak": [
+       14.25,
+       40.85
+      ],
+      "etiketler": [
+       {
+        "ad": "Roma",
+        "lon": 12.5,
+        "lat": 41.9,
+        "yan": "sag",
+        "bas": 0.05
+       },
+       {
+        "ad": "Napoli",
+        "lon": 14.25,
+        "lat": 40.85,
+        "yan": "sag",
+        "bas": 0.15
+       }
+      ],
+      "vurgu": {
+       "lon": 14.25,
+       "lat": 40.85,
+       "bas": 0.25
+      },
+      "damga": {
+       "yazi": "Zehir mi?",
+       "lon": 14.25,
+       "lat": 40.85,
+       "bas": 0.6,
+       "tip": "murekkep",
+       "dx": 330,
+       "dy": -180
+      }
+     }
+    },
+    {
+     "yazi": "Rivayet",
+     "metin": "Rivayete göre Cem'i, kısa süre önce elinde tuttuğu Papa Altıncı Aleksandr zehirletmişti. Bazı tarihçiler ise onun bir hastalıktan öldüğünü düşünüyor. Ama bu ölüme gelene kadar Cem on üç yıl boyunca bir tutsak gibi yaşamıştı.",
+     "gorsel": [
+      "File:Borgia Apartment 002.jpeg"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Fatih'in iki oğlu",
+   "sahneler": [
+    {
+     "yazi": "3 Mayıs 1481",
+     "metin": "Hikâye on dört yıl önce başlıyor. 3 Mayıs 1481'de Fatih Sultan Mehmed, Gebze yakınlarında sefer yolunda öldü. Otuz yıl tahtta kalan padişah, yerine hangi oğlunun geçeceğini açıkça söylememişti. Geride iki oğlu kaldı ve ikisi de İstanbul'dan uzaktaydı.",
+     "gorsel": [
+      "File:Gentile Bellini, Mehmed II, 1430-1481, Sultan of the Turks 1451 (obverse), c. 1480, NGA 44574.jpg"
+     ]
+    },
+    {
+     "yazi": "İki şehzade",
+     "metin": "Büyük oğul Bayezid Amasya'da, küçük oğul Cem Konya'da sancakbeyiydi. Cem genç, cesur ve şairdi. Bayezid ise daha ağırbaşlıydı ve sarayda daha çok destekçisi vardı. Tahtı kim önce İstanbul'a ulaşırsa o alacaktı.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "taraflar",
+      "taraflar": [
+       {
+        "ad": "Bayezid · Amasya",
+        "desen": "hilal"
+       }
+      ],
+      "bant": "Tek taht",
+      "karsi": {
+       "ad": "Cem · Konya",
+       "desen": "selcuklu"
+      },
+      "arka": {
+       "merkez": [
+        32.5,
+        39.5
+       ],
+       "genislik": 12,
+       "tema": "parsomen"
+      }
+     }
+    },
+    {
+     "yazi": "İstanbul yolu",
+     "metin": "Sadrazam Karamanî Mehmed Paşa ölümü bir süre gizledi. Ama haber yayılınca yeniçeriler ayaklandı ve sadrazamı öldürdü. Bayezid'e haber ulaştı. Şehzade Amasya'dan İstanbul'a doğru hızla yola çıktı ve Mayıs ayı bitmeden tahta oturdu.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "sefer",
+      "tema": "antika",
+      "cizgi": "kalin",
+      "yakinlik": 1.6,
+      "zaman": [
+       {
+        "yazi": "Mayıs 1481",
+        "bas": 0.0
+       }
+      ],
+      "rotalar": [
+       {
+        "yol": [
+         [
+          35.83,
+          40.65
+         ],
+         [
+          35.46,
+          40.87
+         ],
+         [
+          34.8,
+          40.98
+         ],
+         [
+          34.03,
+          41.02
+         ],
+         [
+          32.9,
+          40.85
+         ],
+         [
+          31.6,
+          40.73
+         ],
+         [
+          30.4,
+          40.75
+         ],
+         [
+          29.92,
+          40.77
+         ],
+         [
+          29.02,
+          41.02
+         ]
+        ],
+        "taraf": "osmanli",
+        "bas": 0.05,
+        "bit": 0.85,
+        "takip": true
+       }
+      ],
+      "etiketler": [
+       {
+        "ad": "Amasya",
+        "lon": 35.83,
+        "lat": 40.65
+       },
+       {
+        "ad": "Bolu",
+        "lon": 31.6,
+        "lat": 40.73,
+        "yan": "sol"
+       },
+       {
+        "ad": "İzmit",
+        "lon": 29.92,
+        "lat": 40.77
+       },
+       {
+        "ad": "İstanbul",
+        "lon": 28.98,
+        "lat": 41.01,
+        "yan": "sol"
+       },
+       {
+        "ad": "Konya",
+        "lon": 32.48,
+        "lat": 37.87
+       }
+      ],
+      "son": "genel"
+     }
+    }
+   ]
+  },
+  {
+   "ad": "Bursa'da kurulan taht",
+   "sahneler": [
+    {
+     "yazi": "Bursa",
+     "metin": "Cem durmadı. Ordusuyla Bursa'ya yürüdü, şehri aldı ve kendini sultan ilan etti. Kaynaklara göre adına hutbe okundu ve para basıldı. Osmanlı'nın ilk başkentinde artık ikinci bir padişah vardı.",
+     "gorsel": [
+      "File:Bursa (BM 1875,0710.795).jpg"
+     ]
+    },
+    {
+     "yazi": "Teklif",
+     "metin": "Cem ağabeyine bir teklif gönderdi: Anadolu kendisinde, Rumeli Bayezid'de kalsın. Bayezid reddetti. Rivayete göre saltanatın paylaşılamayacağını söyledi. Karar savaş meydanında verilecekti.",
+     "gorsel": [
+      "File:Ottoman Sultan Bayezid II (miniature), from The Cream of Histories (Zubdat al-tawarikh) by Sayyid Luqman-i 'Ashuri.jpg"
+     ]
+    },
+    {
+     "yazi": "Yenişehir",
+     "metin": "Haziran 1481'de iki ordu Bursa yakınlarındaki Yenişehir ovasında karşılaştı. Bayezid'in öncüsünde Otranto'yu alan Gedik Ahmed Paşa vardı. Cem'in yanındaki bazı beylerin savaş sırasında taraf değiştirdiği anlatılır. Ordusu kısa sürede dağıldı ve şehzade güneye kaçtı.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "plan",
+      "baslik": "Yenişehir · Haziran 1481",
+      "birlikler": [
+       {
+        "xy": [
+         560,
+         560
+        ],
+        "wh": [
+         320,
+         160
+        ],
+        "taraf": "dusman",
+        "etiket": "Cem'in ordusu"
+       },
+       {
+        "xy": [
+         1500,
+         420
+        ],
+        "hedef": [
+         1080,
+         480
+        ],
+        "wh": [
+         300,
+         140
+        ],
+        "taraf": "osmanli",
+        "etiket": "Gedik Ahmed",
+        "bas": 0.1,
+        "bit": 0.5
+       },
+       {
+        "xy": [
+         1560,
+         760
+        ],
+        "hedef": [
+         1180,
+         700
+        ],
+        "wh": [
+         320,
+         150
+        ],
+        "taraf": "osmanli",
+        "etiket": "Bayezid",
+        "etiket_ust": false,
+        "bas": 0.2,
+        "bit": 0.6
+       },
+       {
+        "xy": [
+         560,
+         560
+        ],
+        "hedef": [
+         300,
+         860
+        ],
+        "wh": [
+         220,
+         110
+        ],
+        "taraf": "dusman",
+        "etiket": "Kaçış",
+        "etiket_ust": false,
+        "bas": 0.65,
+        "bit": 0.95
+       }
+      ],
+      "oklar": [
+       {
+        "bas_xy": [
+         1300,
+         560
+        ],
+        "son_xy": [
+         820,
+         560
+        ],
+        "taraf": "osmanli",
+        "bas": 0.45
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ad": "Kahire'ye kaçan şehzade",
+   "sahneler": [
+    {
+     "yazi": "Kaçış",
+     "metin": "Cem, annesi ve ailesiyle Konya'ya, oradan Toroslar'ı aşarak Memlük topraklarına geçti. Halep ve Şam üzerinden Kahire'ye ulaştı. Memlük sultanı Kayıtbay onu büyük törenle karşıladı.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "sefer",
+      "tema": "kizil",
+      "cizgi": "kesikli",
+      "yakinlik": 1.8,
+      "zaman": [
+       {
+        "yazi": "Haziran 1481",
+        "bas": 0.0
+       },
+       {
+        "yazi": "Eylül 1481",
+        "bas": 0.7
+       }
+      ],
+      "rotalar": [
+       {
+        "yol": [
+         [
+          29.6,
+          40.25
+         ],
+         [
+          30.5,
+          39.4
+         ],
+         [
+          31.4,
+          38.6
+         ],
+         [
+          32.48,
+          37.87
+         ],
+         [
+          34.0,
+          37.3
+         ],
+         [
+          35.3,
+          37.0
+         ],
+         [
+          36.3,
+          36.6
+         ],
+         [
+          37.16,
+          36.2
+         ],
+         [
+          36.8,
+          35.0
+         ],
+         [
+          36.29,
+          33.51
+         ],
+         [
+          35.5,
+          32.0
+         ],
+         [
+          34.6,
+          31.3
+         ],
+         [
+          33.0,
+          30.9
+         ],
+         [
+          31.24,
+          30.04
+         ]
+        ],
+        "taraf": "dusman",
+        "bas": 0.05,
+        "bit": 0.88,
+        "takip": true
+       }
+      ],
+      "etiketler": [
+       {
+        "ad": "Konya",
+        "lon": 32.48,
+        "lat": 37.87
+       },
+       {
+        "ad": "Halep",
+        "lon": 37.16,
+        "lat": 36.2
+       },
+       {
+        "ad": "Şam",
+        "lon": 36.29,
+        "lat": 33.51
+       },
+       {
+        "ad": "Kahire",
+        "lon": 31.24,
+        "lat": 30.04,
+        "yan": "sol"
+       }
+      ],
+      "son": "genel"
+     }
+    },
+    {
+     "yazi": "Hac",
+     "metin": "Cem Kahire'de beklerken Mekke'ye ve Medine'ye gitti. Böylece hacca giden tek Osmanlı şehzadesi oldu. Hacdan sonra Kahire'ye döndü. Ama aklı hâlâ İstanbul'daydı.",
+     "gorsel": [
+      "File:Menasik-i Hacc Ms. Berlin 7b.jpg"
+     ]
+    },
+    {
+     "yazi": "Davet",
+     "metin": "1482 baharında Anadolu'dan mektuplar gelmeye başladı. Karamanoğlu Kasım Bey ve bazı beyler, ona yeniden taht için savaşmayı öneriyordu. Cem bu daveti kabul etti.",
+     "gorsel": [
+      "File:Sultan Gazi Bayezid Han II - السلطان الغازي بايزيد خان الثاني.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "İkinci deneme, ikinci yenilgi",
+   "sahneler": [
+    {
+     "yazi": "Konya önünde",
+     "metin": "Cem 1482 Mayısı'nda Konya'yı kuşattı ama şehri alamadı. Bayezid'in ordusu yaklaşınca Ankara'ya çekildi. Destekçileri birer birer dağılıyordu.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "harita",
+      "tema": "parsomen",
+      "kamera": "kaydir",
+      "cizgi": "kalin",
+      "bulut": true,
+      "merkez": [
+       32.7,
+       38.9
+      ],
+      "genislik": 9,
+      "zoom": 1.05,
+      "etiketler": [
+       {
+        "ad": "Konya",
+        "lon": 32.48,
+        "lat": 37.87,
+        "yan": "sag",
+        "bas": 0.05
+       },
+       {
+        "ad": "Ankara",
+        "lon": 32.85,
+        "lat": 39.93,
+        "yan": "sag",
+        "bas": 0.45
+       }
+      ],
+      "rotalar": [
+       {
+        "yol": [
+         [
+          32.48,
+          37.87
+         ],
+         [
+          32.3,
+          38.5
+         ],
+         [
+          32.55,
+          39.3
+         ],
+         [
+          32.85,
+          39.93
+         ]
+        ],
+        "taraf": "dusman",
+        "ikon": "yok",
+        "bas": 0.35,
+        "bit": 0.75
+       }
+      ],
+      "carpisma": {
+       "lon": 32.48,
+       "lat": 37.87,
+       "bas": 0.2
+      },
+      "damga": {
+       "yazi": "Geri çekiliş",
+       "lon": 32.85,
+       "lat": 39.93,
+       "bas": 0.8,
+       "tip": "ferman",
+       "dx": 420,
+       "dy": 160
+      }
+     }
+    },
+    {
+     "yazi": "Kudüs teklifi",
+     "metin": "Kaynaklara göre Bayezid kardeşine Kudüs'te yaşaması karşılığında yıllık gelir teklif etti. Cem bunu da reddetti. Ne Mısır'a dönmek istiyordu ne de taht davasından vazgeçmek. Kardeşler arasındaki son uzlaşma fırsatı da böylece kapandı.",
+     "gorsel": [
+      "File:Ottoman Sultan Bayezid II (miniature), from The Cream of Histories (Zubdat al-tawarikh) by Sayyid Luqman-i 'Ashuri.jpg"
+     ]
+    },
+    {
+     "yazi": "Deniz",
+     "metin": "Cem şimdi beklenmedik bir yol seçti. Akdeniz kıyısına indi ve Rodos'taki Saint-Jean şövalyelerine haber yolladı. Onların yardımıyla Avrupa'ya geçip oradan Rumeli'ye çıkmayı umuyordu. Bu karar, hayatının geri kalanını belirleyecekti.",
+     "gorsel": [
+      "File:Kadırga Minyatür.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Rodos şövalyelerinin misafiri",
+   "sahneler": [
+    {
+     "yazi": "Temmuz 1482",
+     "metin": "Temmuz 1482'de Cem Rodos'a vardı. Şövalyelerin büyük üstadı Pierre d'Aubusson onu törenle karşıladı. Şehzade ve adamları şövalyelerin sarayında ağırlandı. Ama bu misafirlik, kısa sürede bir pazarlığa dönüşecekti.",
+     "gorsel": [
+      "File:Д'Обюиссон встречает Джема на Родосе.png"
+     ]
+    },
+    {
+     "yazi": "Gizli anlaşma",
+     "metin": "D'Aubusson, Bayezid'le gizlice anlaştı. Kaynaklara göre Bayezid, Cem'in gözetim altında tutulması için şövalyelere yılda kırk bin duka ödeyecekti. Cem artık bir misafir değil, değerli bir rehineydi.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "taraflar",
+      "taraflar": [
+       {
+        "ad": "Bayezid",
+        "desen": "hilal"
+       },
+       {
+        "ad": "Rodos şövalyeleri",
+        "desen": "carpi"
+       }
+      ],
+      "bant": "Gizli anlaşma",
+      "karsi": {
+       "ad": "Cem",
+       "desen": "anahtar"
+      },
+      "arka": {
+       "merkez": [
+        24.0,
+        38.0
+       ],
+       "genislik": 16,
+       "tema": "gece"
+      }
+     }
+    },
+    {
+     "yazi": "Fransa yolu",
+     "metin": "Şövalyeler Cem'i Rodos'ta tutmayı güvenli bulmadı. Onu bir gemiyle Fransa'ya gönderdiler. Ekim 1482'de Cem, Nice limanına çıktı.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "harita",
+      "tema": "antika",
+      "kamera": "uzaklas",
+      "cizgi": "akan",
+      "bulut": false,
+      "merkez": [
+       17.0,
+       40.0
+      ],
+      "genislik": 26,
+      "zoom": 1.06,
+      "etiketler": [
+       {
+        "ad": "Rodos",
+        "lon": 28.22,
+        "lat": 36.43,
+        "yan": "sol",
+        "bas": 0.05
+       },
+       {
+        "ad": "Nice",
+        "lon": 7.27,
+        "lat": 43.7,
+        "yan": "sag",
+        "bas": 0.65
+       }
+      ],
+      "rotalar": [
+       {
+        "yol": [
+         [
+          28.22,
+          36.43
+         ],
+         [
+          25.0,
+          35.9
+         ],
+         [
+          21.5,
+          36.3
+         ],
+         [
+          17.5,
+          37.6
+         ],
+         [
+          14.0,
+          38.9
+         ],
+         [
+          10.0,
+          41.2
+         ],
+         [
+          8.6,
+          42.8
+         ],
+         [
+          7.27,
+          43.7
+         ]
+        ],
+        "taraf": "dusman",
+        "bas": 0.1,
+        "bit": 0.8
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ad": "Fransa'da bir kule",
+   "sahneler": [
+    {
+     "yazi": "Bourganeuf",
+     "metin": "Cem yıllarca Fransa'nın şatolarında dolaştırıldı. En uzun kaldığı yer Bourganeuf'tü. Şövalyeler onun için yüksek bir kule yaptırdı. Bu kule bugün hâlâ Avrupalıların ona verdiği adla, Zizim Kulesi diye anılıyor.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "mekan",
+      "yer": "Zizim Kulesi",
+      "bina": "kule",
+      "alt": "Bourganeuf · 1480'ler",
+      "lon": 1.75,
+      "lat": 45.95,
+      "arka": "gece"
+     }
+    },
+    {
+     "yazi": "Şiirler",
+     "metin": "Cem bu yıllarda şiir yazmaya devam etti. Gurbeti, ailesini ve kaybettiği tahtı anlatan dizeler yazdı. Kaynaklara göre daha önce ağabeyiyle şiirle bile atışmıştı. Annesi, eşi ve çocukları ise hâlâ Kahire'deydi.",
+     "gorsel": [
+      "File:Cem-in-italy.jpg"
+     ]
+    },
+    {
+     "yazi": "Alıcılar",
+     "metin": "Bu arada Avrupa'nın hükümdarları Cem'i istiyordu. Macar kralı, Napoli kralı, Memlük sultanı ve Papa onun için pazarlık yaptı. Cem'i elinde tutan, Osmanlı'ya karşı güçlü bir koz tutuyordu.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "basamak",
+      "baslik": "Cem'i isteyenler · 1480'ler",
+      "ogeler": [
+       "Macar kralı Matyas",
+       "Napoli kralı",
+       "Memlük sultanı Kayıtbay",
+       "Papa Innocentius"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ad": "Papa'nın rehinesi",
+   "sahneler": [
+    {
+     "yazi": "13 Mart 1489",
+     "metin": "Pazarlığı Papa kazandı. 13 Mart 1489'da Cem Roma'ya getirildi. Papa Sekizinci Innocentius onu Vatikan'da ağırladı. Papa'nın Osmanlı'ya karşı bir Haçlı seferi düşündüğü ve Cem'i bu planda kullanmak istediği anlatılır. Bayezid ise ödemeleri bu kez Papa'ya yapmaya başladı.",
+     "gorsel": [
+      "File:Borgia Apartment 002.jpeg"
+     ]
+    },
+    {
+     "yazi": "Kutsal mızrak",
+     "metin": "Kaynaklara göre Bayezid, 1492'de Papa'ya kırk bin dukanın yanında Hristiyanlarca kutsal sayılan bir mızrak ucu da gönderdi. Amacı açıktı: Cem, Roma'dan hiçbir yere gitmemeliydi.",
+     "gorsel": [
+      "File:Sultan Gazi Bayezid Han II - السلطان الغازي بايزيد خان الثاني.jpg"
+     ]
+    },
+    {
+     "yazi": "Ocak 1495",
+     "metin": "1492'de papalığa Borgia ailesinden Altıncı Aleksandr geçti. Ama 1494'te Fransa Kralı Sekizinci Charles İtalya'ya girdi ve Papa'yı Cem'i teslim etmeye zorladı. 28 Ocak 1495'te Fransız ordusu, Cem'i de yanına alıp Napoli'ye doğru yürüdü.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "sefer",
+      "tema": "parsomen",
+      "cizgi": "akan",
+      "yakinlik": 2.0,
+      "zaman": [
+       {
+        "yazi": "Ocak 1495",
+        "bas": 0.0
+       },
+       {
+        "yazi": "Şubat 1495",
+        "bas": 0.55
+       }
+      ],
+      "rotalar": [
+       {
+        "yol": [
+         [
+          12.5,
+          41.9
+         ],
+         [
+          12.9,
+          41.6
+         ],
+         [
+          13.35,
+          41.47
+         ],
+         [
+          13.6,
+          41.3
+         ],
+         [
+          14.0,
+          41.1
+         ],
+         [
+          14.25,
+          40.85
+         ]
+        ],
+        "taraf": "dusman",
+        "bas": 0.05,
+        "bit": 0.85,
+        "takip": true
+       }
+      ],
+      "etiketler": [
+       {
+        "ad": "Roma",
+        "lon": 12.5,
+        "lat": 41.9,
+        "yan": "sol"
+       },
+       {
+        "ad": "Capua",
+        "lon": 14.21,
+        "lat": 41.1
+       },
+       {
+        "ad": "Napoli",
+        "lon": 14.25,
+        "lat": 40.85
+       }
+      ],
+      "son": "genel"
+     }
+    }
+   ]
+  },
+  {
+   "ad": "Dört yıl bekleyen tabut",
+   "sahneler": [
+    {
+     "yazi": "25 Şubat 1495",
+     "metin": "Yolda hastalanan Cem, 25 Şubat 1495'te Napoli'de öldü. Rivayete göre son günlerinde, Müslümanlara karşı kullanılacaksa canını alması için Allah'a dua etmişti.",
+     "gorsel": [
+      "File:Cem-in-italy.jpg"
+     ]
+    },
+    {
+     "yazi": "Yas",
+     "metin": "Haber İstanbul'a ulaşınca Bayezid resmî yas ilan etti. Kardeşini on üç yıl Avrupa'da tutturan padişah, onun naaşını geri istedi. Ama naaş için de pazarlık başladı.",
+     "gorsel": [
+      "File:Ottoman Sultan Bayezid II (miniature), from The Cream of Histories (Zubdat al-tawarikh) by Sayyid Luqman-i 'Ashuri.jpg"
+     ]
+    },
+    {
+     "yazi": "Dört yıl sonra",
+     "metin": "Cem'in naaşı ancak yaklaşık dört yıl sonra Osmanlı topraklarına getirilebildi. Bursa'da, Muradiye Külliyesi'ndeki türbeye gömüldü. Kendini sultan ilan ettiği şehre geri dönmüştü.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "takvim",
+      "filo": false,
+      "arka": "safak",
+      "yil": "Cem Sultan",
+      "aylar": [
+       "1495",
+       "1499"
+      ],
+      "cevir_bit": 0.55,
+      "rozet": "Bursa'ya dönüş"
+     }
+    },
+    {
+     "yazi": "Son",
+     "metin": "Fatih'in oğlu, bir imparatorluk için savaşmış ama hayatının en uzun yıllarını başkalarının elinde geçirmişti. Ağabeyi Bayezid ise 1512'ye kadar tahtta kaldı. Cem'in hikâyesi, Avrupa'da yüzyıllarca anlatılmaya devam etti.",
+     "gorsel": [
+      "File:Bursa (BM 1875,0710.795).jpg"
+     ]
+    }
+   ]
+  }
+ ],
+ "soru": "Sence Cem, Rodos'a gitmek yerine Kahire'de kalsaydı ne olurdu? Yorumlarda yaz.",
+ "etiketler": [
+  "cem sultan",
+  "ikinci bayezid",
+  "fatih sultan mehmed",
+  "1481",
+  "1495",
+  "rodos şövalyeleri",
+  "zizim",
+  "osmanlı tarihi belgesel",
+  "osmanlı şehzadeleri"
+ ]
+}

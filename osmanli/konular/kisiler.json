@@ -7517,5 +7517,692 @@
       "705"
     ],
     "stil": "animasyon"
+  },
+  {
+    "id": "seydi-ali-reis-1554",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Seydi Ali Reis 1554: Donanmasını Kaybeden Amiral ⚓",
+      "Seydi Ali Reis: Hindistan'dan Karadan Dönen Kaptan ⚓",
+      "1554 Hint Okyanusu: Gemisiz Kalan Osmanlı Amirali ⚓"
+    ],
+    "kapak": "DÖRT YIL YOL",
+    "kanca": "Amiral denize çıktı, karadan döndü. 1554'te Seydi Ali Reis donanmasını Hint Okyanusu'nda kaybetti. Ama eve dönmekten vazgeçmedi. Sence ne kadar yürüdü?",
+    "kanca_gorsel": [
+      "File:Kadırga Minyatür.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "1554",
+        "metin": "Görevi on beş kadırgayı Basra'dan Süveyş'e götürmekti. Hürmüz açıklarında Portekizliler yolunu kesti.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "antika",
+          "cizgi": "akan",
+          "yakinlik": 1.6,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  47.9,
+                  30.4
+                ],
+                [
+                  49.3,
+                  29.4
+                ],
+                [
+                  50.8,
+                  28.2
+                ],
+                [
+                  52.6,
+                  27.2
+                ],
+                [
+                  54.6,
+                  26.6
+                ],
+                [
+                  56.2,
+                  26.5
+                ]
+              ],
+              "taraf": "osmanli",
+              "bas": 0.05,
+              "bit": 0.75,
+              "takip": true,
+              "ikon": "gemi",
+              "gemi": 5
+            },
+            {
+              "yol": [
+                [
+                  58.5,
+                  24.9
+                ],
+                [
+                  57.6,
+                  25.6
+                ],
+                [
+                  56.6,
+                  26.2
+                ]
+              ],
+              "taraf": "dusman",
+              "bas": 0.45,
+              "bit": 0.78,
+              "ikon": "gemi",
+              "gemi": 3
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "Basra",
+              "lon": 47.8,
+              "lat": 30.5
+            },
+            {
+              "ad": "Hürmüz",
+              "lon": 56.27,
+              "lat": 27.1
+            }
+          ],
+          "carpisma": {
+            "lon": 56.4,
+            "lat": 26.4,
+            "bas": 0.8
+          },
+          "son": "carpisma"
+        }
+      },
+      {
+        "yazi": "Fırtına",
+        "metin": "Sonra büyük bir fırtına çıktı. Gemiler Hindistan'a sürüklendi ve Gücerat'ta karaya çıktı.",
+        "gorsel": [
+          "File:Map of the Indian Ocean and the China Sea was engraved in 1728 by Ibrahim Müteferrika.jpg"
+        ]
+      },
+      {
+        "yazi": "Kara yolu",
+        "metin": "Seydi Ali Reis gemileri bıraktı ve adamlarıyla karadan yola çıktı. Delhi, Kabil, Semerkant ve İran'dan geçti.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "basamak",
+          "baslik": "Karadan dönüş",
+          "ogeler": [
+            "Gücerat",
+            "Delhi · Lahor",
+            "Kabil",
+            "Semerkant · Buhara",
+            "Kazvin · Bağdat"
+          ]
+        }
+      },
+      {
+        "yazi": "1557",
+        "metin": "1557'de nihayet döndü ve yaşadıklarını Mir'âtü'l-Memâlik adlı kitapta anlattı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "takvim",
+          "filo": false,
+          "arka": "gece",
+          "yil": "Seydi Ali Reis",
+          "aylar": [
+            "1554",
+            "1557"
+          ],
+          "cevir_bit": 0.5,
+          "rozet": "Karadan dönüş"
+        }
+      }
+    ],
+    "soru": "Sence sen olsan gemileri bırakır mıydın?",
+    "etiketler": [
+      "seydi ali reis",
+      "mirat ül memalik",
+      "hint okyanusu",
+      "1554"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "halet-efendi-1822",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Halet Efendi 1822: Padişahın Sağ Kolu Nasıl Düştü? 🗡️",
+      "Halet Efendi: Başı İstanbul'da, Bedeni Konya'da 🗡️",
+      "İkinci Mahmud'un Gözdesi Halet Efendi'nin Sonu 🗡️"
+    ],
+    "kapak": "İKİ MEZAR",
+    "kanca": "Padişahın en yakını, başsız gömüldü. Halet Efendi, İkinci Mahmud'un en güçlü adamıydı. Ama 1822'de Konya'da öldürüldü. Sence onu kim bitirdi?",
+    "kanca_gorsel": [
+      "File:Mahmud II by John Young.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Paris",
+        "metin": "1803'te elçi olarak Napolyon'un Paris'ine gitti. Döndüğünde Fransızlara öfkeliydi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "harita",
+          "tema": "kizil",
+          "kamera": "kaydir",
+          "cizgi": "kalin",
+          "bulut": false,
+          "merkez": [
+            15.6,
+            45.0
+          ],
+          "genislik": 38,
+          "zoom": 1.05,
+          "etiketler": [
+            {
+              "ad": "İstanbul",
+              "lon": 28.98,
+              "lat": 41.01,
+              "yan": "sol",
+              "bas": 0.05
+            },
+            {
+              "ad": "Paris",
+              "lon": 2.35,
+              "lat": 48.85,
+              "yan": "sag",
+              "bas": 0.55
+            }
+          ],
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  28.98,
+                  41.01
+                ],
+                [
+                  26.5,
+                  42.0
+                ],
+                [
+                  23.3,
+                  42.7
+                ],
+                [
+                  20.4,
+                  44.8
+                ],
+                [
+                  16.4,
+                  48.2
+                ],
+                [
+                  11.5,
+                  48.1
+                ],
+                [
+                  8.0,
+                  48.6
+                ],
+                [
+                  2.35,
+                  48.85
+                ]
+              ],
+              "taraf": "osmanli",
+              "ikon": "yok",
+              "bas": 0.08,
+              "bit": 0.6
+            }
+          ],
+          "damga": {
+            "yazi": "Elçi",
+            "lon": 2.35,
+            "lat": 48.85,
+            "bas": 0.7,
+            "tip": "ferman",
+            "dx": 220,
+            "dy": 260
+          }
+        }
+      },
+      {
+        "yazi": "Devletin kâhyası",
+        "metin": "Padişahın güvenini kazandı. Sadrazamlar onun sözüyle gelip gitti. Ona 'devletin kâhyası' deniyordu.",
+        "gorsel": [
+          "File:Athanasios Karantz(ou)las - Sultan Mahmud II - Google Art Project.jpg"
+        ]
+      },
+      {
+        "yazi": "Düşüş",
+        "metin": "Tepedelenli'nin sonunu hazırlayanlardandı. Ama 1822'de yeniçeriler huzursuzdu, rakipleri güçlüydü. Önce Bursa'ya, sonra Konya'ya sürüldü.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "basamak",
+          "baslik": "Halet Efendi",
+          "ogeler": [
+            "Paris · 1803",
+            "Nişancı · 1811",
+            "Tepedelenli · 1822",
+            "Sürgün: Bursa, Konya"
+          ]
+        }
+      },
+      {
+        "yazi": "Kasım 1822",
+        "metin": "Kasım 1822'de padişahın emriyle Konya'da öldürüldü. Başı İstanbul'a getirildi ve Galata Mevlevihanesi'ne gömüldü.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "mekan",
+          "yer": "Galata Mevlevihanesi",
+          "bina": "cami",
+          "alt": "Kasım 1822",
+          "lon": 28.974,
+          "lat": 41.028,
+          "arka": "gece",
+          "minare": 2
+        }
+      }
+    ],
+    "soru": "Sence Halet Efendi'yi asıl kim bitirdi?",
+    "etiketler": [
+      "halet efendi",
+      "ikinci mahmud",
+      "galata mevlevihanesi",
+      "1822"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "midhat-pasa-1884",
+    "tur": "bilinen",
+    "baslik": [
+      "Midhat Paşa 1884: Anayasanın Mimarı Taif'te 📜",
+      "Midhat Paşa: Tahta Çıkardığı Padişahın Sürgünü 📜",
+      "Taif 1884: Midhat Paşa'nın Hücresinde Ne Oldu? 📜"
+    ],
+    "kapak": "GİZEMLİ SON",
+    "kanca": "İki padişahı indiren paşa, üçüncüsüne yenildi. Ama Midhat Paşa'nın sonu Taif'te gizemli kaldı. Sence bu bir cinayet miydi?",
+    "kanca_gorsel": [
+      "File:Nadar - Portrait of Midhat Pasha.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "1876",
+        "metin": "1876'da Abdülaziz ve Beşinci Murad tahttan indirildi. İkisinde de Midhat Paşa vardı. Sonra sadrazam oldu ve anayasa ilan edildi.",
+        "gorsel": [
+          "File:1877-01-15, La Ilustración Española y Americana, Constantinopla, Promulgación de la nueva Constitución en la Sublime Puerta, el 23 de diciembre último (cropped).jpg"
+        ]
+      },
+      {
+        "yazi": "Sürgün",
+        "metin": "Birkaç hafta sonra Abdülhamid onu görevden alıp yurt dışına sürdü.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "taraflar",
+          "taraflar": [
+            {
+              "ad": "Midhat Paşa",
+              "desen": "anahtar"
+            }
+          ],
+          "bant": "Anayasa",
+          "karsi": {
+            "ad": "İkinci Abdülhamid",
+            "desen": "hilal"
+          },
+          "arka": {
+            "merkez": [
+              29.0,
+              41.0
+            ],
+            "genislik": 6,
+            "tema": "antika"
+          }
+        }
+      },
+      {
+        "yazi": "1881",
+        "metin": "1881'de bir mahkeme onu Abdülaziz'in ölümünden suçlu buldu. İdam cezası hapse çevrildi ve paşa Taif'e gönderildi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "harita",
+          "tema": "kizil",
+          "kamera": "yaklas",
+          "cizgi": "kesikli",
+          "bulut": true,
+          "merkez": [
+            34.5,
+            31.0
+          ],
+          "genislik": 20,
+          "zoom": 1.08,
+          "odak": [
+            40.42,
+            21.27
+          ],
+          "etiketler": [
+            {
+              "ad": "İstanbul",
+              "lon": 28.98,
+              "lat": 41.01,
+              "yan": "sag",
+              "bas": 0.05
+            },
+            {
+              "ad": "Taif",
+              "lon": 40.42,
+              "lat": 21.27,
+              "yan": "sol",
+              "bas": 0.6
+            }
+          ],
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  28.98,
+                  41.0
+                ],
+                [
+                  26.4,
+                  40.1
+                ],
+                [
+                  25.5,
+                  37.0
+                ],
+                [
+                  29.0,
+                  33.0
+                ],
+                [
+                  32.3,
+                  31.3
+                ],
+                [
+                  32.55,
+                  29.9
+                ],
+                [
+                  35.0,
+                  27.5
+                ],
+                [
+                  37.5,
+                  24.5
+                ],
+                [
+                  39.17,
+                  21.5
+                ],
+                [
+                  40.42,
+                  21.27
+                ]
+              ],
+              "taraf": "dusman",
+              "bas": 0.1,
+              "bit": 0.75
+            }
+          ],
+          "damga": {
+            "yazi": "Sürgün",
+            "lon": 40.42,
+            "lat": 21.27,
+            "bas": 0.8,
+            "tip": "murekkep",
+            "dx": -260,
+            "dy": -320
+          }
+        }
+      },
+      {
+        "yazi": "Taif",
+        "metin": "1884'te hücresinde öldü. Resmî açıklama hastalıktı. Ama tarihçilerin çoğu boğdurulduğunu yazar.",
+        "gorsel": [
+          "File:WORMELEY(1893) p373 Midhat Pasha-colored.png"
+        ]
+      }
+    ],
+    "soru": "Sence Midhat Paşa'nın sonunu kim yazdı?",
+    "etiketler": [
+      "midhat paşa",
+      "taif",
+      "ikinci abdülhamid",
+      "1884"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "kemal-reis-1499",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Kemal Reis 1499: Venedik'i Durduran Kaptan ⚓",
+      "Kemal Reis: Piri Reis'in Amcası Venedik'e Karşı ⚓",
+      "Zonta 1499: Kemal Reis ve Birlikte Yanan Gemiler ⚓"
+    ],
+    "kapak": "ÜÇ GEMİ",
+    "kanca": "Venedik onu yenemedi, deniz yendi. 1499'da Kemal Reis, Zonta'da Venedik'le karşılaştı. Ama savaşı bir yangın belirledi. Sence nasıl?",
+    "kanca_gorsel": [
+      "File:Ottoman Sultan Bayezid II (miniature), from The Cream of Histories (Zubdat al-tawarikh) by Sayyid Luqman-i 'Ashuri.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Kemal Reis",
+        "metin": "Ege'de korsanlıkla ün yapan Kemal Reis'i İkinci Bayezid donanmaya aldı. Padişah İnebahtı'yı istiyordu.",
+        "gorsel": [
+          "File:Kadırga Minyatür.jpg"
+        ]
+      },
+      {
+        "yazi": "Ağustos 1499",
+        "metin": "Ağustos 1499'da iki donanma Mora kıyısında, Zonta önünde karşılaştı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "parsomen",
+          "cizgi": "kesikli",
+          "yakinlik": 1.8,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  24.9,
+                  37.6
+                ],
+                [
+                  24.0,
+                  36.9
+                ],
+                [
+                  23.0,
+                  36.3
+                ],
+                [
+                  22.2,
+                  36.45
+                ],
+                [
+                  21.85,
+                  36.75
+                ]
+              ],
+              "taraf": "osmanli",
+              "bas": 0.05,
+              "bit": 0.72,
+              "takip": true,
+              "ikon": "gemi",
+              "gemi": 6
+            },
+            {
+              "yol": [
+                [
+                  20.6,
+                  38.2
+                ],
+                [
+                  21.0,
+                  37.6
+                ],
+                [
+                  21.45,
+                  37.1
+                ],
+                [
+                  21.75,
+                  36.85
+                ]
+              ],
+              "taraf": "dusman",
+              "bas": 0.2,
+              "bit": 0.74,
+              "ikon": "gemi",
+              "gemi": 5
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "Modon",
+              "lon": 21.7,
+              "lat": 36.8,
+              "yan": "sol"
+            },
+            {
+              "ad": "Zonta",
+              "lon": 21.7,
+              "lat": 36.95
+            }
+          ],
+          "carpisma": {
+            "lon": 21.8,
+            "lat": 36.8,
+            "bas": 0.78
+          },
+          "son": "carpisma"
+        }
+      },
+      {
+        "yazi": "Yangın",
+        "metin": "Burak Reis'in gemisi iki Venedik gemisiyle kenetlendi. Çıkan yangında üçü de yandı ve Venedik saldırısı dağıldı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "plan",
+          "birlikler": [
+            {
+              "xy": [
+                540,
+                900
+              ],
+              "wh": [
+                240,
+                150
+              ],
+              "taraf": "osmanli",
+              "etiket": "Burak Reis"
+            },
+            {
+              "xy": [
+                200,
+                600
+              ],
+              "hedef": [
+                290,
+                900
+              ],
+              "wh": [
+                200,
+                120
+              ],
+              "taraf": "dusman",
+              "etiket": "Loredan",
+              "bas": 0.1,
+              "bit": 0.5
+            },
+            {
+              "xy": [
+                880,
+                600
+              ],
+              "hedef": [
+                790,
+                900
+              ],
+              "wh": [
+                200,
+                120
+              ],
+              "taraf": "dusman",
+              "etiket": "Armer",
+              "bas": 0.15,
+              "bit": 0.55
+            },
+            {
+              "xy": [
+                540,
+                1300
+              ],
+              "wh": [
+                300,
+                110
+              ],
+              "taraf": "osmanli",
+              "etiket": "Kemal Reis",
+              "etiket_ust": false
+            }
+          ],
+          "oklar": [
+            {
+              "bas_xy": [
+                540,
+                1220
+              ],
+              "son_xy": [
+                540,
+                1010
+              ],
+              "taraf": "osmanli",
+              "bas": 0.6
+            }
+          ]
+        }
+      },
+      {
+        "yazi": "İnebahtı",
+        "metin": "İnebahtı Osmanlı'ya geçti. Kemal Reis ise 1511'de bir fırtınada battı. Yeğeni Piri Reis onun dersini kitabına yazdı.",
+        "gorsel": [
+          "File:Kitab-i Bahriye Kingdom of Granada.png"
+        ]
+      }
+    ],
+    "soru": "Sence Kemal Reis'i asıl kim yendi?",
+    "etiketler": [
+      "kemal reis",
+      "zonta 1499",
+      "ikinci bayezid",
+      "piri reis"
+    ],
+    "stil": "animasyon"
   }
 ]

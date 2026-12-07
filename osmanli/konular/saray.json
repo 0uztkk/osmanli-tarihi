@@ -6393,5 +6393,474 @@
       "1786"
     ],
     "stil": "animasyon"
+  },
+  {
+    "id": "gelin-secimi-830",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Kassia 830: Bizans Tahtını Kaybettiren Cevap 🍎",
+      "Theophilos'un Gelin Seçimi: Elma Kime Gitti? 🍎",
+      "Bizans 830: Altın Elmayı Kaçıran Gelin Adayı 🍎"
+    ],
+    "kapak": "TEK CÜMLE",
+    "kanca": "Bir cümle, bir kadını tahttan etti. 830'da Bizans İmparatoru Theophilos, elinde altın bir elmayla gelinini seçiyordu. Ama bir aday susmadı. Sence ne dedi?",
+    "kanca_gorsel": [
+      "File:Walls of Constantinople 1.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "830",
+        "metin": "Saraya imparatorluğun dört bir yanından genç kızlar çağrıldı. Elmayı alan, imparatoriçe olacaktı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "mekan",
+          "yer": "Büyük Saray",
+          "bina": "saray",
+          "alt": "Konstantinopolis · 830",
+          "lon": 28.977,
+          "lat": 41.005,
+          "arka": "gunbatimi"
+        }
+      },
+      {
+        "yazi": "Kassia",
+        "metin": "Kaynaklara göre Theophilos, şair ruhlu Kassia'nın önünde durdu ve Havva'yı kastederek 'Kötülükler kadından geldi' dedi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "taraflar",
+          "taraflar": [
+            {
+              "ad": "Theophilos",
+              "desen": "bizans"
+            }
+          ],
+          "bant": "Altın elma",
+          "karsi": {
+            "ad": "Kassia",
+            "desen": "halka"
+          },
+          "arka": {
+            "merkez": [
+              28.98,
+              41.0
+            ],
+            "genislik": 3,
+            "tema": "gece"
+          }
+        }
+      },
+      {
+        "yazi": "Cevap",
+        "metin": "Kassia hemen karşılık verdi: 'Ama iyileri de kadından geldi.' Meryem'i kastediyordu. İmparator yüzünü çevirdi ve elmayı Theodora'ya verdi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "basamak",
+          "baslik": "Büyük Saray · 830",
+          "ogeler": [
+            "Theophilos: Kötülük kadından",
+            "Kassia: İyilik de kadından",
+            "Elma: Theodora"
+          ]
+        }
+      },
+      {
+        "yazi": "Manastır",
+        "metin": "Kassia tahtı kaybetti ama bir manastır kurup ilahiler yazdı. Bestelerinden biri bugün hâlâ Paskalya öncesi kiliselerde okunuyor.",
+        "gorsel": [
+          "File:Harald Jerichau - Konstantins søjle, den egyptiske obelisk, den blå Moske og Hagia Sophia.png"
+        ]
+      }
+    ],
+    "soru": "Sence Kassia o gün susmalı mıydı?",
+    "etiketler": [
+      "kassia",
+      "theophilos",
+      "bizans sarayı",
+      "830"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "hatice-sultan-melling",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Hatice Sultan ve Melling: Saraydan Çıkan Mektuplar ✒️",
+      "Hatice Sultan 1790'lar: Sarayını Yabancıya Verdi ✒️",
+      "Melling Kalfa: Sultanın Mimarı Neden Gitti? ✒️"
+    ],
+    "kapak": "GİDEN RESSAM",
+    "kanca": "Bir sultan, bir ressama mektup yağdırdı. Hatice Sultan, Boğaz'daki sarayını Melling adlı bir Avrupalıya emanet etti. Ama 1800'de bu iş birden bitti. Sence neden?",
+    "kanca_gorsel": [
+      "File:Vue de la Seconde Cour intérieur du Sérail - Melling Antoine Ignace - 1819.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "1791",
+        "metin": "Üçüncü Selim'in kız kardeşi Hatice Sultan'a 1791'de Defterdarburnu'nda bir saray verildi. Sultan onu baştan yenilemek istiyordu.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "mekan",
+          "yer": "Neşatabad Sarayı",
+          "bina": "saray",
+          "alt": "Defterdarburnu · 1791",
+          "lon": 29.03,
+          "lat": 41.05,
+          "arka": "safak"
+        }
+      },
+      {
+        "yazi": "Melling",
+        "metin": "Ağabeyi gibi o da Avrupa'ya meraklıydı. İşi, Danimarka elçiliğinde çalışan ressam Melling'e verdi.",
+        "gorsel": [
+          "File:Sultan lll. Selim.jpg"
+        ]
+      },
+      {
+        "yazi": "Mektuplar",
+        "metin": "Sultan sandalyeden bahçeye her ayrıntı için ona mektup yazdı. Bu mektuplar bugün kitap olarak yayımlandı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "basamak",
+          "baslik": "Sultanın mektupları",
+          "ogeler": [
+            "Sandalyeler",
+            "Kumaşlar",
+            "Bahçe",
+            "Köşkler"
+          ]
+        }
+      },
+      {
+        "yazi": "1802",
+        "metin": "1800'de Melling sultanın hizmetinden ayrıldı ve iki yıl sonra İstanbul'dan gitti. Sebebi net değil. Paris'te yayımladığı gravürler ise bugün çok ünlü.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "takvim",
+          "filo": false,
+          "arka": "parsomen",
+          "yil": "Melling",
+          "aylar": [
+            "1800",
+            "1819"
+          ],
+          "cevir_bit": 0.5,
+          "rozet": "Paris'te gravürler"
+        }
+      }
+    ],
+    "soru": "Sence Melling saraydan neden ayrıldı?",
+    "etiketler": [
+      "hatice sultan",
+      "melling",
+      "üçüncü selim",
+      "1791"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "donizetti-pasa-1828",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Donizetti Paşa: Mehterin Yerine Gelen İtalyan 🎺",
+      "İkinci Mahmud 1828: Saraya Gelen İtalyan Bandocu 🎺",
+      "Mahmudiye Marşı: Osmanlı Marşını Kim Yazdı? 🎺"
+    ],
+    "kapak": "YENİ MARŞ",
+    "kanca": "Mehteri susturan padişah bir İtalyan getirdi. 1828'de İkinci Mahmud, Giuseppe Donizetti'yi çağırdı. Ama ondan tek bir şey istiyordu. Sence neydi?",
+    "kanca_gorsel": [
+      "File:Portrait of Sultan Mahmud II of Turkey.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "1826",
+        "metin": "1826'da Yeniçeri Ocağı kaldırıldı ve mehter de sustu. Yeni ordu yeni bir müzik istiyordu.",
+        "gorsel": [
+          "File:Levni mehter.jpg"
+        ]
+      },
+      {
+        "yazi": "Donizetti",
+        "metin": "Ünlü besteci Gaetano Donizetti'nin ağabeyi, Bergamolu Giuseppe geldi ve askerlere nota öğretti.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "harita",
+          "tema": "parsomen",
+          "kamera": "uzaklas",
+          "cizgi": "kesikli",
+          "bulut": false,
+          "merkez": [
+            20.0,
+            43.0
+          ],
+          "genislik": 22,
+          "zoom": 1.06,
+          "etiketler": [
+            {
+              "ad": "Bergamo",
+              "lon": 9.67,
+              "lat": 45.7,
+              "yan": "sag",
+              "bas": 0.05
+            },
+            {
+              "ad": "İstanbul",
+              "lon": 28.98,
+              "lat": 41.01,
+              "yan": "sol",
+              "bas": 0.6
+            }
+          ],
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  9.67,
+                  45.7
+                ],
+                [
+                  13.5,
+                  45.5
+                ],
+                [
+                  17.0,
+                  44.5
+                ],
+                [
+                  21.0,
+                  43.3
+                ],
+                [
+                  25.0,
+                  42.2
+                ],
+                [
+                  28.98,
+                  41.01
+                ]
+              ],
+              "taraf": "dusman",
+              "ikon": "yok",
+              "bas": 0.1,
+              "bit": 0.7
+            }
+          ],
+          "damga": {
+            "yazi": "1828",
+            "lon": 28.98,
+            "lat": 41.01,
+            "bas": 0.75,
+            "tip": "muhur",
+            "dx": -200,
+            "dy": -260
+          }
+        }
+      },
+      {
+        "yazi": "Mahmudiye",
+        "metin": "Padişah için Mahmudiye Marşı'nı besteledi. Marş, törenlerde çalınan resmî marş oldu.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "basamak",
+          "baslik": "Sarayın yeni sesi",
+          "ogeler": [
+            "1826: Mehter susar",
+            "1828: Donizetti gelir",
+            "Mahmudiye Marşı",
+            "Mecidiye Marşı"
+          ]
+        }
+      },
+      {
+        "yazi": "Paşa",
+        "metin": "Abdülmecid için de Mecidiye Marşı'nı yazdı, paşa unvanı aldı ve İstanbul'da öldü.",
+        "gorsel": [
+          "File:Sultan Abdülmecid - Google Art Project.jpg"
+        ]
+      }
+    ],
+    "soru": "Sence mehterin susması doğru muydu?",
+    "etiketler": [
+      "donizetti paşa",
+      "ikinci mahmud",
+      "mahmudiye marşı",
+      "1828"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "safiye-elizabeth-1599",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Safiye Sultan ve Elizabeth: İki Kadının Mektubu 💌",
+      "Safiye Sultan 1599: Londra'dan Gelen Araba 💌",
+      "Birinci Elizabeth'in İstanbul'daki Mektup Dostu 💌"
+    ],
+    "kapak": "ORTAK DÜŞMAN",
+    "kanca": "İki güçlü kadın birbirini hiç görmedi. Ama Safiye Sultan ile Birinci Elizabeth mektuplaştı. 1599'da İstanbul'a bir araba geldi. Sence kimin içindi?",
+    "kanca_gorsel": [
+      "File:Unknown - Portrait of sultan Mehmed III (1595–1603) - MP 4089 - National Museum in Warsaw.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Ortak düşman",
+        "metin": "Safiye, Üçüncü Mehmed'in annesiydi. İngiltere ise İspanya'ya karşı Osmanlı dostluğu arıyordu.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "taraflar",
+          "taraflar": [
+            {
+              "ad": "Osmanlı",
+              "desen": "hilal"
+            },
+            {
+              "ad": "İngiltere",
+              "desen": "kanat"
+            }
+          ],
+          "bant": "Ortak düşman",
+          "karsi": {
+            "ad": "İspanya",
+            "desen": "kartal"
+          },
+          "arka": {
+            "merkez": [
+              10.0,
+              43.0
+            ],
+            "genislik": 36,
+            "tema": "kizil"
+          }
+        }
+      },
+      {
+        "yazi": "Mektuplar",
+        "metin": "Safiye, Elizabeth'e dostça mektuplar ve hediyeler gönderdi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "harita",
+          "tema": "gece",
+          "kamera": "kaydir",
+          "cizgi": "akan",
+          "bulut": true,
+          "merkez": [
+            13.0,
+            45.0
+          ],
+          "genislik": 48,
+          "zoom": 1.05,
+          "etiketler": [
+            {
+              "ad": "İstanbul",
+              "lon": 28.98,
+              "lat": 41.01,
+              "yan": "sol",
+              "bas": 0.05
+            },
+            {
+              "ad": "Londra",
+              "lon": -0.13,
+              "lat": 51.5,
+              "yan": "sag",
+              "bas": 0.65
+            }
+          ],
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  28.98,
+                  41.0
+                ],
+                [
+                  26.4,
+                  40.1
+                ],
+                [
+                  24.0,
+                  36.8
+                ],
+                [
+                  15.0,
+                  36.8
+                ],
+                [
+                  5.0,
+                  37.6
+                ],
+                [
+                  -5.6,
+                  36.0
+                ],
+                [
+                  -9.6,
+                  38.7
+                ],
+                [
+                  -9.4,
+                  43.2
+                ],
+                [
+                  -5.0,
+                  48.4
+                ],
+                [
+                  -1.0,
+                  50.5
+                ],
+                [
+                  0.5,
+                  51.3
+                ]
+              ],
+              "taraf": "osmanli",
+              "bas": 0.08,
+              "bit": 0.78
+            }
+          ]
+        }
+      },
+      {
+        "yazi": "1599",
+        "metin": "1599'da gelen İngiliz gemisinde padişaha bir org, valide sultana ise süslü bir araba vardı.",
+        "gorsel": [
+          "File:İstanbul, 1629 (Kitab-ı Bahriye).jpg"
+        ]
+      },
+      {
+        "yazi": "Araba",
+        "metin": "Rivayete göre Safiye arabayı şehir gezilerinde kullandı. İki kadın, diplomasiyi kendi mektuplarıyla da yürütüyordu.",
+        "gorsel": [
+          "File:Imperial Harem, Topkapı Palace, Istanbul.jpg"
+        ]
+      }
+    ],
+    "soru": "Sence bu mektuplar siyaset miydi, dostluk mu?",
+    "etiketler": [
+      "safiye sultan",
+      "birinci elizabeth",
+      "üçüncü mehmed",
+      "1599"
+    ],
+    "stil": "animasyon"
   }
 ]
