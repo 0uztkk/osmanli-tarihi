@@ -74,6 +74,46 @@ def sure_tahmini(konu):
     return govde + KAPANIS_TIPIK, govde + KAPANIS_EN_COK, govde
 
 
+TARZLAR = {"minyatur", "golge", "lowpoly", "harita", "sefer", "gorsel"}
+HARITA_AILESI = {"harita", "sefer"}   # bilgi animasyonları (harita, sefer, mekan, takvim, taraflar, basamak, plan)
+MINYATUR_SAHNE = {"divan", "taht", "harem", "bahce", "kapi", "kadi", "ziyafet"}
+MINYATUR_ROL = {"padisah", "vezir", "sadrazam", "kadi", "yeniceri", "bostanci", "cariye", "valide", "ulak", "halk", "cellat",
+                "agha", "elci"}
+EYLEMLER = {None, "kol_kaldir", "el_uzat", "egil", "yuru", "bas_cevir"}
+
+
+def sahne_tarzi(sh):
+    """Sahnenin görsel tarzı: açık 'tarz' alanı, yoksa animasyon türünden ya da görselden çıkarılır."""
+    if sh.get("tarz"):
+        return sh["tarz"]
+    a = sh.get("anim") or {}
+    if a.get("tip") in ("minyatur", "golge", "lowpoly"):
+        return a["tip"]
+    if a.get("tip") == "sefer":
+        return "sefer"
+    if a:
+        return "harita"
+    g = sh.get("gorsel") or ["-"]
+    return "gorsel" if g != ["-"] else None
+
+
+def tarz_spec_hatalari(a):
+    h = []
+    if a.get("tip") == "minyatur":
+        if a.get("sahne", "divan") not in MINYATUR_SAHNE:
+            h.append(f"minyatür sahnesi '{a.get('sahne')}' yok ({', '.join(sorted(MINYATUR_SAHNE))})")
+        for f in a.get("figurler", []):
+            if f.get("rol", "halk") not in MINYATUR_ROL:
+                h.append(f"minyatür rolü '{f.get('rol')}' yok")
+            if f.get("eylem") not in EYLEMLER:
+                h.append(f"minyatür eylemi '{f.get('eylem')}' yok")
+            if not (0 <= f.get("x", 0.5) <= 1 and 0 <= f.get("y", 0.8) <= 1):
+                h.append("minyatür figürü tablonun dışında (x, y 0-1 olmalı)")
+            if f.get("y", 0.8) < 0.45:
+                h.append(f"minyatür figürü çok yukarıda (y={f.get('y')}): güvenli alanın üstünde kalır")
+    return h
+
+
 def denetle(konu, kategori):
     kirmizi, sari = [], []
     K, S = kirmizi.append, sari.append
@@ -151,6 +191,21 @@ def denetle(konu, kategori):
         g = s.get("gorsel", ["-"])
         if g == ["-"] and not a:
             S(f"sahne {i}: ne görsel ne animasyon (düz yazı sahnesi)")
+    # --- görsel tarzlar: en fazla 2 tarz + harita/sefer ailesi; tarz alanları geçerli mi ---
+    tarzlar = set()
+    for i, sh in enumerate([{"anim": konu.get("kanca_anim"), "gorsel": konu.get("kanca_gorsel")}] + sahneler):
+        t = sahne_tarzi(sh)
+        if sh.get("tarz") and sh["tarz"] not in TARZLAR:
+            K(f"sahne {i}: bilinmeyen tarz '{sh['tarz']}' (geçerli: {', '.join(sorted(TARZLAR))})")
+        if t and t not in HARITA_AILESI:
+            tarzlar.add(t)
+        for hata in tarz_spec_hatalari(sh.get("anim") or {}):
+            K(f"sahne {i}: {hata}")
+    if len(tarzlar) > 2:
+        K(f"{len(tarzlar)} farklı tarz ({', '.join(sorted(tarzlar))}); bir Shorts'ta en fazla 2 tarz + harita/sefer")
+    if konu.get("stil") and konu["stil"] not in TARZLAR | {"animasyon", "klasik"}:
+        K(f"bilinmeyen ana stil '{konu['stil']}'")
+
     anim = sum(1 for s in sahneler if s.get("anim"))
     if anim == 0:
         S("hiç animasyonlu sahne yok (1-3 önerilir)")
