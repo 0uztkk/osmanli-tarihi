@@ -1729,6 +1729,10 @@ def _cesit(spec):
 
 
 def hazirla(spec, sure=6.0):
+    if spec.get("tip") == "minyatur":   # ayrı modülde (minyatür tarzı); geç yüklenir
+        import minyatur
+        sp = dict(spec, _sure=sure)
+        return minyatur.Minyatur(sp)
     if harita_mekan_mi(spec):   # şehir içi düz harita yerine bina silueti
         spec = haritadan_mekan(spec)
     spec = _cesit(dict(spec))

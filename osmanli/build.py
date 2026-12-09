@@ -71,6 +71,9 @@ def emojisiz(s):
 
 # ---------------------------------------------------------------- konu seçimi
 def konu_sec(kategori, seed, konu_id=""):
+    if konu_id.startswith("deneme/"):   # yeni tarz denemeleri: bankaya girmeyen konu dosyası (osmanli/deneme/<ad>.json)
+        with open(os.path.join(HERE, konu_id + ".json"), encoding="utf-8") as f:
+            return json.load(f)
     with open(os.path.join(HERE, "konular", f"{kategori}.json"), encoding="utf-8") as f:
         konular = json.load(f)
     if konu_id:
@@ -441,6 +444,30 @@ def kapanis_karti(d, yazi, gecen):
 ACILIS = 0.8   # sn: açılış hareketi
 
 
+_MUREKKEP = None
+
+
+def tarz_gecisi(s):
+    a = s.get("anim")
+    return a is not None and getattr(a, "spec", {}).get("tip") in ("minyatur", "golge")
+
+
+def murekkep_maskesi(p):
+    """Mürekkep lekesi gibi yayılan geçiş maskesi (L): p=0 eski sahne, p=1 yeni sahne."""
+    global _MUREKKEP
+    if _MUREKKEP is None:
+        rng = np.random.default_rng(42)
+        g = rng.random((H // 24, W // 24)).astype(np.float32)
+        g = np.array(Image.fromarray((g * 255).astype(np.uint8)).resize((W, H), Image.BICUBIC).filter(ImageFilter.GaussianBlur(18)),
+                     dtype=np.float32) / 255
+        yy, xx = np.mgrid[0:H, 0:W]
+        r = np.sqrt(((xx - W / 2) / W) ** 2 + ((yy - H * 0.5) / H) ** 2)   # ortadan dışa
+        _MUREKKEP = 0.6 * (r / r.max()) + 0.4 * (g - g.min()) / (g.max() - g.min() + 1e-6)
+    esik = p * 1.15
+    m = np.clip((esik - _MUREKKEP) / 0.06, 0, 1)
+    return Image.fromarray((m * 255).astype(np.uint8))
+
+
 def render(sahneler, toplam, kategori, kapak, vid_yol):
     global GOLGE
     GOLGE = GOLGE or golge_katmani()
@@ -458,9 +485,15 @@ def render(sahneler, toplam, kategori, kapak, vid_yol):
         bitis = sahneler[i + 1]["bas"] if i + 1 < len(sahneler) else toplam
         yerel = min(1.0, max(0.0, (t - s["bas"]) / max(0.1, bitis - s["bas"])))
         kare = sahne_kare(s, yerel, i)
-        if i > 0 and t - s["bas"] < GECIS:   # yumuşak geçiş
+        tarz_g = i > 0 and (tarz_gecisi(sahneler[i - 1]) or tarz_gecisi(s))
+        g_sure = 0.6 if tarz_g else GECIS
+        if i > 0 and t - s["bas"] < g_sure:   # yumuşak geçiş
             onceki = sahneler[i - 1]
-            kare = Image.blend(sahne_kare(onceki, 1.0, i - 1), kare, (t - s["bas"]) / GECIS)
+            p = (t - s["bas"]) / g_sure
+            if tarz_g:   # minyatür/gölge: mürekkep yayılır gibi
+                kare = Image.composite(kare, sahne_kare(onceki, 1.0, i - 1), murekkep_maskesi(p))
+            else:
+                kare = Image.blend(sahne_kare(onceki, 1.0, i - 1), kare, p)
         if i == 0 and t < ACILIS:   # açılış: ilk karede hareket olsun (yakından hızla geri çekilen kamera)
             z = 1 + 0.22 * (1 - yumusak(t / ACILIS))
             ww, hh = W / z, H / z
@@ -676,7 +709,7 @@ def main():
 
     hazir = {}
     sahneler = []
-    kutu = konu.get("stil", "animasyon") == "animasyon"   # yeni altyazı stili artık her videoda
+    kutu = konu.get("stil", "animasyon") != "klasik"   # kanal imzası altyazı her tarzda aynı (stil: ana tarz adı)
     import animasyon, pixabay
     animasyon.YIL = pixabay.konu_yili(konu)
     print(f"Pixabay: {'açık' if pixabay.var() else 'kapalı'}, konu yılı: {animasyon.YIL}", flush=True)

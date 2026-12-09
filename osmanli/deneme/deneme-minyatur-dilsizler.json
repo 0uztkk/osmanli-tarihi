@@ -1,0 +1,130 @@
+{
+  "id": "deneme-minyatur-dilsizler",
+  "baslik": [
+    "Sarayda Neden İşaret Dili Konuşulurdu? 🤫",
+    "Osmanlı Sarayının Dilsizleri 🤫",
+    "Padişahın Huzurunda Sessizlik 🤫"
+  ],
+  "kanca": "Sence padişahın huzurunda konuşmak neden neredeyse yasaktı? Topkapı'da insanlar işaret diliyle anlaşırdı.",
+  "sahneler": [
+    {
+      "yazi": "Sessizlik",
+      "metin": "Padişahın huzurunda yüksek sesle konuşmak saygısızlık sayılırdı. Sarayın iç bölümlerinde derin bir sessizlik hüküm sürerdi.",
+      "gorsel": [
+        "-"
+      ],
+      "anim": {
+        "tip": "minyatur",
+        "sahne": "taht",
+        "kamera": "yaklas",
+        "odak": [
+          0.5,
+          0.58
+        ],
+        "figurler": [
+          {
+            "rol": "padisah",
+            "x": 0.5,
+            "y": 0.6,
+            "poz": "otur",
+            "yon": -1
+          },
+          {
+            "rol": "agha",
+            "x": 0.2,
+            "y": 0.76,
+            "yon": 1,
+            "eylem": "egil",
+            "bas": 0.3
+          },
+          {
+            "rol": "agha",
+            "x": 0.8,
+            "y": 0.76,
+            "yon": -1,
+            "eylem": "egil",
+            "bas": 0.45
+          },
+          {
+            "rol": "vezir",
+            "x": 0.4,
+            "y": 0.9,
+            "yon": 1,
+            "eylem": "yuru",
+            "bas": 0.05,
+            "bit": 0.6,
+            "dx": 0.06
+          }
+        ]
+      },
+      "tarz": "minyatur"
+    },
+    {
+      "yazi": "Dilsizler",
+      "metin": "Sarayda işitme engelli kişiler de görev yapardı. Onlara dilsizler denirdi.",
+      "gorsel": [
+        "-"
+      ],
+      "tarz": "minyatur",
+      "anim": {
+        "tip": "minyatur",
+        "sahne": "harem",
+        "kamera": "kaydir",
+        "figurler": [
+          {
+            "rol": "agha",
+            "x": 0.3,
+            "y": 0.82,
+            "yon": 1,
+            "eylem": "el_uzat",
+            "bas": 0.2
+          },
+          {
+            "rol": "agha",
+            "x": 0.66,
+            "y": 0.84,
+            "yon": -1,
+            "eylem": "kol_kaldir",
+            "bas": 0.45
+          },
+          {
+            "rol": "cariye",
+            "x": 0.84,
+            "y": 0.7,
+            "yon": -1,
+            "eylem": "bas_cevir",
+            "bas": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "yazi": "İşaret dili",
+      "metin": "Dilsizlerin kullandığı işaret dili, saraydaki başka görevliler ve hatta bazı padişahlar tarafından da öğrenildi.",
+      "gorsel": [
+        "File:Frontispiece (folio 1v-2r). Ottoman court scene. Khusrau and Shirin, 1498–99 CE (MET 69.27).jpg"
+      ],
+      "tarz": "gorsel"
+    },
+    {
+      "yazi": "Bilinen ilk örnekler",
+      "metin": "Osmanlı saray işaret dili, tarihte kaydı bulunan en eski işaret dili topluluklarından biri olarak araştırmacıların ilgisini çekiyor.",
+      "gorsel": [
+        "File:Topkapı Sarayı.jpg"
+      ],
+      "tarz": "gorsel"
+    }
+  ],
+  "soru": "Bunu daha önce duymuş muydun?",
+  "etiketler": [
+    "osmanlı sarayı",
+    "işaret dili",
+    "topkapı sarayı"
+  ],
+  "tur": "bilinen",
+  "kapak": "KONUŞMAK YASAK",
+  "kanca_gorsel": [
+    "File:Lucjan Wędrychowski - Audience of a Polish envoy before the Ottoman Sultan.jpg"
+  ],
+  "stil": "minyatur"
+}
