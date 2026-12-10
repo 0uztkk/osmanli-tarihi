@@ -77,3 +77,43 @@ python3 osmanli/araclar/shorts_kontrol.py --sira --kirmizi   # sırası gelecek 
 3. Başlık (≤50), kapak (2-3 kelime), 4 sahne (vuruş 4. sahnede), kısa döngü sorusu.
 4. `title_tr.py`, `hookscore_tr.py`, **`shorts_kontrol.py --konu <id>`**: kırmızı kalmayana kadar düzelt.
 5. `KONU=<id> KATEGORI=<kat> python3 osmanli/build.py` hatasız çalışsın.
+
+## 8. Görsel tarzlar (konuya göre seçim)
+
+Her konuda `stil` alanı ana tarzı, her sahnede `tarz` alanı o sahnenin tarzını söyler
+(`minyatur`, `golge`, `harita`, `sefer`, `gorsel`; `lowpoly` henüz yok). Alanı olmayan eski konular bugünkü gibi çalışır.
+
+| Konu | Ana tarz | Nasıl |
+|---|---|---|
+| saray, harem, entrika, padişah-vezir, divan, ziyafet, elçi kabulü | `minyatur` | 1-2 sahne minyatür, kalanı gerçek tablo/harita |
+| idam, suikast, zehir, boğdurma, gece baskını, gizli görüşme, gizem | `golge` | karanlık an(lar) gölge oyunu; aydınlık anlar tablo |
+| savaş, kuşatma, deniz savaşı | `sefer`/`harita` | yürüyüş sefer ya da harita; çarpışma anı `golge` (dekor `ordu`, arka `gunbatimi`) olabilir |
+
+Kurallar:
+- **Bir Shorts'ta en fazla 2 tarz + harita/sefer** (`gorsel` = gerçek tablo da bir tarz sayılır). shorts_kontrol.py denetler.
+- Ortak imza her tarzda aynı: altyazı, kanca yazısı, seri başlığı, ilerleme çizgisi, sıcak renk tonu.
+- Geçişler kendiliğinden temaya uyar: minyatüre giriş/çıkışta mürekkep yayılması, gölge oyununda perde kararması.
+- Figürler gerçek portre değildir; kimlik kıyafetten ve konumdan anlaşılır. Yaşayan kişi yok.
+- Hilal bayrağı ve arma 19. yüzyıl öncesi konularda yıldızsızdır.
+
+Minyatür sahnesi (`anim`):
+```json
+{"tip": "minyatur", "sahne": "divan|taht|harem|bahce|kapi|kadi|ziyafet", "kamera": "yaklas|kaydir|uzaklas",
+ "odak": [0.5, 0.6], "levha": "DİVAN-I HÜMAYUN",
+ "figurler": [{"rol": "padisah", "x": 0.5, "y": 0.62, "poz": "otur|ayakta", "yon": -1,
+               "eylem": "kol_kaldir|el_uzat|egil|yuru|bas_cevir", "bas": 0.3, "bit": 0.7, "dx": 0.1}]}
+```
+Roller: padisah, vezir, sadrazam, kadi, yeniceri, bostanci, cariye, valide, ulak, halk, cellat, agha, elci.
+`figurler` verilmezse sahnenin hazır kadrosu kullanılır. Figür `y` (ayak hizası) 0.55-0.95 arası (güvenli alan).
+
+Gölge oyunu sahnesi:
+```json
+{"tip": "golge", "arka": "perde|gunbatimi|ay", "dekor": "saray|oda|sokak|zindan|ordu", "kamera": "yaklas",
+ "figurler": [{"rol": "cellat", "x": 0.62, "y": 0.8, "yon": -1, "eylem": "kol_kaldir|el_uzat|egil|yuru|dus",
+               "bas": 0.4, "esya": "ip|hancer|kadeh|mesale|kilic|mektup"}]}
+```
+Figürler `y` 0.78-0.84 (zemin çizgisi), en fazla 3 figür; `dekor: ordu` figürsüz de çalışır (yürüyen saflar).
+
+Harita/sefer ekleri: `sayaclar` [{"yazi": "asker", "deger": 80000, "taraf": "osmanli", "bas": 0.2}],
+`konum`: true (köşede konum haritası), `hava`: "kar|yagmur|sis", `carpisma.kazanan`: "osmanli|dusman" (sancak dikilir).
+Rölyef, nehir ve göller kendiliğinden çizilir.
