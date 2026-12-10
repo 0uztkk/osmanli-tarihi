@@ -1,0 +1,29 @@
+Kategori: savaslar  Konu: yenisehir-1513
+  Görsel: File:Portraits of Selim I, in 1524 (contemporary) and 1579.jpg  ← 'File:Portraits of Selim I, in 1524 (contemporary) and 1579.jpg'
+  Görsel: File:Sultan Gazi Bayezid Han II - السلطان الغازي بايزيد خان الثاني.jpg  ← 'File:Sultan Gazi Bayezid Han II - السلطان الغازي بايزيد خان الثاني.jpg'
+  Görsel: File:Ottoman Sultan Bayezid II (miniature), from The Cream of Histories (Zubdat al-tawarikh) by Sayyid Luqman-i 'Ashuri.jpg  ← 'File:Ottoman Sultan Bayezid II (miniature), from The Cream of Histories (Zubdat al-tawarikh) by Sayyid Luqman-i 'Ashuri.jpg'
+Kapanış: oneri
+Seslendirme sesi: tr-TR-Chirp3-HD-Charon
+Pixabay: açık, konu yılı: 1512
+Süre: 46.7 sn, kare: 1402
+{
+  "title": "Yenişehir Ovası 1513: Kardeşler Karşı Karşıya ⚔️",
+  "description": "Babası onu istiyordu, ordu kardeşini. 1513'te Şehzade Ahmed tahtı kardeşi Selim'den almak için savaşa girdi. Kaybeden ölecekti. Sence kim kazandı?\nOsmanlı tarihi: Yenişehir Savaşı, Şehzade Ahmed ve Yavuz Sultan Selim hakkında kısa bir hikâye.\n\nAhmed Amasya'da sancakbeyiydi ve babası İkinci Bayezid onu veliaht görüyordu. Ama 1512'de yeniçeriler Selim'i tahta çıkardı. 1513 baharında Ahmed ordusuyla batıya yürüdü. Selim onu Bursa'nın doğusunda, Yenişehir ovasında karşıladı. Savaş kısa sürdü. Ahmed'in ordusu dağıldı ve kendisi kaçamadan yakalandı. Selim ağabeyini boğdurttu. Kardeşi Korkut da kısa süre önce aynı sonu görmüştü. Artık tahtın tek sahibi Yavuz'du.\n\nSıradaki Osmanlı hikâyesi hangisi olsun? Hangi olayı merak ediyorsan yorumlara yaz.\n\nOsmanlı tarihinden savaşlar, isyanlar, saray hayatı ve tarihe yön veren insanlar; her gün yeni bir hikâye. Rivayetleri rivayet, bilgileri bilgi olarak anlatıyoruz. Abone olmayı unutma!\n\nGörseller: Wikimedia Commons'taki kamu malı eserler (1585-90 artist, Original, Ottoman artisits, 16th century)\n\n#osmanlı #osmanlıtarihi #tarih #osmanlısavaşları #shorts",
+  "tags": [
+    "yenişehir savaşı",
+    "şehzade ahmed",
+    "yavuz sultan selim",
+    "1513",
+    "osmanlı tarihi",
+    "osmanlı",
+    "tarih",
+    "türk tarihi",
+    "osmanlı imparatorluğu",
+    "tarih shorts"
+  ],
+  "categoryId": "27",
+  "konu": "yenisehir-1513",
+  "kategori": "savaslar",
+  "sesli": true,
+  "kapanis": "oneri"
+}
