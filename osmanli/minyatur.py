@@ -95,7 +95,15 @@ def hali(d, x0, y0, x1, y1, zemin=KIRMIZI, kenar=LACIVERT):
     cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
     rx, ry = (x1 - x0) * 0.18, (y1 - y0) * 0.2
     d.polygon([(cx, cy - ry), (cx + rx, cy), (cx, cy + ry), (cx - rx, cy)], fill=LACIVERT, outline=ALTIN, width=3)
-    d.ellipse([cx - rx * 0.35, cy - ry * 0.35, cx + rx * 0.35, cy + ry * 0.35], fill=ALTIN)
+    for i in range(12):   # madalyonda rumi yapraklar
+        aa = i * math.pi / 6
+        px, py = cx + math.cos(aa) * rx * 0.55, cy + math.sin(aa) * ry * 0.55
+        d.ellipse([px - rx * 0.09, py - ry * 0.05, px + rx * 0.09, py + ry * 0.05], fill=(236, 196, 120))
+    d.ellipse([cx - rx * 0.35, cy - ry * 0.35, cx + rx * 0.35, cy + ry * 0.35], fill=ALTIN, outline=MUREKKEP)
+    d.ellipse([cx - rx * 0.2, cy - ry * 0.2, cx + rx * 0.2, cy + ry * 0.2], fill=KIRMIZI)
+    for (kx, ky, sx, sy) in ((x0 + k, y0 + k, 1, 1), (x1 - k, y0 + k, -1, 1), (x0 + k, y1 - k, 1, -1), (x1 - k, y1 - k, -1, -1)):
+        d.pieslice([kx - rx * 0.6, ky - ry * 0.6, kx + rx * 0.6, ky + ry * 0.6], 0 if sx > 0 and sy > 0 else (90 if sx < 0 and sy > 0 else (270 if sx > 0 else 180)),
+                   90 if sx > 0 and sy > 0 else (180 if sx < 0 and sy > 0 else (360 if sx > 0 else 270)), fill=LACIVERT, outline=ALTIN, width=2)
 
 
 def kemer(d, x0, y0, x1, y1, ic=LACIVERT, kafes=False, cerceve=ALTIN):
@@ -113,7 +121,12 @@ def kemer(d, x0, y0, x1, y1, ic=LACIVERT, kafes=False, cerceve=ALTIN):
         nok.append((x1 - w / 2 * t, omuz - (omuz - tepe) * math.sin(t * math.pi / 2)))
     nok += [(x1, omuz), (x1, y1)]
     d.polygon(nok, fill=ic, outline=cerceve)
+    for k in range(6):   # derinlik: içe doğru koyulaşan halkalar
+        t = (k + 1) / 7
+        ic_nok = [((x - (x0 + x1) / 2) * (1 - t * 0.12) + (x0 + x1) / 2, y + (y1 - y) * 0 + t * (w * 0.02)) for x, y in nok]
+        d.polygon(ic_nok, fill=tuple(int(c * (0.96 - t * 0.05)) for c in ic) + (60,))
     d.line(nok + [nok[0]], fill=cerceve, width=4)
+    d.line([(p[0] + 6, p[1] + 3) for p in nok[1:-1]], fill=tuple(int(c * 0.6) for c in cerceve), width=2)
     if kafes:   # altın kafes pencere
         for k in range(1, 6):
             xx = x0 + w * k / 6
@@ -179,6 +192,54 @@ def sedir(d, x0, y0, x1, y1):
         x += (y1 - y0) * 1.2
     for k in range(int((x1 - x0) // 40)):
         d.ellipse([x0 + 20 + k * 40 - 4, (y0 + y1) / 2 - 4, x0 + 20 + k * 40 + 4, (y0 + y1) / 2 + 4], fill=ALTIN)
+
+
+def mukarnas(d, x0, x1, y, h, renk=BEYAZ):
+    """Mukarnas kuşağı: iki sıra küçük sivri niş, içleri gölgeli."""
+    w = h * 0.9
+    for sira in range(2):
+        x = x0 - (w / 2 if sira else 0)
+        yy = y + sira * h * 0.5
+        while x < x1:
+            p = [(x, yy + h * 0.5), (x, yy + h * 0.2), (x + w / 2, yy), (x + w, yy + h * 0.2), (x + w, yy + h * 0.5)]
+            d.polygon(p, fill=(206, 194, 168) if sira else renk, outline=ALTIN_KOYU)
+            d.polygon([(x + w * 0.2, yy + h * 0.5), (x + w * 0.2, yy + h * 0.28), (x + w / 2, yy + h * 0.14), (x + w * 0.8, yy + h * 0.28),
+                       (x + w * 0.8, yy + h * 0.5)], fill=(150, 136, 110))
+            x += w
+
+
+def yazi_kusagi(d, x0, y0, x1, y1):
+    """Lacivert zemin üzerinde altın kıvrımlı süsleme kuşağı (okunur yazı değil, hat süsü)."""
+    d.rectangle([x0, y0, x1, y1], fill=LACIVERT, outline=ALTIN, width=3)
+    h = y1 - y0
+    rng = np.random.default_rng(int(x0 + y0))
+    x = x0 + h * 0.4
+    while x < x1 - h * 0.4:
+        w = float(rng.uniform(0.5, 1.3)) * h
+        d.arc([x, y0 + h * 0.2, x + w, y0 + h * 1.0], 180, 360, fill=ALTIN, width=max(2, int(h * 0.07)))
+        d.line([(x + w * 0.9, y0 + h * 0.6), (x + w * 0.95, y0 + h * 0.18)], fill=ALTIN, width=max(2, int(h * 0.07)))
+        if rng.random() < 0.5:
+            d.ellipse([x + w * 0.4 - h * 0.05, y0 + h * 0.2, x + w * 0.4 + h * 0.05, y0 + h * 0.3], fill=ALTIN)
+        x += w * 0.85
+
+
+def sutun(d, x, y0, y1, w):
+    """Mermer sütun: başlık, gövdede damar, kaide."""
+    d.rectangle([x - w / 2, y0, x + w / 2, y1], fill=(232, 226, 214), outline=MUREKKEP, width=2)
+    d.rectangle([x - w / 2, y0, x - w / 6, y1], fill=(212, 204, 190))
+    d.line([(x + w * 0.15, y0 + (y1 - y0) * 0.2), (x - w * 0.1, y0 + (y1 - y0) * 0.5), (x + w * 0.1, y0 + (y1 - y0) * 0.8)], fill=(190, 180, 170), width=2)
+    d.polygon([(x - w * 0.9, y0), (x + w * 0.9, y0), (x + w * 0.6, y0 + w * 0.7), (x - w * 0.6, y0 + w * 0.7)], fill=ALTIN, outline=MUREKKEP)
+    d.rectangle([x - w * 0.8, y1 - w * 0.5, x + w * 0.8, y1], fill=(200, 190, 170), outline=MUREKKEP, width=2)
+
+
+def isik_huzmesi(img, x0, y0, aci, uzun, gen, guc=0.16):
+    """Pencereden süzülen ışık: yarı saydam, yumuşak kenarlı eğik huzme."""
+    w, h = img.size
+    m = Image.new("L", (w, h), 0)
+    dx, dy = math.cos(aci) * uzun, math.sin(aci) * uzun
+    ImageDraw.Draw(m).polygon([(x0, y0), (x0 + gen, y0), (x0 + gen * 1.6 + dx, y0 + dy), (x0 + dx - gen * 0.2, y0 + dy)], fill=int(255 * guc))
+    m = m.filter(ImageFilter.GaussianBlur(gen * 0.25))
+    img.paste(Image.new("RGB", (w, h), (255, 240, 200)), (0, 0), m)
 
 
 def havuz(d, cx, cy, r):
@@ -250,15 +311,19 @@ def _sapka(d, tip, hx, hy, r, yon, sn):
     """hx, hy: baş merkezi; r: baş yarıçapı."""
     if tip == "padisah":   # büyük yuvarlak kavuk, kırmızı tepelik, mücevherli sorguç
         d.ellipse([hx - r * 1.55, hy - r * 2.5, hx + r * 1.55, hy - r * 0.5], fill=BEYAZ, outline=MUREKKEP, width=2)
-        for k in range(-2, 3):
-            d.arc([hx - r * 1.5 + abs(k) * r * 0.25, hy - r * 2.45, hx + r * 1.5 - abs(k) * r * 0.25, hy - r * 0.55], 200, 340,
-                  fill=(200, 192, 176), width=2)
+        for k in range(-3, 4):
+            d.arc([hx - r * 1.5 + abs(k) * r * 0.2, hy - r * 2.45 + abs(k) * r * 0.06, hx + r * 1.5 - abs(k) * r * 0.2, hy - r * 0.55],
+                  195, 345, fill=(196, 186, 168), width=max(1, int(r * 0.06)))
+        d.chord([hx - r * 1.55, hy - r * 1.6, hx + r * 1.55, hy - r * 0.5], 10, 170, fill=(214, 204, 186, 160))
         d.ellipse([hx - r * 0.5, hy - r * 2.75, hx + r * 0.5, hy - r * 2.05], fill=KIRMIZI, outline=MUREKKEP)
         sx = hx - yon * r * 0.6
         d.line([(sx, hy - r * 1.6), (sx - yon * r * 0.3, hy - r * 3.3)], fill=ALTIN, width=3)
         salla = math.sin(sn * 2.2) * r * 0.15
-        d.polygon([(sx - yon * r * 0.3, hy - r * 3.3), (sx - yon * r * 0.9 + salla, hy - r * 4.1), (sx - yon * r * 0.1, hy - r * 3.5)],
-                  fill=(250, 250, 245), outline=MUREKKEP)
+        for i in range(7):   # balıkçıl tüyü sorguç: kıvrık ince teller
+            t = (i - 3) / 3
+            uc = (sx - yon * r * (0.6 + 0.5 * abs(t)) + salla * (1 - abs(t) * 0.5), hy - r * (4.2 - abs(t) * 0.5))
+            orta = (sx - yon * r * 0.2 + t * r * 0.25, hy - r * 3.8)
+            d.line([(sx - yon * r * 0.3, hy - r * 3.3), orta, uc], fill=(30, 26, 26) if i % 2 else (246, 244, 236), width=max(1, int(r * 0.07)), joint="curve")
         d.ellipse([sx - r * 0.18, hy - r * 1.8, sx + r * 0.18, hy - r * 1.45], fill=(200, 20, 40), outline=ALTIN, width=2)
     elif tip == "kallavi":   # uzun, üstü daralan beyaz kavuk, çapraz altın şerit
         d.polygon([(hx - r * 1.0, hy - r * 0.7), (hx + r * 1.0, hy - r * 0.7), (hx + r * 0.75, hy - r * 3.2), (hx - r * 0.75, hy - r * 3.2)],
@@ -296,90 +361,283 @@ def _sapka(d, tip, hx, hy, r, yon, sn):
         d.ellipse([hx - r * 0.45, hy - r * 2.0, hx + r * 0.45, hy - r * 1.4], fill=KIRMIZI, outline=MUREKKEP)
 
 
+SS = 2   # çizim iç çözünürlüğü: 2 kat büyük çizilip küçültülür (pürüzsüz kenar, ince ayrıntı)
+
+_DOKU = None
+
+
+def _doku(w, h):
+    """Boya dokusu: gouache lekelenmesi + kâğıt lifi (çarpan, 1 civarı). Büyük bir kez üretilir, kesilerek kullanılır."""
+    global _DOKU
+    if _DOKU is None or _DOKU.shape[0] < h or _DOKU.shape[1] < w:
+        H0, W0 = max(h, 2600), max(w, 1600)
+        rng = np.random.default_rng(77)
+        kaba = rng.normal(0, 1, (H0 // 24 + 2, W0 // 24 + 2)).astype(np.float32)
+        kaba = np.array(Image.fromarray(((kaba + 3) * 42).clip(0, 255).astype(np.uint8)).resize((W0, H0), Image.BICUBIC), np.float32) / 255 - 0.5
+        orta = rng.normal(0, 1, (H0 // 6 + 2, W0 // 6 + 2)).astype(np.float32)
+        orta = np.array(Image.fromarray(((orta + 3) * 42).clip(0, 255).astype(np.uint8)).resize((W0, H0), Image.BICUBIC), np.float32) / 255 - 0.5
+        lif = rng.normal(0, 1, (H0, W0)).astype(np.float32)
+        lif = np.array(Image.fromarray(((lif + 3) * 42).clip(0, 255).astype(np.uint8)).filter(ImageFilter.BoxBlur(1)), np.float32) / 255 - 0.5
+        _DOKU = 1 + kaba * 0.12 + orta * 0.07 + lif * 0.05
+    return _DOKU[:h, :w]
+
+
+def boya_filtresi(img, guc=1.0, kenar=True):
+    """Düz renkleri elle boyanmış gibi yapar: leke, lif, mürekkep kenar koyulaşması (RGB ya da RGBA)."""
+    a = np.asarray(img).astype(np.float32)
+    rgb = a[..., :3]
+    h, w = rgb.shape[:2]
+    rgb = rgb * (1 + (_doku(w, h) - 1) * guc)[..., None]
+    if kenar:   # renk sınırlarında mürekkep birikmesi
+        lum = Image.fromarray(np.asarray(img.convert("L")))
+        e = np.asarray(lum.filter(ImageFilter.FIND_EDGES).filter(ImageFilter.GaussianBlur(1.2)), np.float32) / 255
+        rgb = rgb * (1 - np.clip(e * 1.6, 0, 0.35))[..., None]
+    a[..., :3] = rgb.clip(0, 255)
+    return Image.fromarray(a.astype(np.uint8), img.mode)
+
+
+def _maske(boyut, poligon):
+    m = Image.new("L", boyut, 0)
+    ImageDraw.Draw(m).polygon(poligon, fill=255)
+    return m
+
+
+def silindir_golge(katman, maske, merkez_x, guc=0.32, kivrim=0.08, kivrim_sayi=5, isik=-0.35):
+    """Maskeli bölgeyi silindir gibi gölgeler: kenarlar koyu, ışık tarafı (isik<0: sol) parlak; dikey kumaş kıvrımları."""
+    m = np.asarray(maske, np.float32) / 255
+    if m.max() == 0:
+        return
+    satir = m.any(axis=1)
+    sol = np.where(satir, m.argmax(axis=1), 0)
+    sag = np.where(satir, m.shape[1] - 1 - m[:, ::-1].argmax(axis=1), 1)
+    xs = np.arange(m.shape[1])[None, :]
+    orta = ((sol + sag) / 2)[:, None]
+    yarim = np.maximum((sag - sol) / 2, 1)[:, None]
+    n = (xs - orta) / yarim                         # -1..1 yatayda
+    carp = 1 - guc * np.clip(np.abs(n - isik * 0.25), 0, 1.2) ** 2
+    carp += 0.10 * np.clip(-(n - isik), 0, 1) * (isik < 0)   # ışık tarafında parlama
+    yy = np.arange(m.shape[0])[:, None] / max(1, m.shape[0])
+    carp -= kivrim * (0.5 + 0.5 * np.sin(n * math.pi * kivrim_sayi + yy * 2.0)) * np.clip(yy * 3 - 0.6, 0, 1)
+    a = np.asarray(katman).astype(np.float32)
+    a[..., :3] = a[..., :3] * (1 + (carp[..., None] - 1) * m[..., None])
+    katman.paste(Image.fromarray(a.clip(0, 255).astype(np.uint8), "RGBA"))
+
+
+_DESEN = {}
+
+
+def desen_karosu(tur, renk, boy):
+    """Kumaş deseni karosu (şeffaf): çintemani, hatayi çiçeği, rumi yaprak, çizgili kemha."""
+    anahtar = (tur, renk, int(boy))
+    if anahtar in _DESEN:
+        return _DESEN[anahtar]
+    b = int(boy)
+    k = Image.new("RGBA", (b, b), (0, 0, 0, 0))
+    d = _d(k)
+    r = b / 2
+    if tur == "cintemani":   # üç benek ve iki dalgalı çizgi
+        for dx, dy in ((-0.18, -0.2), (0.18, -0.2), (0, 0.08)):
+            d.ellipse([r + dx * b - b * 0.09, r + dy * b - b * 0.09, r + dx * b + b * 0.09, r + dy * b + b * 0.09], fill=renk + (255,))
+            d.ellipse([r + dx * b - b * 0.035, r + dy * b - b * 0.035, r + dx * b + b * 0.035, r + dy * b + b * 0.035], fill=KIRMIZI + (255,))
+        for yy in (0.32, 0.42):
+            d.arc([r - b * 0.3, r + b * (yy - 0.08), r, r + b * (yy + 0.04)], 200, 340, fill=renk + (255,), width=max(1, b // 22))
+            d.arc([r, r + b * (yy - 0.08), r + b * 0.3, r + b * (yy + 0.04)], 20, 160, fill=renk + (255,), width=max(1, b // 22))
+    elif tur == "hatayi":   # sekiz yapraklı çiçek
+        for i in range(8):
+            aa = i * math.pi / 4
+            px, py = r + math.cos(aa) * b * 0.16, r + math.sin(aa) * b * 0.16
+            d.ellipse([px - b * 0.1, py - b * 0.1, px + b * 0.1, py + b * 0.1], fill=renk + (255,))
+        d.ellipse([r - b * 0.09, r - b * 0.09, r + b * 0.09, r + b * 0.09], fill=(250, 240, 210, 255))
+        d.ellipse([r - b * 0.04, r - b * 0.04, r + b * 0.04, r + b * 0.04], fill=KIRMIZI + (255,))
+    elif tur == "rumi":   # karşılıklı kıvrık yapraklar
+        for yon in (1, -1):
+            d.pieslice([r - b * 0.3 + yon * b * 0.12, r - b * 0.25, r + b * 0.3 + yon * b * 0.12, r + b * 0.25],
+                       90 + yon * 60, 270 + yon * 60, fill=renk + (255,))
+    elif tur == "kemha":   # ince çizgiler
+        for i in range(3):
+            d.line([(b * (0.15 + i * 0.35), 0), (b * (0.15 + i * 0.35), b)], fill=renk + (200,), width=max(1, b // 16))
+    _DESEN[anahtar] = k
+    return k
+
+
+def desenle(katman, maske, tur, renk, boy, kaydir=0.5):
+    """Maskeli bölgeyi desen karosuyla doldurur (yarım kaydırmalı sıralar)."""
+    if not tur:
+        return
+    karo = desen_karosu(tur, renk, boy)
+    w, h = katman.size
+    alan = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    b = int(boy)
+    for j, y in enumerate(range(-b, h + b, int(b * 0.9))):
+        for x in range(-b + int((j % 2) * b * kaydir), w + b, b):
+            alan.paste(karo, (x, y), karo)
+    a = np.asarray(alan).copy()
+    a[..., 3] = (a[..., 3].astype(np.float32) * np.asarray(maske, np.float32) / 255).astype(np.uint8)
+    katman.alpha_composite(Image.fromarray(a, "RGBA"))
+
+
+DESENLER = {"padisah": ("cintemani", ALTIN), "valide": ("hatayi", ALTIN), "sadrazam": ("hatayi", (200, 220, 200)),
+            "vezir": ("rumi", (90, 150, 110)), "cariye": ("hatayi", (250, 236, 236)), "agha": ("kemha", (150, 90, 130)),
+            "kadi": ("kemha", (60, 74, 130)), "elci": ("kemha", (110, 110, 120))}
+
+
+def _kol2(k, omuz, aci, uzun, kalin, renk, s, el=True):
+    """Gölgeli yen: kendi katmanında çizilir, eksene göre koyulaşır, ucunda altın şerit ve el."""
+    d = _d(k)
+    ax, ay = math.sin(aci), math.cos(aci)
+    ucx, ucy = omuz[0] + ax * uzun, omuz[1] + ay * uzun
+    nx, ny = -ay, ax
+    poligon = [(omuz[0] + nx * kalin, omuz[1] + ny * kalin), (omuz[0] - nx * kalin, omuz[1] - ny * kalin),
+               (ucx - nx * kalin * 1.05, ucy - ny * kalin * 1.05), (ucx + nx * kalin * 1.05, ucy + ny * kalin * 1.05)]
+    d.polygon(poligon, fill=renk)
+    # yen gölgesi: bir kenar boyunca koyu şerit, öbür kenarda ışık
+    d.polygon([poligon[1], ((poligon[1][0] + poligon[0][0] * 0.4) / 1.4, (poligon[1][1] + poligon[0][1] * 0.4) / 1.4),
+               ((poligon[2][0] + poligon[3][0] * 0.4) / 1.4, (poligon[2][1] + poligon[3][1] * 0.4) / 1.4), poligon[2]],
+              fill=tuple(int(c * 0.72) for c in renk))
+    d.line([poligon[0], poligon[3]], fill=tuple(min(255, int(c * 1.25) + 12) for c in renk), width=max(1, int(2 * s)))
+    d.line(poligon + [poligon[0]], fill=MUREKKEP, width=max(1, int(1.6 * s)))
+    d.line([poligon[2], poligon[3]], fill=ALTIN, width=max(2, int(kalin * 0.35)))
+    if el:
+        hx, hy = ucx + ax * kalin * 0.5, ucy + ay * kalin * 0.5
+        d.ellipse([hx - kalin * 0.6, hy - kalin * 0.55, hx + kalin * 0.6, hy + kalin * 0.55], fill=TEN, outline=(150, 100, 70), width=max(1, int(s)))
+        for i in range(3):   # parmak çizgileri
+            fx = hx - kalin * 0.3 + i * kalin * 0.3
+            d.line([(fx, hy), (fx + ax * kalin * 0.6, hy + ay * kalin * 0.6)], fill=(170, 120, 90), width=max(1, int(s)))
+
+
+def _yuz(d, bx, by_, r, yon, sakal, kadin, s):
+    """Minyatür yüzü: dolgun ay yüz, badem gözler, ince kavisli kaşlar, küçük ağız, yanak allığı."""
+    lw = max(1, int(1.5 * s))
+    d.ellipse([bx - r * 0.9, by_ - r, bx + r * 0.9, by_ + r * 1.02], fill=TEN, outline=(140, 96, 70), width=lw)
+    # yanak allığı ve göz altı gölgesi
+    for ex in (-0.42, 0.42):
+        cx = bx + yon * r * 0.18 + ex * r
+        d.ellipse([cx - r * 0.22, by_ + r * 0.12, cx + r * 0.22, by_ + r * 0.42], fill=(232, 150, 130, 90))
+    for ex in (-0.34, 0.2):
+        gx = bx + yon * r * 0.22 + ex * r
+        # kaş
+        d.arc([gx - r * 0.22, by_ - r * 0.56, gx + r * 0.22, by_ - r * 0.24], 205, 335, fill=(50, 32, 22), width=max(1, int(2.2 * s)))
+        # badem göz: beyaz, siyah bebek, üst kapak çizgisi
+        d.chord([gx - r * 0.17, by_ - r * 0.24, gx + r * 0.17, by_ - r * 0.06], 180, 360, fill=(246, 240, 226))
+        d.ellipse([gx + yon * r * 0.05 - r * 0.055, by_ - r * 0.21, gx + yon * r * 0.05 + r * 0.055, by_ - r * 0.1], fill=(30, 20, 14))
+        d.arc([gx - r * 0.18, by_ - r * 0.27, gx + r * 0.18, by_ - r * 0.05], 195, 345, fill=(40, 26, 18), width=max(1, int(1.8 * s)))
+    # burun: yöne bakan ince çizgi
+    nx = bx + yon * r * 0.5
+    d.line([(bx + yon * r * 0.32, by_ - r * 0.12), (nx, by_ + r * 0.2), (bx + yon * r * 0.34, by_ + r * 0.28)], fill=(176, 120, 92), width=lw)
+    # ağız
+    d.chord([bx + yon * r * 0.2 - r * 0.15, by_ + r * 0.42, bx + yon * r * 0.2 + r * 0.15, by_ + r * 0.62], 0, 180, fill=(190, 70, 70))
+    if sakal:
+        koyu = tuple(int(c * 0.7) for c in sakal)
+        sakal_p = [(bx - r * 0.86, by_ + r * 0.05), (bx - r * 0.7, by_ + r * 0.9), (bx + yon * r * 0.2 - r * 0.35, by_ + r * 1.75),
+                   (bx + yon * r * 0.25, by_ + r * 1.95), (bx + yon * r * 0.2 + r * 0.35, by_ + r * 1.75), (bx + r * 0.7, by_ + r * 0.9),
+                   (bx + r * 0.86, by_ + r * 0.05), (bx + yon * r * 0.3 + r * 0.32, by_ + r * 0.66), (bx + yon * r * 0.3 - r * 0.32, by_ + r * 0.66)]
+        d.polygon(sakal_p, fill=sakal, outline=koyu)
+        for i in range(9):   # kıl tutamları
+            t = i / 8
+            x0 = bx - r * 0.7 + t * r * 1.4
+            d.line([(x0, by_ + r * 0.75), (bx + yon * r * 0.25 + (x0 - bx) * 0.3, by_ + r * 1.85)], fill=koyu, width=max(1, int(s)))
+        # bıyık
+        for yy in (-1, 1):
+            d.arc([bx + yon * r * 0.2 - r * 0.5 + yy * r * 0.18, by_ + r * 0.3, bx + yon * r * 0.2 + r * 0.1 + yy * r * 0.18, by_ + r * 0.62],
+                  200, 340, fill=koyu, width=max(2, int(3 * s)))
+    elif kadin:
+        d.polygon([(bx - yon * r * 0.95, by_ - r * 0.55), (bx - yon * r * 1.25, by_ + r * 2.2), (bx - yon * r * 0.5, by_ + r * 2.0),
+                   (bx - yon * r * 0.6, by_ + r * 0.3)], fill=(34, 22, 16))
+        d.arc([bx - r * 0.9, by_ - r * 1.02, bx + r * 0.9, by_ - r * 0.2], 190, 350, fill=(34, 22, 16), width=max(2, int(4 * s)))
+
+
 def figur_katmani(rol, s, yon, poz, kol_arka, kol_on, bas_yon, adim, sn):
-    """Bir figürü kendi şeffaf katmanına çizer. Döndürür: (katman, ayak noktası)."""
+    """Bir figürü kendi şeffaf katmanına çizer (2 kat büyük çizip küçültür). Döndürür: (katman, ayak noktası)."""
+    so = s
+    s = s * SS
     kaftan, entari, sapka, sakal = ROLLER.get(rol, ROLLER["halk"])
-    W_, H_ = int(320 * s), int(640 * s)
+    W_, H_ = int(340 * s), int(660 * s)
     k = Image.new("RGBA", (W_, H_), (0, 0, 0, 0))
     d = _d(k)
     cx = W_ / 2
-    ayak = H_ - 10 * s
+    ayak = H_ - 12 * s
     oturan = poz == "otur"
+    kadin = rol in ("cariye", "valide")
     if oturan:   # diz çökmüş: geniş yuvarlak etek, omuz alçakta
         omuz_y = ayak - 260 * s
-        etek = [(cx - 50 * s, omuz_y), (cx + 50 * s, omuz_y), (cx + 110 * s, ayak - 40 * s), (cx + 96 * s, ayak),
-                (cx - 96 * s, ayak), (cx - 110 * s, ayak - 40 * s)]
+        etek = [(cx - 48 * s, omuz_y), (cx + 48 * s, omuz_y), (cx + 70 * s, omuz_y + 100 * s), (cx + 112 * s, ayak - 46 * s),
+                (cx + 100 * s, ayak), (cx - 100 * s, ayak), (cx - 112 * s, ayak - 46 * s), (cx - 70 * s, omuz_y + 100 * s)]
     else:
         omuz_y = ayak - 360 * s
         salla = math.sin(adim) * 10 * s if adim else 0
-        etek = [(cx - 46 * s, omuz_y), (cx + 46 * s, omuz_y), (cx + 76 * s + salla, ayak - 12 * s), (cx - 76 * s + salla, ayak - 12 * s)]
-    bas_r = 30 * s
-    bas_x, bas_y = cx + yon * 4 * s, omuz_y - 34 * s
-    # arka kol (gövdenin arkasında, biraz koyu)
-    koyu = tuple(int(c * 0.78) for c in kaftan)
-    _kol(d, (cx - yon * 34 * s, omuz_y + 16 * s), kol_arka * yon, 150 * s, 15 * s, koyu)
-    # ayaklar
+        etek = [(cx - 46 * s, omuz_y), (cx + 46 * s, omuz_y), (cx + 54 * s, omuz_y + 110 * s), (cx + 80 * s + salla, ayak - 12 * s),
+                (cx - 80 * s + salla, ayak - 12 * s), (cx - 54 * s, omuz_y + 110 * s)]
+    alt_y = max(p[1] for p in etek)
+    bas_r = 31 * s
+    bas_x, bas_y = cx + yon * 4 * s, omuz_y - 36 * s
+    # arka kol
+    _kol2(k, (cx - yon * 30 * s, omuz_y + 20 * s), kol_arka * yon, 152 * s, 17 * s, tuple(int(c * 0.8) for c in kaftan), s)
+    # ayakkabılar (mest): ucu kalkık
     if not oturan:
         a1 = math.sin(adim) * 14 * s if adim else 0
+        renk = (60, 30, 20) if rol == "cellat" else ((200, 40, 40) if kadin else (214, 170, 60))
         for ax in (-26 * s + a1, 26 * s - a1):
-            d.ellipse([cx + ax - 18 * s, ayak - 16 * s, cx + ax + 18 * s, ayak + 2 * s], fill=(200, 160, 50) if rol != "cellat" else (60, 30, 20),
-                      outline=MUREKKEP)
-    # kaftan, iç entari, kuşak
-    d.polygon(etek, fill=kaftan, outline=MUREKKEP)
-    d.line(etek + [etek[0]], fill=MUREKKEP, width=max(2, int(3 * s)))
-    alt_y = etek[2][1]
-    d.polygon([(cx - 12 * s, omuz_y + 6 * s), (cx + 12 * s, omuz_y + 6 * s), (cx + 24 * s, alt_y), (cx - 24 * s, alt_y)], fill=entari, outline=MUREKKEP)
-    for xx in (-24, 24):   # ön açıklık boyunca sırma
-        d.line([(cx + xx * 0.5 * s, omuz_y + 6 * s), (cx + xx * s, alt_y)], fill=ALTIN if rol in ("padisah", "valide", "sadrazam", "vezir") else MUREKKEP,
-               width=max(2, int(3 * s)))
-    for xx in (-0.55, 0.55):   # kumaş kıvrımları
-        d.line([(cx + xx * 46 * s, omuz_y + 60 * s), (cx + xx * 70 * s, alt_y - 6 * s)], fill=tuple(int(c * 0.82) for c in kaftan), width=max(1, int(2 * s)))
-    if rol in ("vezir", "sadrazam", "agha"):   # çapraz düğmeler
-        for j in range(4):
-            yy = omuz_y + (28 + j * 20) * s
-            d.ellipse([cx - 5 * s, yy - 4 * s, cx + 5 * s, yy + 4 * s], fill=ALTIN, outline=MUREKKEP)
-    kusak_y = omuz_y + (110 if not oturan else 90) * s
-    d.rectangle([cx - 52 * s, kusak_y, cx + 52 * s, kusak_y + 16 * s], fill=ALTIN if rol in ("padisah", "valide") else BEYAZ, outline=MUREKKEP)
-    # kumaş deseni: padişaha çintemani, ötekilere seyrek nokta
-    rng = np.random.default_rng(len(rol))
-    for _ in range(14 if rol in ("padisah", "valide", "sadrazam") else 8):
-        px = cx + float(rng.uniform(-60, 60)) * s
-        py = omuz_y + float(rng.uniform(40, (ayak - omuz_y) / s - 30)) * s
-        if rol in ("padisah", "valide"):
-            for dx, dy in ((-5, -4), (5, -4), (0, 4)):
-                d.ellipse([px + dx * s - 3 * s, py + dy * s - 3 * s, px + dx * s + 3 * s, py + dy * s + 3 * s], fill=ALTIN)
-            d.arc([px - 10 * s, py + 6 * s, px + 10 * s, py + 14 * s], 200, 340, fill=ALTIN, width=max(1, int(2 * s)))
-        else:
-            d.ellipse([px - 2.5 * s, py - 2.5 * s, px + 2.5 * s, py + 2.5 * s], fill=tuple(min(255, c + 50) for c in kaftan))
-    if rol == "padisah":   # kürk yaka
-        d.ellipse([cx - 52 * s, omuz_y - 10 * s, cx + 52 * s, omuz_y + 22 * s], fill=(150, 110, 70), outline=MUREKKEP)
-    # baş, sakal, yüz
-    d.rectangle([bas_x - 9 * s, bas_y + bas_r * 0.7, bas_x + 9 * s, omuz_y + 4 * s], fill=TEN)
-    d.ellipse([bas_x - bas_r * 0.88, bas_y - bas_r, bas_x + bas_r * 0.88, bas_y + bas_r], fill=TEN, outline=MUREKKEP, width=max(1, int(2 * s)))
-    by = bas_yon
-    if sakal:
-        d.polygon([(bas_x - bas_r * 0.8, bas_y + bas_r * 0.1), (bas_x + bas_r * 0.8, bas_y + bas_r * 0.1),
-                   (bas_x + by * bas_r * 0.2 + bas_r * 0.4, bas_y + bas_r * 1.55), (bas_x + by * bas_r * 0.2 - bas_r * 0.4, bas_y + bas_r * 1.55)],
-                  fill=sakal, outline=MUREKKEP)
-        d.arc([bas_x + by * bas_r * 0.25 - bas_r * 0.4, bas_y + bas_r * 0.05, bas_x + by * bas_r * 0.25 + bas_r * 0.4, bas_y + bas_r * 0.45],
-              200, 340, fill=sakal, width=max(2, int(4 * s)))
-    # badem göz, kaş (minyatür kalıbı: üç çeyrek, bakılan yöne)
-    for ex in (-0.32, 0.18):
-        gx = bas_x + by * bas_r * 0.22 + ex * bas_r
-        d.arc([gx - bas_r * 0.16, bas_y - bas_r * 0.48, gx + bas_r * 0.16, bas_y - bas_r * 0.28], 200, 340, fill=MUREKKEP, width=max(1, int(2 * s)))
-        d.ellipse([gx - bas_r * 0.07, bas_y - bas_r * 0.22, gx + bas_r * 0.07, bas_y - bas_r * 0.1], fill=MUREKKEP)
-    d.line([(bas_x + by * bas_r * 0.45, bas_y - bas_r * 0.15), (bas_x + by * bas_r * 0.55, bas_y + bas_r * 0.15)], fill=(170, 120, 90), width=max(1, int(2 * s)))
-    if not sakal:
-        d.arc([bas_x + by * bas_r * 0.25 - bas_r * 0.15, bas_y + bas_r * 0.25, bas_x + by * bas_r * 0.25 + bas_r * 0.15, bas_y + bas_r * 0.45],
-              20, 160, fill=(170, 60, 60), width=max(1, int(2 * s)))
-        d.polygon([(bas_x - by * bas_r * 0.9, bas_y - bas_r * 0.5), (bas_x - by * bas_r * 1.1, bas_y + bas_r * 1.9),
-                   (bas_x - by * bas_r * 0.4, bas_y + bas_r * 1.7)], fill=(40, 26, 20))
+            d.polygon([(cx + ax - 18 * s, ayak - 4 * s), (cx + ax + 16 * s, ayak - 14 * s), (cx + ax + 24 * s, ayak - 20 * s),
+                       (cx + ax + 20 * s, ayak), (cx + ax - 16 * s, ayak + 2 * s)], fill=renk, outline=MUREKKEP)
+    # entari (iç giysi) gövdenin tamamı boyunca, kaftan üstüne açık durur
+    govde = Image.new("RGBA", k.size, (0, 0, 0, 0))
+    gd = _d(govde)
+    gd.polygon(etek, fill=kaftan)
+    m_kaftan = _maske(k.size, etek)
+    desen = DESENLER.get(rol)
+    if desen:
+        desenle(govde, m_kaftan, desen[0], desen[1], 34 * s)
+    silindir_golge(govde, m_kaftan, cx, guc=0.36, kivrim=0.09)
+    ent = [(cx - 13 * s, omuz_y + 4 * s), (cx + 13 * s, omuz_y + 4 * s), (cx + 30 * s, alt_y), (cx - 30 * s, alt_y)]
+    gd.polygon(ent, fill=entari)
+    m_ent = _maske(k.size, ent)
+    silindir_golge(govde, m_ent, cx, guc=0.25, kivrim=0.05, kivrim_sayi=3)
+    k.alpha_composite(govde)
+    d = _d(k)
+    d.line(etek + [etek[0]], fill=MUREKKEP, width=max(2, int(2.2 * s)))
+    sirma = ALTIN if rol in ("padisah", "valide", "sadrazam", "vezir", "agha") else (120, 90, 60)
+    for xx in (-1, 1):   # kaftanın ön açıklığında sırma şerit (iki çizgi arası nokta)
+        p0, p1 = (cx + xx * 13 * s, omuz_y + 4 * s), (cx + xx * 30 * s, alt_y)
+        d.line([p0, p1], fill=sirma, width=max(2, int(4 * s)))
+        for i in range(12):
+            t = (i + 0.5) / 12
+            d.ellipse([p0[0] + (p1[0] - p0[0]) * t - 1.6 * s + xx * 5 * s, p0[1] + (p1[1] - p0[1]) * t - 1.6 * s,
+                       p0[0] + (p1[0] - p0[0]) * t + 1.6 * s + xx * 5 * s, p0[1] + (p1[1] - p0[1]) * t + 1.6 * s], fill=sirma)
+    if rol in ("vezir", "sadrazam", "agha", "padisah"):   # ilik ve düğmeler
+        for j in range(5):
+            yy = omuz_y + (24 + j * 18) * s
+            d.line([(cx - 16 * s, yy), (cx + 16 * s, yy)], fill=ALTIN, width=max(1, int(2 * s)))
+            d.ellipse([cx + 13 * s, yy - 3.5 * s, cx + 20 * s, yy + 3.5 * s], fill=ALTIN, outline=MUREKKEP)
+    kusak_y = omuz_y + (112 if not oturan else 92) * s
+    ku = [(cx - 54 * s, kusak_y), (cx + 54 * s, kusak_y), (cx + 55 * s, kusak_y + 18 * s), (cx - 55 * s, kusak_y + 18 * s)]
+    d.polygon(ku, fill=ALTIN if rol in ("padisah", "valide") else (236, 226, 200), outline=MUREKKEP)
+    for i in range(6):
+        xx = cx - 50 * s + i * 20 * s
+        d.line([(xx, kusak_y + 2 * s), (xx + 8 * s, kusak_y + 16 * s)], fill=(180, 140, 60) if rol in ("padisah", "valide") else (200, 186, 160), width=max(1, int(2 * s)))
+    if rol in ("padisah", "sadrazam"):   # kürk yaka
+        for i in range(14):
+            aa = math.pi * i / 13
+            px, py = cx + math.cos(aa) * 54 * s, omuz_y + 6 * s - math.sin(aa) * 6 * s
+            d.ellipse([px - 9 * s, py - 7 * s, px + 9 * s, py + 9 * s], fill=(150, 108, 66) if i % 2 else (176, 132, 86))
+    if rol == "yeniceri":   # bel kuşağında hançer
+        d.polygon([(cx + yon * 20 * s, kusak_y - 6 * s), (cx + yon * 28 * s, kusak_y - 6 * s), (cx + yon * 34 * s, kusak_y + 50 * s)], fill=(200, 200, 205), outline=MUREKKEP)
+    # boyun ve yüz
+    d.rectangle([bas_x - 10 * s, bas_y + bas_r * 0.6, bas_x + 10 * s, omuz_y + 4 * s], fill=(222, 184, 150))
+    _yuz(d, bas_x, bas_y, bas_r, bas_yon, sakal, kadin, s)
     _sapka(d, sapka, bas_x, bas_y, bas_r, bas_yon, sn)
     # ön kol
-    _kol(d, (cx + yon * 36 * s, omuz_y + 16 * s), kol_on * yon, 150 * s, 16 * s, kaftan)
+    on_omuz = (cx + yon * 32 * s, omuz_y + 20 * s)
+    _kol2(k, on_omuz, kol_on * yon, 152 * s, 18 * s, kaftan, s)
+    d = _d(k)
+    d.ellipse([on_omuz[0] - 20 * s, on_omuz[1] - 20 * s, on_omuz[0] + 20 * s, on_omuz[1] + 18 * s], fill=kaftan)   # omuz başı
+    d.arc([on_omuz[0] - 20 * s, on_omuz[1] - 20 * s, on_omuz[0] + 20 * s, on_omuz[1] + 18 * s], 180 + yon * 60, 360 + yon * 60 if yon < 0 else 360,
+          fill=MUREKKEP, width=max(1, int(1.6 * s)))
     if rol == "cellat":   # elinde ip
-        d.arc([cx + yon * 20 * s - 30 * s, omuz_y + 120 * s, cx + yon * 20 * s + 30 * s, omuz_y + 200 * s], 0, 300, fill=(220, 200, 150), width=max(2, int(4 * s)))
-    return k, (cx, ayak)
+        d.arc([cx + yon * 20 * s - 30 * s, omuz_y + 120 * s, cx + yon * 20 * s + 30 * s, omuz_y + 200 * s], 0, 300,
+              fill=(220, 200, 150), width=max(2, int(4 * s)))
+    k = boya_filtresi(k, 0.8)
+    k = k.resize((int(W_ / SS), int(H_ / SS)), Image.LANCZOS)
+    return k, (cx / SS, ayak / SS)
 
 
 # ---------------------------------------------------------------- sahneler (arka plan + hazır kadro)
@@ -407,10 +665,13 @@ def sahne_ciz(sahne, PW, PH):
     if sahne in ("divan", "kadi"):
         _zemin(img, PW, PH, "altin")
         d.rectangle([0, PH * 0.26, PW, PH * 0.6], fill=(236, 226, 200))
-        cini_bant(d, 0, PH * 0.26, PW, PH * 0.29)
+        yazi_kusagi(d, 0, PH * 0.255, PW, PH * 0.282)
+        mukarnas(d, 0, PW, PH * 0.282, PH * 0.03)
         for k in range(3):   # kemerli açıklıklar, ortadakinin üstünde Kasr-ı Adl kafesi
             x0 = PW * (0.08 + k * 0.3)
-            kemer(d, x0, PH * 0.31, x0 + PW * 0.24, PH * 0.52, ic=LACIVERT if k != 1 else (60, 40, 30), kafes=(k == 1))
+            kemer(d, x0, PH * 0.32, x0 + PW * 0.24, PH * 0.52, ic=LACIVERT if k != 1 else (60, 40, 30), kafes=(k == 1))
+        for x in (0.05, 0.35, 0.65, 0.95):
+            sutun(d, PW * x, PH * 0.33, PH * 0.52, PW * 0.025)
         cini_bant(d, 0, PH * 0.52, PW, PH * 0.55, TURKUAZ, KIRMIZI)
         sedir(d, PW * 0.04, PH * 0.56, PW * 0.96, PH * 0.6)
         hali(d, PW * 0.04, PH * 0.6, PW * 0.96, PH * 0.97)
@@ -427,7 +688,8 @@ def sahne_ciz(sahne, PW, PH):
     elif sahne == "taht":
         _zemin(img, PW, PH, "lacivert")
         d.rectangle([0, PH * 0.26, PW, PH * 0.62], fill=(240, 228, 204))
-        cini_bant(d, 0, PH * 0.26, PW, PH * 0.3, LACIVERT, TURKUAZ)
+        cini_bant(d, 0, PH * 0.26, PW, PH * 0.29, LACIVERT, TURKUAZ)
+        mukarnas(d, 0, PW, PH * 0.29, PH * 0.026)
         for k in range(2):
             kemer(d, PW * (0.04 + k * 0.72), PH * 0.33, PW * (0.24 + k * 0.72), PH * 0.56, ic=TURKUAZ, kafes=True)
         # sayvanlı taht: dört direk, kubbeli örtü
@@ -498,7 +760,8 @@ def sahne_ciz(sahne, PW, PH):
     elif sahne == "ziyafet":
         _zemin(img, PW, PH, "lacivert")
         d.rectangle([0, PH * 0.26, PW, PH * 0.56], fill=(238, 224, 196))
-        cini_bant(d, 0, PH * 0.26, PW, PH * 0.29, KIRMIZI, LACIVERT)
+        yazi_kusagi(d, 0, PH * 0.26, PW, PH * 0.285)
+        mukarnas(d, 0, PW, PH * 0.285, PH * 0.026)
         for k in range(4):
             x0 = PW * (0.05 + k * 0.235)
             kemer(d, x0, PH * 0.31, x0 + PW * 0.19, PH * 0.53, ic=(LACIVERT, TURKUAZ)[k % 2])
@@ -511,6 +774,14 @@ def sahne_ciz(sahne, PW, PH):
                  dict(rol="cariye", x=0.86, y=0.9, yon=-1, eylem="egil", bas=0.6)]
     else:
         raise ValueError("bilinmeyen minyatür sahnesi: " + str(sahne))
+    if sahne in ("divan", "kadi", "taht", "ziyafet"):   # pencerelerden süzülen ışık
+        isik_huzmesi(img, PW * 0.12, PH * 0.34, math.radians(70), PH * 0.55, PW * 0.1)
+        isik_huzmesi(img, PW * 0.72, PH * 0.34, math.radians(72), PH * 0.5, PW * 0.08, 0.12)
+    # derinlik: zeminin uzak (üst) kenarı ve köşeler hafif koyu
+    a = np.asarray(img).astype(np.float32)
+    yy = np.linspace(0, 1, PH)[:, None, None]
+    a *= (0.9 + 0.1 * np.clip((yy - 0.55) * 4, 0, 1)) * 0.5 + 0.5 * np.ones_like(yy)
+    img = boya_filtresi(Image.fromarray(a.clip(0, 255).astype(np.uint8)), 1.0)
     # eskimiş kâğıt: leke ve doku
     a = np.asarray(img).astype(np.float32)
     rng = np.random.default_rng(9)
@@ -548,12 +819,27 @@ def tezhip_cercevesi(W, H):
     return k
 
 
+_GOLGELER = {}
+
+
+def _golge_sprite(w):
+    w = max(8, int(w))
+    if w not in _GOLGELER:
+        h = max(4, int(w * 0.22))
+        m = Image.new("L", (w + 40, h + 40), 0)
+        ImageDraw.Draw(m).ellipse([20, 20, 20 + w, 20 + h], fill=110)
+        _GOLGELER[w] = m.filter(ImageFilter.GaussianBlur(10))
+    return _GOLGELER[w]
+
+
 class Minyatur:
     def __init__(self, spec):
         self.spec = spec
         W, H = A.W, A.H
         self.PW, self.PH = int(W * OLCEK), int(H * OLCEK)
-        self.taban, kadro = sahne_ciz(spec.get("sahne", "divan"), self.PW, self.PH)
+        buyuk, kadro = sahne_ciz(spec.get("sahne", "divan"), self.PW * SS, self.PH * SS)
+        self.taban = buyuk.resize((self.PW, self.PH), Image.LANCZOS)
+        self._onbellek = {}
         figs = spec.get("figurler") or kadro
         # kadroda olup spec'te değiştirilen eylemler: "eylemler": {"0": {...}}
         for k, deg in (spec.get("degisiklik") or {}).items():
@@ -598,19 +884,21 @@ class Minyatur:
         elif e == "bas_cevir" and p > 0.5:
             bas_yon = -yon
         if f.get("poz") == "otur" and e not in ("kol_kaldir", "el_uzat"):
-            kol_arka, kol_on = 0.55, 0.6 + nefes   # eller dizlerde
-        katman, (ax, ay) = figur_katmani(f.get("rol", "halk"), s, yon, f.get("poz", "ayakta"), kol_arka, kol_on, bas_yon, adim, sn)
-        if egil:   # temenna: belden yukarısı öne eğilir, etek yerinde kalır
-            bel = int(ay - (250 if f.get("poz") != "otur" else 170) * s)
-            ust = katman.crop((0, 0, katman.width, bel))
-            yeni = Image.new("RGBA", katman.size, (0, 0, 0, 0))
-            yeni.paste(katman.crop((0, bel, katman.width, katman.height)), (0, bel))
-            ust_d = Image.new("RGBA", katman.size, (0, 0, 0, 0))
-            ust_d.paste(ust, (0, 0))
-            ust_d = ust_d.rotate(-yon * egil * 1.6, resample=Image.BICUBIC, center=(ax, bel))
-            yeni.alpha_composite(ust_d)
-            katman = yeni
+            kol_arka, kol_on = 0.22, 0.3 + nefes   # eller dizlerde
+        q = lambda v, a=0.04: round(v / a) * a   # noqa: E731  (önbellek için açıları yuvarla)
+        anahtar = (f.get("rol", "halk"), round(s, 3), yon, f.get("poz", "ayakta"), q(kol_arka), q(kol_on), bas_yon, q(adim % (2 * math.pi), 0.4) if adim else 0)
+        if anahtar not in self._onbellek:
+            if len(self._onbellek) > 400:
+                self._onbellek.clear()
+            self._onbellek[anahtar] = figur_katmani(anahtar[0], s, yon, anahtar[3], anahtar[4], anahtar[5], bas_yon, anahtar[7], 0.0)
+        katman, (ax, ay) = self._onbellek[anahtar]
+        if egil:   # temenna: ayaktan hafifçe öne eğilir
+            katman = katman.rotate(-yon * egil * 0.55, resample=Image.BICUBIC, center=(ax, ay))
         hop = abs(math.sin(adim)) * 4 * s if adim else 0
+        # yere düşen yumuşak gölge (ışık soldan): ayak hizasında yayvan elips
+        gw = int(170 * s * (1.25 if f.get("poz") == "otur" else 1))
+        golge = _golge_sprite(gw)
+        img.paste((40, 26, 16), (int(x - gw / 2 + 18 * s), int(y - golge.height * 0.45)), golge)
         img.paste(katman, (int(x - ax), int(y - ay - hop)), katman)
 
     def kare(self, u, sn):
