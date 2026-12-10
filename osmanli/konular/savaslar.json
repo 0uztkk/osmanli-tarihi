@@ -10991,5 +10991,521 @@
       "1260"
     ],
     "stil": "animasyon"
+  },
+  {
+    "id": "yenisehir-1513",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Yenişehir 1513: Yavuz Selim ile Ağabeyi Ahmed ⚔️",
+      "Şehzade Ahmed 1513: Babanın Gözdesi, Ordunun Değil ⚔️",
+      "Yenişehir Ovası 1513: Kardeşler Karşı Karşıya ⚔️"
+    ],
+    "kapak": "TEK TAHT",
+    "kanca": "Babası onu istiyordu, ordu kardeşini. 1513'te Şehzade Ahmed tahtı kardeşi Selim'den almak için savaşa girdi. Kaybeden ölecekti. Sence kim kazandı?",
+    "kanca_gorsel": [
+      "File:Ottoman Sultan Bayezid II (miniature), from The Cream of Histories (Zubdat al-tawarikh) by Sayyid Luqman-i 'Ashuri.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Amasya",
+        "metin": "Ahmed Amasya'da sancakbeyiydi ve babası İkinci Bayezid onu veliaht görüyordu. Ama 1512'de yeniçeriler Selim'i tahta çıkardı.",
+        "gorsel": [
+          "File:Portraits of Selim I, in 1524 (contemporary) and 1579.jpg"
+        ]
+      },
+      {
+        "yazi": "1513 baharı",
+        "metin": "1513 baharında Ahmed ordusuyla batıya yürüdü. Selim onu Bursa'nın doğusunda, Yenişehir ovasında karşıladı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "antika",
+          "cizgi": "kalin",
+          "yakinlik": 1.6,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  35.83,
+                  40.65
+                ],
+                [
+                  34.9,
+                  40.55
+                ],
+                [
+                  33.6,
+                  40.6
+                ],
+                [
+                  32.4,
+                  40.2
+                ],
+                [
+                  31.2,
+                  40.0
+                ],
+                [
+                  30.2,
+                  40.1
+                ],
+                [
+                  29.75,
+                  40.24
+                ]
+              ],
+              "taraf": "dusman",
+              "bas": 0.05,
+              "bit": 0.76,
+              "takip": true
+            },
+            {
+              "yol": [
+                [
+                  29.06,
+                  40.18
+                ],
+                [
+                  29.3,
+                  40.25
+                ],
+                [
+                  29.55,
+                  40.27
+                ]
+              ],
+              "taraf": "osmanli",
+              "bas": 0.45,
+              "bit": 0.76
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "Amasya",
+              "lon": 35.83,
+              "lat": 40.65
+            },
+            {
+              "ad": "Ankara",
+              "lon": 32.86,
+              "lat": 39.93,
+              "yan": "sol"
+            },
+            {
+              "ad": "Bursa",
+              "lon": 29.06,
+              "lat": 40.18,
+              "yan": "sol"
+            },
+            {
+              "ad": "Yenişehir",
+              "lon": 29.65,
+              "lat": 40.26
+            }
+          ],
+          "carpisma": {
+            "lon": 29.65,
+            "lat": 40.26,
+            "bas": 0.8
+          },
+          "son": "carpisma"
+        }
+      },
+      {
+        "yazi": "24 Nisan 1513",
+        "metin": "Savaş kısa sürdü. Ahmed'in ordusu dağıldı ve kendisi kaçamadan yakalandı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "plan",
+          "birlikler": [
+            {
+              "xy": [
+                540,
+                1280
+              ],
+              "wh": [
+                340,
+                130
+              ],
+              "taraf": "osmanli",
+              "etiket": "Selim"
+            },
+            {
+              "xy": [
+                540,
+                560
+              ],
+              "hedef": [
+                540,
+                820
+              ],
+              "wh": [
+                300,
+                120
+              ],
+              "taraf": "dusman",
+              "etiket": "Ahmed",
+              "bas": 0.05,
+              "bit": 0.45
+            },
+            {
+              "xy": [
+                220,
+                1050
+              ],
+              "hedef": [
+                220,
+                760
+              ],
+              "wh": [
+                170,
+                100
+              ],
+              "taraf": "osmanli",
+              "etiket": "Sol kanat",
+              "bas": 0.4,
+              "bit": 0.7
+            },
+            {
+              "xy": [
+                860,
+                1050
+              ],
+              "hedef": [
+                860,
+                760
+              ],
+              "wh": [
+                170,
+                100
+              ],
+              "taraf": "osmanli",
+              "etiket": "Sağ kanat",
+              "bas": 0.45,
+              "bit": 0.75
+            }
+          ],
+          "oklar": [
+            {
+              "bas_xy": [
+                540,
+                1200
+              ],
+              "son_xy": [
+                540,
+                920
+              ],
+              "taraf": "osmanli",
+              "bas": 0.6
+            }
+          ]
+        }
+      },
+      {
+        "yazi": "Tek sahip",
+        "metin": "Selim ağabeyini boğdurttu. Kardeşi Korkut da kısa süre önce aynı sonu görmüştü. Artık tahtın tek sahibi Yavuz'du.",
+        "gorsel": [
+          "File:Sultan Gazi Bayezid Han II - السلطان الغازي بايزيد خان الثاني.jpg"
+        ]
+      }
+    ],
+    "soru": "Sence Ahmed'in en büyük hatası neydi?",
+    "etiketler": [
+      "yenişehir savaşı",
+      "şehzade ahmed",
+      "yavuz sultan selim",
+      "1513"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "kamanice-1672",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Kamaniçe 1672: Katedralden Camiye ⚔️",
+      "Kamaniçe 1672: Dördüncü Mehmed Lehistan'da ⚔️",
+      "Kamaniçe 1672: Fazıl Ahmed Paşa'nın Podolya Seferi ⚔️"
+    ],
+    "kapak": "MİNAREDE HEYKEL",
+    "kanca": "Minarenin tepesinde Meryem heykeli duruyor. Bu minare 1672'de Kamaniçe kalesi düşünce yapıldı. Ama şehir 27 yıl sonra el değiştirdi. Sence heykeli kim koydu?",
+    "kanca_gorsel": [
+      "File:Sultan Mehmed IV (2).jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "1672 yazı",
+        "metin": "1672 yazında Dördüncü Mehmed ve sadrazam Fazıl Ahmed Paşa Tuna'yı geçip Lehistan'ın Podolya bölgesine yürüdü.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "parsomen",
+          "cizgi": "akan",
+          "yakinlik": 1.4,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  28.85,
+                  45.3
+                ],
+                [
+                  28.4,
+                  46.2
+                ],
+                [
+                  27.6,
+                  47.1
+                ],
+                [
+                  26.9,
+                  47.9
+                ],
+                [
+                  26.5,
+                  48.45
+                ],
+                [
+                  26.58,
+                  48.67
+                ]
+              ],
+              "taraf": "osmanli",
+              "bas": 0.05,
+              "bit": 0.8,
+              "takip": true
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "İsakçı",
+              "lon": 28.85,
+              "lat": 45.3
+            },
+            {
+              "ad": "Kamaniçe",
+              "lon": 26.58,
+              "lat": 48.68
+            }
+          ],
+          "carpisma": {
+            "lon": 26.58,
+            "lat": 48.68,
+            "bas": 0.84
+          },
+          "son": "carpisma"
+        }
+      },
+      {
+        "yazi": "Ağustos 1672",
+        "metin": "Kamaniçe derin bir vadinin içinde, kayalık üstünde bir kaleydi. Ama toplar başlayınca kale iki haftaya varmadan teslim oldu.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "mekan",
+          "yer": "Kamaniçe Kalesi",
+          "bina": "kale",
+          "alt": "Ağustos 1672",
+          "lon": 26.58,
+          "lat": 48.68,
+          "arka": "gece"
+        }
+      },
+      {
+        "yazi": "Cami",
+        "metin": "Şehrin katedrali camiye çevrildi ve yanına minare yapıldı. Ekim'de Bucaş Antlaşması'yla Podolya Osmanlı'ya geçti.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "takvim",
+          "filo": false,
+          "arka": "parsomen",
+          "yil": "1672",
+          "aylar": [
+            "Ağustos",
+            "Ekim"
+          ],
+          "cevir_bit": 0.5,
+          "rozet": "Bucaş"
+        }
+      },
+      {
+        "yazi": "1699",
+        "metin": "1699 Karlofça Antlaşması'yla şehir Lehistan'a geri verildi. Minare yıkılmadı; tepesine sonradan bir Meryem heykeli kondu.",
+        "gorsel": [
+          "File:Thugra of the Treaty of Karlowitz (the original of the document is in the Vienna State Archives).jpg"
+        ]
+      }
+    ],
+    "soru": "Sence heykel minareye neden kondu?",
+    "etiketler": [
+      "kamaniçe kuşatması",
+      "dördüncü mehmed",
+      "fazıl ahmed paşa",
+      "1672"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "diu-1538",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Diu 1538: Hint Okyanusu'ndaki Osmanlı Filosu ⚓",
+      "Hadım Süleyman Paşa 1538: Süveyş'ten Diu'ya ⚓",
+      "Diu Kuşatması 1538: Portekiz'e Karşı Osmanlı ⚓"
+    ],
+    "kapak": "24 GEMİ",
+    "kanca": "Yirmi dört gemi gördü, bütün filo çekildi. 1538'de Hadım Süleyman Paşa, Hindistan'daki Diu kalesini Portekizlilerden almak istiyordu. Sence o gemiler kimindi?",
+    "kanca_gorsel": [
+      "File:Kadırga Minyatür.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Kızıldeniz",
+        "metin": "Süveyş'te kurulan filo 1538 yazında Kızıldeniz'e açıldı. Yetmişi aşkın gemi Cidde'den sonra Aden'e vardı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "takvim",
+          "filo": true,
+          "arka": "gunbatimi",
+          "yil": "1538",
+          "aylar": [
+            "Haziran",
+            "Ağustos"
+          ],
+          "cevir_bit": 0.55,
+          "rozet": "Aden"
+        }
+      },
+      {
+        "yazi": "Aden",
+        "metin": "Aden'in yöneticisi Amir bin Davud gemiye davet edildi. Kaynaklara göre Süleyman Paşa onu astırdı ve şehri aldı.",
+        "gorsel": [
+          "-"
+        ],
+        "tarz": "golge",
+        "anim": {
+          "tip": "golge",
+          "arka": "gunbatimi",
+          "dekor": "oda",
+          "kamera": "yaklas",
+          "figurler": [
+            {
+              "rol": "elci",
+              "x": 0.3,
+              "y": 0.8,
+              "yon": 1,
+              "eylem": "yuru",
+              "bas": 0.0,
+              "bit": 0.45,
+              "dx": 0.12
+            },
+            {
+              "rol": "sadrazam",
+              "x": 0.68,
+              "y": 0.8,
+              "yon": -1,
+              "eylem": "el_uzat",
+              "bas": 0.4,
+              "esya": "kadeh"
+            }
+          ]
+        }
+      },
+      {
+        "yazi": "Eylül 1538",
+        "metin": "Eylül'de filo Diu'ya ulaştı. Kale haftalarca topa tutuldu, ama Paşa'nın Gucerat'taki müttefikleriyle arası bozuldu.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "plan",
+          "birlikler": [
+            {
+              "xy": [
+                540,
+                640
+              ],
+              "wh": [
+                300,
+                150
+              ],
+              "taraf": "dusman",
+              "etiket": "Diu kalesi"
+            },
+            {
+              "xy": [
+                540,
+                1300
+              ],
+              "hedef": [
+                540,
+                1060
+              ],
+              "wh": [
+                320,
+                130
+              ],
+              "taraf": "osmanli",
+              "etiket": "Süleyman Paşa",
+              "bas": 0.05,
+              "bit": 0.45
+            },
+            {
+              "xy": [
+                880,
+                980
+              ],
+              "wh": [
+                200,
+                110
+              ],
+              "taraf": "osmanli",
+              "etiket": "Gucerat",
+              "bas": 0.3,
+              "bit": 0.6
+            }
+          ],
+          "oklar": [
+            {
+              "bas_xy": [
+                540,
+                980
+              ],
+              "son_xy": [
+                540,
+                760
+              ],
+              "taraf": "osmanli",
+              "bas": 0.5
+            }
+          ]
+        }
+      },
+      {
+        "yazi": "Kasım 1538",
+        "metin": "Kasım başında ufukta yirmi dört küçük gemi göründü. Paşa bunları Portekiz'in yardım donanması sandı ve çekildi. Oysa bunlar yalnızca öncülerdi.",
+        "gorsel": [
+          "File:Map of the Indian Ocean and the China Sea was engraved in 1728 by Ibrahim Müteferrika.jpg"
+        ]
+      }
+    ],
+    "soru": "Sence Süleyman Paşa kalsaydı Diu düşer miydi?",
+    "etiketler": [
+      "diu kuşatması",
+      "hadım süleyman paşa",
+      "hint okyanusu",
+      "1538"
+    ],
+    "stil": "animasyon"
   }
 ]

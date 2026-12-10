@@ -6862,5 +6862,434 @@
       "1599"
     ],
     "stil": "animasyon"
+  },
+  {
+    "id": "gazanfer-aga-1603",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Gazanfer Ağa 1603: Padişahın Gözü Önünde 🏰",
+      "Gazanfer Ağa: Babüssaade'deki Son Sabah 🏰",
+      "Üçüncü Mehmed ve Gazanfer Ağa: 3 Ocak 1603 🏰"
+    ],
+    "kapak": "KAPIDA İDAM",
+    "kanca": "Padişah ağlıyordu, ama emri verdi. 3 Ocak 1603'te isyancılar sarayın kapısında Gazanfer Ağa'nın başını istedi. Sence Üçüncü Mehmed neden boyun eğdi?",
+    "kanca_gorsel": [
+      "File:Gate of Felicity Topkapi Istanbul 2007 007.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Venedikli",
+        "metin": "Gazanfer Venedik'te doğdu, gençken esir düşüp saraya alındı. Yıllar içinde Enderun'un başı, kapı ağası oldu.",
+        "gorsel": [
+          "File:Vue de la Seconde Cour intérieur du Sérail - Melling Antoine Ignace - 1819.jpg"
+        ],
+        "tarz": "gorsel"
+      },
+      {
+        "yazi": "Sipahi isyanı",
+        "metin": "Valide Safiye Sultan'ın çevresindendi. Ama 1603 kışında sipahiler ayaklandı ve suçu sarayın bu güçlü adamlarına yükledi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "taraflar",
+          "taraflar": [
+            {
+              "ad": "Sipahiler",
+              "desen": "carpi"
+            }
+          ],
+          "bant": "Baş istiyorlar",
+          "karsi": {
+            "ad": "Saray",
+            "desen": "anahtar"
+          },
+          "arka": {
+            "merkez": [
+              29.0,
+              41.0
+            ],
+            "genislik": 6,
+            "tema": "kizil"
+          }
+        }
+      },
+      {
+        "yazi": "Babüssaade",
+        "metin": "Kaynaklara göre Gazanfer Ağa, Babüssaade'nin eşiğinde, ağlayan padişahın gözü önünde öldürüldü.",
+        "gorsel": [
+          "-"
+        ],
+        "tarz": "minyatur",
+        "anim": {
+          "tip": "minyatur",
+          "sahne": "kapi",
+          "kamera": "yaklas",
+          "odak": [
+            0.5,
+            0.64
+          ],
+          "levha": "BÂBÜSSAADE",
+          "figurler": [
+            {
+              "rol": "padisah",
+              "x": 0.26,
+              "y": 0.66,
+              "poz": "ayakta",
+              "yon": 1,
+              "eylem": "bas_cevir",
+              "bas": 0.45
+            },
+            {
+              "rol": "agha",
+              "x": 0.56,
+              "y": 0.8,
+              "yon": -1,
+              "eylem": "egil",
+              "bas": 0.25
+            },
+            {
+              "rol": "bostanci",
+              "x": 0.78,
+              "y": 0.84,
+              "yon": -1,
+              "eylem": "yuru",
+              "bas": 0.05,
+              "bit": 0.4,
+              "dx": -0.06
+            }
+          ]
+        }
+      },
+      {
+        "yazi": "Aynı yıl",
+        "metin": "İsyan yatıştı. Ama Üçüncü Mehmed de aynı yılın sonunda öldü ve tahta on üç yaşındaki Birinci Ahmed çıktı.",
+        "gorsel": [
+          "File:Unknown - Portrait of sultan Mehmed III (1595–1603) - MP 4089 - National Museum in Warsaw.jpg"
+        ],
+        "tarz": "gorsel"
+      }
+    ],
+    "soru": "Sence padişah onu kurtarabilir miydi?",
+    "etiketler": [
+      "gazanfer ağa",
+      "üçüncü mehmed",
+      "babüssaade",
+      "1603"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "revan-kosku-1635",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Revan Köşkü 1635: Topkapı'daki Zafer Hatırası 🏰",
+      "Dördüncü Murad'ın Revan Köşkü ve Revan'ın Akıbeti 🏰",
+      "Revan 1635: Dördüncü Murad'ın Doğu Zaferi 🏰"
+    ],
+    "kapak": "KÖŞK KALDI",
+    "kanca": "Köşk hâlâ duruyor, şehir ise gitti. 1635'te Dördüncü Murad Revan'ı aldı ve Topkapı'ya bir köşk yaptırdı. Ama sence o şehre ne oldu?",
+    "kanca_gorsel": [
+      "File:Revan Kiosk dome Topkapi March 2008.JPG"
+    ],
+    "sahneler": [
+      {
+        "yazi": "1635",
+        "metin": "1635'te Dördüncü Murad ordusunun başında doğuya yürüdü. Hedef, Safevilerin elindeki Revan'dı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "kizil",
+          "cizgi": "kalin",
+          "yakinlik": 1.5,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  41.27,
+                  39.9
+                ],
+                [
+                  42.2,
+                  40.3
+                ],
+                [
+                  43.1,
+                  40.6
+                ],
+                [
+                  43.8,
+                  40.4
+                ],
+                [
+                  44.45,
+                  40.2
+                ]
+              ],
+              "taraf": "osmanli",
+              "bas": 0.05,
+              "bit": 0.78,
+              "takip": true
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "Erzurum",
+              "lon": 41.27,
+              "lat": 39.9,
+              "yan": "sol"
+            },
+            {
+              "ad": "Kars",
+              "lon": 43.1,
+              "lat": 40.6
+            },
+            {
+              "ad": "Revan",
+              "lon": 44.51,
+              "lat": 40.18
+            }
+          ],
+          "carpisma": {
+            "lon": 44.51,
+            "lat": 40.18,
+            "bas": 0.82
+          },
+          "son": "carpisma"
+        }
+      },
+      {
+        "yazi": "Teslim",
+        "metin": "Kuşatma kısa sürdü. Revan Ağustos'ta teslim oldu ve padişah İstanbul'a zaferle döndü.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "takvim",
+          "filo": false,
+          "arka": "safak",
+          "yil": "1635",
+          "aylar": [
+            "Temmuz",
+            "Ağustos"
+          ],
+          "cevir_bit": 0.5,
+          "rozet": "Teslim"
+        }
+      },
+      {
+        "yazi": "Revan Köşkü",
+        "metin": "Zaferin hatırası için Topkapı'nın dördüncü avlusuna Revan Köşkü yapıldı. Çinileri ve kubbesiyle bugün de ayakta.",
+        "gorsel": [
+          "File:Revan Kiosk dome Topkapi March 2008.JPG"
+        ]
+      },
+      {
+        "yazi": "1636",
+        "metin": "Oysa ertesi bahar Şah Safi Revan'ı geri aldı. 1639 antlaşmasıyla şehir Safevilerde kaldı; köşk ise adını hâlâ taşıyor.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "harita",
+          "tema": "gece",
+          "kamera": "uzaklas",
+          "cizgi": "kesikli",
+          "bulut": false,
+          "merkez": [
+            43.2,
+            40.0
+          ],
+          "genislik": 9,
+          "etiketler": [
+            {
+              "ad": "Revan",
+              "lon": 44.51,
+              "lat": 40.18,
+              "bas": 0.05
+            },
+            {
+              "ad": "Kars",
+              "lon": 43.1,
+              "lat": 40.6,
+              "yan": "sol",
+              "bas": 0.1
+            }
+          ],
+          "vurgu": {
+            "lon": 44.51,
+            "lat": 40.18,
+            "bas": 0.2,
+            "renk": [
+              40,
+              60,
+              140
+            ]
+          },
+          "damga": {
+            "yazi": "1636",
+            "lon": 44.51,
+            "lat": 40.18,
+            "bas": 0.5,
+            "tip": "murekkep",
+            "dx": -200,
+            "dy": 260
+          }
+        }
+      }
+    ],
+    "soru": "Sence köşkün adı değişmeli miydi?",
+    "etiketler": [
+      "revan köşkü",
+      "dördüncü murad",
+      "topkapı sarayı",
+      "revan seferi 1635"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "zoe-theodora-1042",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Zoe 1042: Bizans Sarayında Dört Aylık Hükümdar 👑",
+      "Bizans 1042: Zoe, Theodora ve Öfkeli Halk 👑",
+      "Zoe ve Beşinci Mihail: Bizans Sarayında Dört Ay 👑"
+    ],
+    "kapak": "EVLATLIK İMPARATOR",
+    "kanca": "İmparator, onu evlat edinen kadını sürdü. Nisan 1042'de Beşinci Mihail, İmparatoriçe Zoe'yi Büyükada'ya gönderdi. Ama sence İstanbul halkı ne yaptı?",
+    "kanca_gorsel": [
+      "File:Walls of Constantinople 1.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Zoe",
+        "metin": "Zoe, Makedonya hanedanının son varislerindendi. Kocası ölünce genç Mihail'i evlat edindi ve tahta o çıktı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "basamak",
+          "baslik": "Aralık 1041",
+          "ogeler": [
+            "Zoe'nin evlatlığı",
+            "Sezar Mihail",
+            "İmparator Beşinci Mihail"
+          ]
+        }
+      },
+      {
+        "yazi": "Sürgün",
+        "metin": "Dört ay sonra Mihail, Zoe'yi saraydan çıkarıp Büyükada'ya sürdü ve onu rahibe yaptırdı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "harita",
+          "tema": "antika",
+          "kamera": "yaklas",
+          "cizgi": "akan",
+          "bulut": true,
+          "merkez": [
+            28.93,
+            40.95
+          ],
+          "genislik": 1.6,
+          "etiketler": [
+            {
+              "ad": "Konstantinopolis",
+              "lon": 28.975,
+              "lat": 41.008,
+              "yan": "sol",
+              "bas": 0.05
+            },
+            {
+              "ad": "Büyükada",
+              "lon": 29.12,
+              "lat": 40.86,
+              "yan": "sag",
+              "bas": 0.55
+            }
+          ],
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  28.98,
+                  41.0
+                ],
+                [
+                  29.02,
+                  40.95
+                ],
+                [
+                  29.08,
+                  40.9
+                ],
+                [
+                  29.115,
+                  40.865
+                ]
+              ],
+              "taraf": "dusman",
+              "bas": 0.1,
+              "bit": 0.7,
+              "ikon": "gemi",
+              "gemi": 1
+            }
+          ]
+        }
+      },
+      {
+        "yazi": "Ayaklanma",
+        "metin": "Ertesi gün şehir ayaklandı. Halk, manastırdaki kız kardeşi Theodora'yı getirip Ayasofya'da imparatoriçe ilan etti.",
+        "gorsel": [
+          "File:Harald Jerichau - Konstantins søjle, den egyptiske obelisk, den blå Moske og Hagia Sophia.png"
+        ],
+        "tarz": "gorsel"
+      },
+      {
+        "yazi": "İki imparatoriçe",
+        "metin": "Mihail bir manastıra sığındı ama yakalanıp kör edildi. Zoe ve Theodora birlikte tahta oturdu.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "taraflar",
+          "taraflar": [
+            {
+              "ad": "Zoe",
+              "desen": "bizans"
+            },
+            {
+              "ad": "Theodora",
+              "desen": "bizans"
+            }
+          ],
+          "bant": "Ortak taht",
+          "karsi": {
+            "ad": "Beşinci Mihail",
+            "desen": "kartal"
+          },
+          "arka": {
+            "merkez": [
+              29.0,
+              41.0
+            ],
+            "genislik": 5,
+            "tema": "gece"
+          }
+        }
+      }
+    ],
+    "soru": "Sence Mihail'i asıl kim devirdi?",
+    "etiketler": [
+      "imparatoriçe zoe",
+      "theodora",
+      "beşinci mihail",
+      "bizans 1042"
+    ],
+    "stil": "animasyon"
   }
 ]

@@ -8204,5 +8204,433 @@
       "piri reis"
     ],
     "stil": "animasyon"
+  },
+  {
+    "id": "sehzade-cihangir-1553",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Şehzade Cihangir 1553: Halep'teki Ölüm 👑",
+      "Cihangir: İstanbul'a Adını Veren Şehzade 👑",
+      "Şehzade Cihangir ve Ağabeyi Mustafa 👑"
+    ],
+    "kapak": "52 GÜN",
+    "kanca": "Ağabeyi boğuldu, o elli iki gün sonra öldü. Şehzade Cihangir, Hürrem'in oğluydu ama Şehzade Mustafa'yı severdi. Sence onu ne öldürdü?",
+    "kanca_gorsel": [
+      "File:Haseki Hürrem Sultan (Roxelana).jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Cihangir",
+        "metin": "Cihangir, Kanuni ile Hürrem'in en küçük oğluydu. Doğuştan kamburdu ve tahta aday sayılmadı.",
+        "gorsel": [
+          "File:Portrait Suleiman Magnificent.jpg"
+        ]
+      },
+      {
+        "yazi": "Ereğli",
+        "metin": "1553'te sefere çıkan ordu Konya Ereğlisi'nde durdu. 6 Ekim'de Şehzade Mustafa babasının çadırında boğduruldu.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "antika",
+          "cizgi": "kesikli",
+          "yakinlik": 1.7,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  29.03,
+                  40.98
+                ],
+                [
+                  29.9,
+                  40.77
+                ],
+                [
+                  30.52,
+                  39.78
+                ],
+                [
+                  31.6,
+                  38.8
+                ],
+                [
+                  32.48,
+                  37.87
+                ],
+                [
+                  33.3,
+                  37.6
+                ],
+                [
+                  34.05,
+                  37.51
+                ]
+              ],
+              "taraf": "osmanli",
+              "bas": 0.05,
+              "bit": 0.8,
+              "takip": true
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "İstanbul",
+              "lon": 28.98,
+              "lat": 41.01
+            },
+            {
+              "ad": "Konya",
+              "lon": 32.48,
+              "lat": 37.87,
+              "yan": "sol"
+            },
+            {
+              "ad": "Ereğli",
+              "lon": 34.05,
+              "lat": 37.51
+            }
+          ],
+          "son": "takip"
+        }
+      },
+      {
+        "yazi": "Halep",
+        "metin": "Ordu Halep'e geçti. Cihangir orada hastalandı ve 27 Kasım'da öldü. Rivayete göre ağabeyinin ölümünü kaldıramamıştı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "takvim",
+          "filo": false,
+          "arka": "gece",
+          "yil": "1553",
+          "aylar": [
+            "6 Ekim",
+            "27 Kasım"
+          ],
+          "cevir_bit": 0.5,
+          "rozet": "Elli iki gün"
+        }
+      },
+      {
+        "yazi": "Cihangir Camii",
+        "metin": "Kanuni oğlunun anısına Mimar Sinan'a Tophane sırtında bir cami yaptırdı. Çevresindeki semt bugün hâlâ Cihangir diye anılır.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "mekan",
+          "yer": "Cihangir Camii",
+          "bina": "cami",
+          "alt": "İstanbul",
+          "lon": 28.983,
+          "lat": 41.031,
+          "arka": "gunbatimi",
+          "minare": 2
+        }
+      }
+    ],
+    "soru": "Sence Cihangir'i ne öldürdü: hastalık mı, keder mi?",
+    "etiketler": [
+      "şehzade cihangir",
+      "şehzade mustafa",
+      "kanuni",
+      "hürrem sultan"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "rustem-pasa-kehle",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Rüstem Paşa ve Kehle-i İkbal Rivayeti 🪶",
+      "Rüstem Paşa: Damatlıktan Önceki Muayene 🪶",
+      "Rüstem Paşa 1539: Mihrimah'la Evliliğin Hikâyesi 🪶"
+    ],
+    "kapak": "TALİHLİ BİT",
+    "kanca": "Bir bit, onu padişaha damat yaptı. Rivayete göre Rüstem Paşa'nın rakipleri ona cüzzamlı dedi. Ama hekimler başka bir şey buldu. Sence ne?",
+    "kanca_gorsel": [
+      "File:İmparator Süleyman’ın Kızı Cameria (Mihrimah Sultan).jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Damat adayı",
+        "metin": "Rüstem hızla yükselen bir beylerbeyiydi. Kanuni onu kızı Mihrimah Sultan'la evlendirmeyi düşünüyordu.",
+        "gorsel": [
+          "File:İmparator Süleyman’ın Kızı Cameria (Mihrimah Sultan).jpg"
+        ],
+        "tarz": "gorsel"
+      },
+      {
+        "yazi": "Cüzzam iddiası",
+        "metin": "Rakipleri onun cüzzamlı olduğunu söyledi. Rivayete göre bunun üzerine Rüstem'i hekimlere muayene ettirdiler.",
+        "gorsel": [
+          "-"
+        ],
+        "tarz": "minyatur",
+        "anim": {
+          "tip": "minyatur",
+          "sahne": "divan",
+          "kamera": "kaydir",
+          "odak": [
+            0.5,
+            0.62
+          ],
+          "figurler": [
+            {
+              "rol": "padisah",
+              "x": 0.5,
+              "y": 0.6,
+              "poz": "otur",
+              "yon": -1
+            },
+            {
+              "rol": "vezir",
+              "x": 0.24,
+              "y": 0.8,
+              "yon": 1,
+              "eylem": "el_uzat",
+              "bas": 0.2
+            },
+            {
+              "rol": "kadi",
+              "x": 0.74,
+              "y": 0.8,
+              "yon": -1,
+              "eylem": "bas_cevir",
+              "bas": 0.45
+            }
+          ]
+        }
+      },
+      {
+        "yazi": "Bit",
+        "metin": "Hekimler üstünde bir bit buldu. O devirde bitin cüzzamlıda yaşamadığına inanılıyordu. Düğün 1539'da yapıldı.",
+        "gorsel": [
+          "File:Banquet in the Ottoman court.jpg"
+        ],
+        "tarz": "gorsel"
+      },
+      {
+        "yazi": "Kehle-i ikbal",
+        "metin": "Halk bu bite kehle-i ikbal, yani talih biti dedi. Rüstem 1544'te sadrazam oldu ve devrin en zengin vezirlerinden biri oldu.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "basamak",
+          "baslik": "Rüstem Paşa",
+          "ogeler": [
+            "Beylerbeyi",
+            "Damat · 1539",
+            "Sadrazam · 1544"
+          ]
+        }
+      }
+    ],
+    "soru": "Sence bu hikâyeyi kim yaydı?",
+    "etiketler": [
+      "rüstem paşa",
+      "mihrimah sultan",
+      "kanuni",
+      "kehle-i ikbal"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "savci-bey-1373",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Savcı Bey 1373: Bizans Prensiyle Ortak İsyan ⚔️",
+      "Savcı Bey ve Andronikos: Babalara Karşı ⚔️",
+      "Birinci Murad'ın Oğlu Savcı Bey'in İsyanı ⚔️"
+    ],
+    "kapak": "İKİ ASİ OĞUL",
+    "kanca": "İki baba, iki asi oğul, tek ceza. 1373'te Savcı Bey, Bizans prensi Andronikos'la birlikte babalarına isyan etti. Ama Murad bununla yetinmedi. Sence ne istedi?",
+    "kanca_gorsel": [
+      "File:Murad I miniature.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "1373",
+        "metin": "Birinci Murad, yanındaki Bizans imparatoru Beşinci Yuannis'le Anadolu'da seferdeydi. Oğulları Savcı ve Andronikos geride anlaştı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "taraflar",
+          "taraflar": [
+            {
+              "ad": "Savcı Bey",
+              "desen": "hilal"
+            },
+            {
+              "ad": "Andronikos",
+              "desen": "bizans"
+            }
+          ],
+          "bant": "Ortak isyan",
+          "karsi": {
+            "ad": "İki baba",
+            "desen": "halka"
+          },
+          "arka": {
+            "merkez": [
+              28.0,
+              40.5
+            ],
+            "genislik": 10,
+            "tema": "parsomen"
+          }
+        }
+      },
+      {
+        "yazi": "Rumeli",
+        "metin": "Murad hemen Rumeli'ye geçti. Rivayete göre gece isyancı askerlere seslendi ve çoğu onun safına geçti.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "parsomen",
+          "cizgi": "akan",
+          "yakinlik": 1.9,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  29.06,
+                  40.18
+                ],
+                [
+                  28.1,
+                  40.35
+                ],
+                [
+                  27.2,
+                  40.42
+                ],
+                [
+                  26.68,
+                  40.41
+                ],
+                [
+                  26.9,
+                  40.75
+                ],
+                [
+                  27.2,
+                  41.0
+                ],
+                [
+                  27.55,
+                  41.08
+                ]
+              ],
+              "taraf": "osmanli",
+              "bas": 0.05,
+              "bit": 0.78,
+              "takip": true
+            },
+            {
+              "yol": [
+                [
+                  28.95,
+                  41.02
+                ],
+                [
+                  28.6,
+                  41.08
+                ],
+                [
+                  28.2,
+                  41.12
+                ],
+                [
+                  27.7,
+                  41.12
+                ]
+              ],
+              "taraf": "dusman",
+              "bas": 0.35,
+              "bit": 0.78
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "Bursa",
+              "lon": 29.06,
+              "lat": 40.18
+            },
+            {
+              "ad": "Gelibolu",
+              "lon": 26.67,
+              "lat": 40.41,
+              "yan": "sol"
+            }
+          ],
+          "carpisma": {
+            "lon": 27.62,
+            "lat": 41.1,
+            "bas": 0.82
+          },
+          "son": "carpisma"
+        }
+      },
+      {
+        "yazi": "Ceza",
+        "metin": "Savcı Bey yakalandı. Kaynaklara göre Murad önce oğlunun gözlerine mil çektirdi, sonra onu öldürttü.",
+        "gorsel": [
+          "-"
+        ],
+        "tarz": "golge",
+        "anim": {
+          "tip": "golge",
+          "arka": "gunbatimi",
+          "dekor": "zindan",
+          "kamera": "yaklas",
+          "figurler": [
+            {
+              "rol": "bostanci",
+              "x": 0.3,
+              "y": 0.8,
+              "yon": 1,
+              "eylem": "yuru",
+              "bas": 0.0,
+              "bit": 0.45,
+              "dx": 0.1,
+              "esya": "mesale"
+            },
+            {
+              "rol": "halk",
+              "x": 0.66,
+              "y": 0.81,
+              "yon": -1,
+              "eylem": "dus",
+              "bas": 0.6
+            }
+          ]
+        }
+      },
+      {
+        "yazi": "Andronikos",
+        "metin": "Murad aynısını imparatordan da istedi. Yuannis oğlunu kör ettirdi, ama gözleri tam kapanmadı. Andronikos 1376'da tahtı ele geçirdi.",
+        "gorsel": [
+          "File:Murad I miniature.jpg"
+        ],
+        "tarz": "gorsel"
+      }
+    ],
+    "soru": "Sence Murad bu cezayı imparatordan neden istedi?",
+    "etiketler": [
+      "savcı bey",
+      "birinci murad",
+      "dördüncü andronikos",
+      "1373"
+    ],
+    "stil": "animasyon"
   }
 ]
