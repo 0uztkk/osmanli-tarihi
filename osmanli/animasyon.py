@@ -499,7 +499,11 @@ def rolyef_carpani(lonc, latc, cos, k, w, h):
     kes = r.transform((w, h), Image.AFFINE, (a, 0, c, 0, e, f), resample=Image.BILINEAR)
     v = np.asarray(kes, np.float32)
     taban = np.median(v) if v.size else 200
-    return np.clip(1 + (v - taban) / 255 * 2.2, 0.55, 1.3)
+    buyutme = 1 / max(a, 1e-6)   # bir rölyef pikseli kaç ekran pikseline yayılıyor
+    guc = 2.2 * min(1.0, 2.5 / buyutme) ** 1.5   # çok yakında bulanık lekeler olmasın: etki azalır
+    if guc < 0.15:
+        return None
+    return np.clip(1 + (v - taban) / 255 * guc, 0.6, 1.3)
 
 
 def nehir_gol_ciz(img, xy, renk_su, renk_kiyi, olcek):
