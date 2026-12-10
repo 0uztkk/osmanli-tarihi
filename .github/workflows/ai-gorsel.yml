@@ -1,0 +1,57 @@
+name: AI gorsel uretimi (yuklemez)
+
+# Gemini görsel modeliyle minyatür kütüphanesi üretir; çıktıyı ai-gorseller dalına koyar.
+on:
+  workflow_dispatch:
+    inputs:
+      istek:
+        description: "İstek dosyası (osmanli/ai/istekler/<ad>.json); boş = yalnızca tanı"
+        default: ""
+      model:
+        description: "Model adı (boş = en iyisini seç)"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ai-gorsel
+  cancel-in-progress: false
+
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Önceki çıktıları al
+        run: |
+          mkdir -p out/ai
+          if git fetch -q origin ai-gorseller 2>/dev/null; then
+            git --work-tree=out/ai checkout FETCH_HEAD -- . 2>/dev/null || true
+            git reset -q
+          fi
+          ls out/ai | head
+      - name: Üret
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GCP_TTS_KEY: ${{ secrets.GCP_TTS_KEY }}
+          GORSEL_MODEL: ${{ github.event.inputs.model }}
+        run: |
+          set -o pipefail
+          if [ -z "${{ github.event.inputs.istek }}" ]; then
+            python osmanli/ai/gemini_gorsel.py --tani --cikti out/ai 2>&1 | tee out/ai/tani.txt
+          else
+            python osmanli/ai/gemini_gorsel.py --istek "${{ github.event.inputs.istek }}" --cikti out/ai 2>&1 | tee out/ai/son_log.txt
+          fi
+      - name: ai-gorseller dalına koy
+        if: always()
+        run: |
+          cd out/ai
+          git init -q -b ai-gorseller
+          git -c user.name=bot -c user.email=bot@users.noreply.github.com add -A
+          git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -q -m "AI gorseller ${{ github.run_id }}" || exit 0
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ai-gorseller
