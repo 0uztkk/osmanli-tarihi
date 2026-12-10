@@ -183,6 +183,85 @@ def sancak(d, x, y, boy, taraf="osmanli", sallan=0.0, alfa=255):
         d.line([(cx - 9 * s, cy - 3 * s), (cx + 9 * s, cy - 3 * s)], fill=(250, 248, 240, alfa), width=max(2, int(4 * s)))
 
 
+def ok_yagmuru(d, x, y, sn, e, yari):
+    """Çarpışma noktasına iki yönden yağan oklar."""
+    if e <= 0:
+        return
+    rng = np.random.default_rng(5)
+    for i in range(26):
+        yon = 1 if i % 2 else -1
+        faz = (sn * 1.4 + float(rng.random())) % 1
+        ox = x - yon * yari * (1.2 - faz) + float(rng.uniform(-yari, yari)) * 0.5
+        oy = y - yari * 1.1 * (1 - faz) * 2 + float(rng.uniform(-yari, yari)) * 0.4
+        aa = math.atan2(yari * 2.2, yon * yari * 1.2)
+        dx, dy = math.cos(aa) * 22, math.sin(aa) * 22
+        d.line([(ox - dx, oy - dy), (ox, oy)], fill=(30, 22, 16, int(200 * e)), width=2)
+        d.polygon([(ox, oy), (ox - dx * 0.3 - dy * 0.15, oy - dy * 0.3 + dx * 0.15), (ox - dx * 0.3 + dy * 0.15, oy - dy * 0.3 - dx * 0.15)],
+                  fill=(30, 22, 16, int(220 * e)))
+
+
+def kivilcim(d, x, y, sn, e):
+    """Kılıç ve top çarpışmasında kıvılcımlar."""
+    if e <= 0:
+        return
+    for i in range(18):
+        aa = i * 2.4 + sn * 3
+        faz = (sn * 2.5 + i * 0.37) % 1
+        rr = 30 + faz * 120
+        px, py = x + math.cos(aa) * rr, y + math.sin(aa) * rr * 0.7 - faz * 30
+        a = int(255 * (1 - faz) * e)
+        d.line([(px, py), (px + math.cos(aa) * 10, py + math.sin(aa) * 8)], fill=(255, 210, 120, a), width=3)
+
+
+def sancak_dik(d, x, y, e, taraf, sn):
+    """Kazananın sancağı yere saplanır."""
+    renk = OSMANLI if taraf == "osmanli" else DUSMAN
+    boy = 150 * e
+    d.line([(x, y), (x, y - boy)], fill=(60, 40, 26, 255), width=6)
+    if e > 0.3:
+        dal = math.sin(sn * 4) * 8
+        d.polygon([(x, y - boy), (x + 80, y - boy + 14 + dal), (x + 70, y - boy + 34 + dal), (x, y - boy + 50)], fill=renk + (255,),
+                  outline=MUREKKEP + (255,))
+        if taraf == "osmanli":   # dönemine uygun: yıldızsız tek hilal (yıldızlı bayrak 19. yüzyıl)
+            d.ellipse([x + 22, y - boy + 12, x + 46, y - boy + 36], fill=(250, 248, 240, 255))
+            d.ellipse([x + 30, y - boy + 13, x + 52, y - boy + 35], fill=renk + (255,))
+
+
+def hava_ciz(img, hava, sn):
+    """Harita üstünde kar, yağmur ya da sis; mevsim tonu."""
+    w, h = img.size
+    d = ImageDraw.Draw(img, "RGBA")
+    rng = np.random.default_rng(12)
+    if hava == "kar":
+        for i in range(260):
+            x0, y0 = float(rng.uniform(0, w)), float(rng.uniform(0, h))
+            hz = float(rng.uniform(40, 110))
+            x = (x0 + math.sin(sn * 1.3 + i) * 18) % w
+            y = (y0 + sn * hz) % h
+            r = float(rng.uniform(1.5, 4))
+            d.ellipse([x - r, y - r, x + r, y + r], fill=(255, 255, 255, 200))
+        a = np.asarray(img).astype(np.float32)
+        a = a * 0.85 + np.array([200, 210, 225]) * 0.15
+        img.paste(Image.fromarray(a.clip(0, 255).astype(np.uint8)))
+    elif hava == "yagmur":
+        for i in range(200):
+            x0, y0 = float(rng.uniform(0, w)), float(rng.uniform(0, h))
+            y = (y0 + sn * 900) % h
+            x = (x0 - sn * 200) % w
+            d.line([(x, y), (x - 8, y + 30)], fill=(200, 210, 230, 120), width=2)
+        a = np.asarray(img).astype(np.float32) * 0.86
+        img.paste(Image.fromarray(a.clip(0, 255).astype(np.uint8)))
+    elif hava == "sis":
+        m = Image.new("L", (w, h), 0)
+        md = ImageDraw.Draw(m)
+        for i in range(14):
+            x = (float(rng.uniform(0, w)) + sn * 30 * (1 + i % 3)) % (w + 400) - 200
+            y = float(rng.uniform(0, h))
+            md.ellipse([x - 260, y - 70, x + 260, y + 70], fill=90)
+        m = m.filter(ImageFilter.GaussianBlur(50))
+        img.paste(Image.new("RGB", (w, h), (226, 222, 214)), (0, 0), m)
+
+
 def capraz_kilic(d, x, y, s, alfa=255):
     if s < 0.05:
         return
@@ -207,7 +286,7 @@ def kalkan_noktalari(cx, cy, w, h):
     return nok
 
 
-def arma(d, cx, cy, s, desen, ad, alfa=255):
+def arma(d, cx, cy, s, desen, ad, alfa=255, desen_yildizli=False):
     w, h = 150 * s, 180 * s
     nok = kalkan_noktalari(cx, cy, w, h)
     golge = [(x + 8 * s, y + 10 * s) for x, y in nok]
@@ -277,7 +356,8 @@ def arma(d, cx, cy, s, desen, ad, alfa=255):
         r = 48 * s
         d.ellipse([cx - r - 10 * s, cy - r, cx + r - 10 * s, cy + r], fill=(250, 248, 240, a))
         d.ellipse([cx - r + 12 * s, cy - r * 0.82, cx + r * 0.82 + 12 * s, cy + r * 0.82], fill=zemin + (a,))
-        yildiz(d, cx + 40 * s, cy, 18 * s, (250, 248, 240, a))
+        if desen_yildizli:   # yıldızlı hilal yalnızca 1844 sonrası konularda
+            yildiz(d, cx + 40 * s, cy, 18 * s, (250, 248, 240, a))
     # isim şeridi
     tw = d.textlength(ad, font=F_ARMA)
     y0 = cy + h / 2 + 18 * s
@@ -391,6 +471,60 @@ def bant(d, cx, cy, metin, ilerle, alfa=255):
 KARA_VERI = None
 
 
+_EK = {}
+
+
+def ek_veri(ad):
+    """Natural Earth ek katmanları (nehir, göl, rölyef); dosya yoksa boş döner (eski davranış)."""
+    if ad not in _EK:
+        yol = os.path.join(HERE, "assets", f"harita_{ad}." + ("png" if ad == "rolyef" else "json"))
+        try:
+            _EK[ad] = Image.open(yol).convert("L") if ad == "rolyef" else json.load(open(yol))
+        except OSError:
+            _EK[ad] = None
+    return _EK[ad]
+
+
+def rolyef_carpani(lonc, latc, cos, k, w, h):
+    """Ekran piksellerine düşen gölgeli rölyef (1 civarı çarpan): dağlar kabarık, ovalar düz."""
+    r = ek_veri("rolyef")
+    if r is None:
+        return None
+    RW, RH = r.size
+    # ekran x → lon → rölyef pikseli (doğrusal): rx = a*x + c, ry = e*y + f
+    a = RW / 72 / (cos * k)
+    c = (lonc - w / 2 / (cos * k) + 12) * RW / 72
+    e = RH / 32 / k
+    f = (56 - latc - h / 2 / k) * RH / 32
+    kes = r.transform((w, h), Image.AFFINE, (a, 0, c, 0, e, f), resample=Image.BILINEAR)
+    v = np.asarray(kes, np.float32)
+    taban = np.median(v) if v.size else 200
+    return np.clip(1 + (v - taban) / 255 * 2.2, 0.55, 1.3)
+
+
+def nehir_gol_ciz(img, xy, renk_su, renk_kiyi, olcek):
+    """Göller suyla doldurulur, nehirler önem sırasına göre kalınlaşan çizgilerle çizilir."""
+    d = ImageDraw.Draw(img, "RGBA")
+    w, h = img.size
+    for halka in ek_veri("gol") or []:
+        nok = [xy(a, b) for a, b in halka]
+        xs = [p[0] for p in nok]
+        ys = [p[1] for p in nok]
+        if max(xs) < 0 or min(xs) > w or max(ys) < 0 or min(ys) > h:
+            continue
+        d.polygon(nok, fill=renk_su, outline=renk_kiyi)
+    for n in ek_veri("nehir") or []:
+        kal = max(1.0, (8 - n["r"]) * 0.9 * olcek)
+        if kal < 1.4 and olcek < 0.6:
+            continue
+        nok = [xy(a, b) for a, b in n["c"]]
+        xs = [p[0] for p in nok]
+        ys = [p[1] for p in nok]
+        if max(xs) < 0 or min(xs) > w or max(ys) < 0 or min(ys) > h:
+            continue
+        d.line(nok, fill=renk_su + (230,), width=int(kal), joint="curve")
+
+
 def kara_verisi():
     global KARA_VERI
     if KARA_VERI is None:
@@ -443,6 +577,9 @@ class Harita:
         deniz = deniz * (1 - sig * 0.55) + np.array(T["sig"]) * sig * 0.55
         ic = np.asarray(maske.filter(ImageFilter.MinFilter(15)).filter(ImageFilter.GaussianBlur(18))).astype(np.float32)[..., None] / 255
         kara = np.array(T["kk"]) * (1 - ic) + np.array(T["kara"]) * ic
+        rc = rolyef_carpani(self.lonc, self.latc, self.cos, self.k, W, H)
+        if rc is not None:   # kabartma: dağ sıraları gölgeli, ovalar açık
+            kara = kara * rc[..., None]
         img = deniz * (1 - m) + kara * m
         img += kagit_dokusu(5, 9)
         taban = Image.fromarray(img.clip(0, 255).astype(np.uint8))
@@ -455,6 +592,9 @@ class Harita:
             _, yy = self.xy(self.lonc, lat)
             d.line([(0, yy), (W, yy)], fill=T["ag"], width=1)
         taban = Image.blend(Image.fromarray(img.clip(0, 255).astype(np.uint8)), taban, 0.12)
+        # nehir ve göller (ölçek: ekran genişliğine düşen derece azaldıkça kalınlaşır)
+        olcek = min(2.5, max(0.35, 12 / max(0.5, self.spec.get("genislik", 20)))) * (W / 1080)
+        nehir_gol_ciz(taban, self.xy, tuple(int(c) for c in T["sig"]), tuple(T["kiyi"]), olcek)
         kenar = maske.filter(ImageFilter.FIND_EDGES).filter(ImageFilter.MaxFilter(3))
         if self.spec.get("tema") == "antika":   # eski haritalardaki kıyıya paralel dalga çizgileri
             for k, a in ((10, 150), (20, 100), (32, 60), (46, 35)):
@@ -495,6 +635,31 @@ class Harita:
             r = int(rng.integers(H // 14, H // 6))
             d.ellipse([x - r * 1.8, y - r * 0.6, x + r * 1.8, y + r * 0.6], fill=int(rng.integers(40, 90)))
         return kat.filter(ImageFilter.GaussianBlur(H // 30))
+
+    def konum_haritasi(self):
+        """Köşedeki küçük yuvarlak konum haritası: geniş bölge, ortada kırmızı çerçeve (bir kez üretilir)."""
+        if hasattr(self, "_konum"):
+            return self._konum
+        R = 118
+        n = R * 2
+        gen = max(self.spec.get("genislik", 10) * 5, 30)
+        cos = self.cos
+        k = n / (gen * cos)
+        img = Image.new("RGB", (n, n), (52, 92, 104))
+        dd = ImageDraw.Draw(img)
+        for halka in kara_verisi():
+            nok = [(n / 2 + (a - self.lonc) * cos * k, n / 2 - (b - self.latc) * k) for a, b in halka]
+            xs = [p[0] for p in nok]
+            if max(xs) < 0 or min(xs) > n:
+                continue
+            dd.polygon(nok, fill=(232, 214, 170))
+        cw = self.spec.get("genislik", 10) * cos * k
+        ch = cw * H / W
+        dd.rectangle([n / 2 - cw / 2, n / 2 - ch / 2, n / 2 + cw / 2, n / 2 + ch / 2], outline=(200, 30, 30), width=4)
+        m = Image.new("L", (n, n), 0)
+        ImageDraw.Draw(m).ellipse([0, 0, n - 1, n - 1], fill=255)
+        self._konum = (img, m, R)
+        return self._konum
 
     def _pusula(self, d):
         cx, cy, r = (W - 150, H * 0.70, 70) if not yatay() else (W - 130, H * 0.62, 60)
@@ -591,7 +756,12 @@ class Harita:
                 rr = 60 + 40 * e + 20 * math.sin(sn * 2 + k)
                 d.ellipse([x + math.cos(aa) * rr - 46, y + math.sin(aa) * rr * 0.6 - 36, x + math.cos(aa) * rr + 46,
                            y + math.sin(aa) * rr * 0.6 + 36], fill=(70, 66, 62, int(110 * e)))
+            ok_yagmuru(d, x, y, sn, e, 140)
+            kivilcim(d, x, y, sn, e)
             capraz_kilic(d, x, y, 0.9 * zipla(e) + 0.02 * math.sin(sn * 8))
+            if c.get("kazanan") and u >= c["bas"] + 0.18:   # kazananın sancağı dikilir
+                e2 = evre(u, c["bas"] + 0.18, 0.1)
+                sancak_dik(d, x + 70, y - 20, zipla(e2), c["kazanan"], sn)
         # damga
         dm = sp.get("damga")
         if dm and u >= dm.get("bas", 0.5):
@@ -611,6 +781,9 @@ class Harita:
             if u >= rz.get("bas", 0):
                 a = int(255 * evre(u, rz["bas"], 0.1))
                 rozet(d, rz.get("x", W / 2), rz.get("y", 1200), tr_buyuk(rz["yazi"]), a)
+        # hava: kar, yağmur, sis (spec "hava")
+        if sp.get("hava"):
+            hava_ciz(img, sp["hava"], sn)
         # bulut/sis geçişi
         if sp.get("bulut"):
             if not hasattr(self, "_bulut"):
@@ -636,6 +809,25 @@ class Harita:
             y0 = min(max(oy - hh / 2, 0), H - hh)
             img = img.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + ww, y0 + hh))
         d = ImageDraw.Draw(img, "RGBA")
+        d = ImageDraw.Draw(img, "RGBA")
+        # sayaçlar: "80.000 asker" gibi, sayarak artar (ekrana sabit)
+        for i, sy in enumerate(sp.get("sayaclar", [])):
+            e = evre(u, sy.get("bas", 0.2), 0.25)
+            if e <= 0:
+                continue
+            deger = int(sy["deger"] * yumusak(e))
+            metin = f"{deger:,}".replace(",", ".") + " " + tr_buyuk(sy.get("yazi", ""))
+            renk = OSMANLI if sy.get("taraf") == "osmanli" else (DUSMAN if sy.get("taraf") == "dusman" else MUREKKEP)
+            rozet(d, sy.get("x", W / 2), sy.get("y", (1240 if not yatay() else 900) - i * 110), metin, int(255 * min(1, e * 3)), renk=renk)
+        # köşede konum haritası
+        if sp.get("konum"):
+            km, mm, R = self.konum_haritasi()
+            kx, ky = (W - R - 50, 440) if not yatay() else (W - R - 40, H - R - 160)
+            a_ = int(255 * evre(sn, 0.3, 0.4))
+            if a_:
+                d.ellipse([kx - R - 8, ky - R - 8, kx + R + 8, ky + R + 8], fill=MUREKKEP + (a_,))
+                img.paste(km, (int(kx - R), int(ky - R)), mm.point(lambda v: v * a_ // 255))
+                d.ellipse([kx - R - 4, ky - R - 4, kx + R + 4, ky + R + 4], outline=ALTIN + (a_,), width=5)
         # üst başlık
         b = sp.get("baslik")
         if b:
