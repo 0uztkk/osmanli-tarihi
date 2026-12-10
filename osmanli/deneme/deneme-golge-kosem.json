@@ -1,0 +1,151 @@
+{
+  "id": "deneme-golge-kosem",
+  "baslik": [
+    "Osmanlı'nın En Güçlü Kadını 👑 Kösem",
+    "Kösem Sultan Kimdi? 👑",
+    "Üç Padişah Dönemini Yöneten Kadın 👑"
+  ],
+  "kanca": "Kösem Sultan iki oğlunu ve bir torununu tahta çıkardı, sonunda sarayda öldürüldü. Sence onu bu kadar güçlü yapan neydi?",
+  "sahneler": [
+    {
+      "yazi": "Haseki",
+      "metin": "Kösem Sultan, Birinci Ahmed'in hasekisiydi. Eşinin vefatından sonra da sarayda etkisini kaybetmedi.",
+      "gorsel": [
+        "-"
+      ],
+      "anim": {
+        "tip": "harita",
+        "baslik": {
+          "ust": "1651",
+          "alt": "Topkapı Sarayı"
+        },
+        "zoom": 1.08,
+        "odak": [
+          28.983,
+          41.0115
+        ],
+        "etiketler": [
+          {
+            "ad": "Topkapı Sarayı",
+            "lon": 28.983,
+            "lat": 41.0115,
+            "bas": 0.15
+          }
+        ],
+        "merkez": [
+          28.983,
+          41.0715
+        ],
+        "genislik": 0.75,
+        "vurgu": {
+          "lon": 28.983,
+          "lat": 41.0115,
+          "bas": 0.2,
+          "renk": [
+            176,
+            34,
+            34
+          ]
+        }
+      },
+      "tarz": "harita"
+    },
+    {
+      "yazi": "Naibe",
+      "metin": "Oğlu Dördüncü Murad küçük yaşta tahta çıktığında devlet yönetiminde naibe olarak önemli bir rol oynadı.",
+      "gorsel": [
+        "File:Murad IV portrait. Topkapi Palace Museum Library, H. 2148, 11b.jpg"
+      ],
+      "tarz": "gorsel"
+    },
+    {
+      "yazi": "Büyük Valide",
+      "metin": "Diğer oğlu Sultan İbrahim'in ve ardından torunu Dördüncü Mehmed'in döneminde de güçlü bir figür olarak kaldı.",
+      "gorsel": [
+        "-"
+      ],
+      "tarz": "golge",
+      "anim": {
+        "tip": "golge",
+        "arka": "perde",
+        "dekor": "saray",
+        "kamera": "yaklas",
+        "odak": [
+          0.5,
+          0.66
+        ],
+        "figurler": [
+          {
+            "rol": "valide",
+            "x": 0.36,
+            "y": 0.8,
+            "yon": 1,
+            "eylem": "el_uzat",
+            "bas": 0.25,
+            "esya": "mektup"
+          },
+          {
+            "rol": "agha",
+            "x": 0.64,
+            "y": 0.8,
+            "yon": -1,
+            "eylem": "egil",
+            "bas": 0.45
+          }
+        ]
+      }
+    },
+    {
+      "yazi": "1651",
+      "metin": "1651'de sarayda yaşanan bir güç mücadelesinde hayatını kaybetti. Hayır işleriyle de bilinir; adına yapılmış camiler ve çeşmeler bugün de duruyor.",
+      "gorsel": [
+        "-"
+      ],
+      "tarz": "golge",
+      "anim": {
+        "tip": "golge",
+        "arka": "ay",
+        "dekor": "oda",
+        "kamera": "uzaklas",
+        "odak": [
+          0.5,
+          0.64
+        ],
+        "figurler": [
+          {
+            "rol": "agha",
+            "x": 0.3,
+            "y": 0.8,
+            "yon": 1,
+            "eylem": "yuru",
+            "bas": 0.0,
+            "bit": 0.5,
+            "dx": 0.12,
+            "esya": "mesale"
+          },
+          {
+            "rol": "cellat",
+            "x": 0.66,
+            "y": 0.8,
+            "yon": -1,
+            "eylem": "kol_kaldir",
+            "bas": 0.55,
+            "esya": "ip"
+          }
+        ]
+      }
+    }
+  ],
+  "soru": "Kösem Sultan'ı dizilerden mi, kitaplardan mı tanıyorsun?",
+  "etiketler": [
+    "kösem sultan",
+    "valide sultan",
+    "osmanlı kadınları"
+  ],
+  "tur": "bilinen",
+  "kapak": "ÜÇ PADİŞAH DÖNEMİ",
+  "kanca_gorsel": [
+    "File:A portrait of Kösem Sultan.jpg"
+  ],
+  "stil": "golge"
+}

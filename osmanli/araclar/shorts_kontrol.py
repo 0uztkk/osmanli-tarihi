@@ -97,8 +97,25 @@ def sahne_tarzi(sh):
     return "gorsel" if g != ["-"] else None
 
 
+GOLGE_ARKA = {"perde", "gunbatimi", "ay"}
+GOLGE_DEKOR = {"saray", "oda", "sokak", "zindan", "ordu"}
+ESYALAR = {None, "ip", "hancer", "kadeh", "mesale", "kilic", "mektup"}
+
+
 def tarz_spec_hatalari(a):
     h = []
+    if a.get("tip") == "golge":
+        if a.get("arka", "perde") not in GOLGE_ARKA:
+            h.append(f"gölge arka planı '{a.get('arka')}' yok ({', '.join(sorted(GOLGE_ARKA))})")
+        if a.get("dekor", "saray") not in GOLGE_DEKOR:
+            h.append(f"gölge dekoru '{a.get('dekor')}' yok ({', '.join(sorted(GOLGE_DEKOR))})")
+        for f in a.get("figurler", []):
+            if f.get("rol", "halk") not in MINYATUR_ROL:
+                h.append(f"gölge figür rolü '{f.get('rol')}' yok")
+            if f.get("eylem") not in EYLEMLER | {"dus"}:
+                h.append(f"gölge eylemi '{f.get('eylem')}' yok")
+            if f.get("esya") not in ESYALAR:
+                h.append(f"gölge eşyası '{f.get('esya')}' yok")
     if a.get("tip") == "minyatur":
         if a.get("sahne", "divan") not in MINYATUR_SAHNE:
             h.append(f"minyatür sahnesi '{a.get('sahne')}' yok ({', '.join(sorted(MINYATUR_SAHNE))})")

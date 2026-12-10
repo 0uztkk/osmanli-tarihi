@@ -1733,6 +1733,9 @@ def hazirla(spec, sure=6.0):
         import minyatur
         sp = dict(spec, _sure=sure)
         return minyatur.Minyatur(sp)
+    if spec.get("tip") == "golge":   # gölge oyunu / siluet tarzı
+        import golge
+        return golge.Golge(dict(spec, _sure=sure))
     if harita_mekan_mi(spec):   # şehir içi düz harita yerine bina silueti
         spec = haritadan_mekan(spec)
     spec = _cesit(dict(spec))

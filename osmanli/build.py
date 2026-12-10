@@ -447,9 +447,13 @@ ACILIS = 0.8   # sn: açılış hareketi
 _MUREKKEP = None
 
 
-def tarz_gecisi(s):
+def tarz_tipi(s):
     a = s.get("anim")
-    return a is not None and getattr(a, "spec", {}).get("tip") in ("minyatur", "golge")
+    return getattr(a, "spec", {}).get("tip") if a is not None else None
+
+
+def tarz_gecisi(s):
+    return tarz_tipi(s) in ("minyatur", "golge")
 
 
 def murekkep_maskesi(p):
@@ -490,7 +494,10 @@ def render(sahneler, toplam, kategori, kapak, vid_yol):
         if i > 0 and t - s["bas"] < g_sure:   # yumuşak geçiş
             onceki = sahneler[i - 1]
             p = (t - s["bas"]) / g_sure
-            if tarz_g:   # minyatür/gölge: mürekkep yayılır gibi
+            if tarz_g and "golge" in (tarz_tipi(onceki), tarz_tipi(s)):   # gölge oyunu: perde kararır, yeni sahne açılır
+                kare = Image.blend(sahne_kare(onceki, 1.0, i - 1), Image.new("RGB", (W, H), (8, 5, 3)), p * 2) if p < 0.5 \
+                    else Image.blend(Image.new("RGB", (W, H), (8, 5, 3)), kare, (p - 0.5) * 2)
+            elif tarz_g:   # minyatür: mürekkep yayılır gibi
                 kare = Image.composite(kare, sahne_kare(onceki, 1.0, i - 1), murekkep_maskesi(p))
             else:
                 kare = Image.blend(sahne_kare(onceki, 1.0, i - 1), kare, p)
