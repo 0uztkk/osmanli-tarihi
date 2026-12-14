@@ -7291,5 +7291,491 @@
       "bizans 1042"
     ],
     "stil": "animasyon"
+  },
+  {
+    "id": "ali-ufki-1650",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Ali Ufkî: Sarayın Şarkılarını Yazan Esir 🎶",
+      "Wojciech Bobowski: Topkapı'nın Polonyalı Sazendesi 🎶",
+      "Ali Ufkî 1650: Saray Müziğini Notaya Geçiren Adam 🎶"
+    ],
+    "kapak": "ESİRİN DEFTERİ",
+    "kanca": "Osmanlı müziği yazılmazdı, bir esir yazdı. Polonyalı Wojciech Bobowski, Topkapı'da Ali Ufkî adıyla yıllarca saz çaldı. Ama sence neden yazdı?",
+    "kanca_gorsel": [
+      "File:Detail of Turkish musicians from Surname 17b.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Lehistan",
+        "metin": "Wojciech Bobowski 1610 civarında Lehistan'da doğdu. Gençken esir düştü ve İstanbul'a getirildi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "harita",
+          "tema": "antika",
+          "kamera": "uzaklas",
+          "cizgi": "kesikli",
+          "bulut": false,
+          "merkez": [
+            24.8,
+            45.6
+          ],
+          "genislik": 17,
+          "etiketler": [
+            {
+              "ad": "Lehistan",
+              "lon": 20.6,
+              "lat": 50.2,
+              "tip": "bolge"
+            },
+            {
+              "ad": "İstanbul",
+              "lon": 28.98,
+              "lat": 41.01,
+              "bas": 0.45,
+              "yan": "sol"
+            }
+          ],
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  20.95,
+                  49.7
+                ],
+                [
+                  23.5,
+                  47.6
+                ],
+                [
+                  26.0,
+                  45.0
+                ],
+                [
+                  27.6,
+                  43.0
+                ],
+                [
+                  28.98,
+                  41.01
+                ]
+              ],
+              "taraf": "osmanli",
+              "bas": 0.1,
+              "bit": 0.7,
+              "ikon": "yok"
+            }
+          ]
+        }
+      },
+      {
+        "yazi": "Ali Ufkî",
+        "metin": "Sarayda Müslüman oldu ve Ali Ufkî adını aldı. Yıllarca padişahların huzurunda saz çaldı, şarkı okudu.",
+        "gorsel": [
+          "-"
+        ],
+        "tarz": "minyatur",
+        "anim": {
+          "tip": "minyatur",
+          "sahne": "taht",
+          "kamera": "yaklas",
+          "odak": [
+            0.5,
+            0.62
+          ],
+          "levha": "ENDERUN",
+          "figurler": [
+            {
+              "rol": "padisah",
+              "x": 0.5,
+              "y": 0.62,
+              "poz": "otur",
+              "yon": -1
+            },
+            {
+              "rol": "halk",
+              "x": 0.26,
+              "y": 0.86,
+              "yon": 1,
+              "eylem": "egil",
+              "bas": 0.25
+            },
+            {
+              "rol": "agha",
+              "x": 0.76,
+              "y": 0.84,
+              "yon": -1,
+              "eylem": "bas_cevir",
+              "bas": 0.5
+            }
+          ]
+        }
+      },
+      {
+        "yazi": "Kulaktan kulağa",
+        "metin": "Saray müziği ustadan çırağa kulakla öğretilirdi. Yazılmayan bir şarkı, son icracısıyla birlikte kaybolabilirdi.",
+        "gorsel": [
+          "File:Detail of Turkish musicians from Surname 17b.jpg"
+        ],
+        "tarz": "gorsel"
+      },
+      {
+        "yazi": "Mecmua",
+        "metin": "Ali Ufkî yüzlerce şarkıyı ve saz eserini Batı notasıyla bir mecmuaya yazdı. Osmanlı müziği ilk kez bu kadar geniş biçimde kâğıda geçti.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "takvim",
+          "filo": false,
+          "arka": "parsomen",
+          "yil": "Ali Ufkî",
+          "aylar": [
+            "1640'lar",
+            "1650'ler"
+          ],
+          "cevir_bit": 0.5,
+          "rozet": "Yüzlerce eser"
+        }
+      }
+    ],
+    "soru": "Sence o defter olmasa bu şarkılar bugün bilinir miydi?",
+    "etiketler": [
+      "ali ufkî",
+      "wojciech bobowski",
+      "mecmua-i saz ü söz",
+      "osmanlı saray müziği"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "gulhane-1839",
+    "tur": "bilinen",
+    "baslik": [
+      "Gülhane 1839: Padişahın Önünde Okunan Ferman 📜",
+      "Mustafa Reşid Paşa ve Gülhane Hattı 1839 📜",
+      "Tanzimat 1839: On Altı Yaşında Bir Padişah 📜"
+    ],
+    "kapak": "YENİ BİR SÖZ",
+    "kanca": "Nizip'te ordu yenildi, padişah öldü. Dört ay sonra Gülhane'de bir paşa, genç padişahın hattını okudu. Ama sence o hat neyi değiştirdi?",
+    "kanca_gorsel": [
+      "File:Sultan Abdülmecid - Google Art Project.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "3 Kasım 1839",
+        "metin": "Topkapı Sarayı'nın altındaki Gülhane bahçesi. Devlet adamları, ulema, yabancı elçiler ve kalabalık bir halk toplanmıştı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "mekan",
+          "yer": "Gülhane",
+          "bina": "saray",
+          "alt": "Topkapı Sarayı · 1839",
+          "lon": 28.981,
+          "lat": 41.013,
+          "arka": "safak"
+        }
+      },
+      {
+        "yazi": "Abdülmecid",
+        "metin": "Abdülmecid birkaç ay önce tahta çıkmıştı. Babası İkinci Mahmud ölmüş, ordu Nizip'te yenilmişti.",
+        "gorsel": [
+          "File:Abdulmejid I (1823-1861).jpg"
+        ],
+        "tarz": "gorsel"
+      },
+      {
+        "yazi": "Mustafa Reşid Paşa",
+        "metin": "Hariciye Nazırı Mustafa Reşid Paşa öne çıktı ve padişahın hattını yüksek sesle okudu.",
+        "gorsel": [
+          "-"
+        ],
+        "tarz": "golge",
+        "anim": {
+          "tip": "golge",
+          "arka": "perde",
+          "dekor": "saray",
+          "kamera": "yaklas",
+          "figurler": [
+            {
+              "rol": "vezir",
+              "x": 0.34,
+              "y": 0.8,
+              "yon": 1,
+              "eylem": "yuru",
+              "bas": 0.0,
+              "bit": 0.4,
+              "dx": 0.1,
+              "esya": "mektup"
+            },
+            {
+              "rol": "halk",
+              "x": 0.72,
+              "y": 0.81,
+              "yon": -1,
+              "eylem": "bas_cevir",
+              "bas": 0.45
+            },
+            {
+              "rol": "halk",
+              "x": 0.86,
+              "y": 0.82,
+              "yon": -1,
+              "eylem": "egil",
+              "bas": 0.6
+            }
+          ]
+        }
+      },
+      {
+        "yazi": "Güvence",
+        "metin": "Hat herkese can, namus ve mal güvencesi veriyordu. Kimse yargılanmadan cezalandırılmayacak, vergi ve askerlik düzene girecekti.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "basamak",
+          "baslik": "Gülhane · 1839",
+          "ogeler": [
+            "Düzenli askerlik",
+            "Adil vergi",
+            "Mal güvencesi",
+            "Can güvencesi"
+          ]
+        }
+      }
+    ],
+    "soru": "Sence bir padişah kendi gücünü neden sınırlar?",
+    "etiketler": [
+      "gülhane hatt-ı şerifi",
+      "tanzimat",
+      "mustafa reşid paşa",
+      "abdülmecid",
+      "1839"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "fes-1829",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Fes 1829: İkinci Mahmud Sarığı Neden Yasakladı? 👳",
+      "İkinci Mahmud'un Kıyafet Nizamnamesi 1829 👳",
+      "Kıyafet Nizamnamesi 1829: Değişen Divan 👳"
+    ],
+    "kapak": "SARIK GİTTİ",
+    "kanca": "Divanda herkes kafasından tanınırdı. İkinci Mahmud 1829'da bunu bir kanunla bitirdi. Ama sence neden sarık değil de fes?",
+    "kanca_gorsel": [
+      "File:Mahmud II by John Young.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "1826",
+        "metin": "1826'da İkinci Mahmud Yeniçeri Ocağı'nı kaldırdı. Sırada devletin görünüşü vardı.",
+        "gorsel": [
+          "File:Mahmud II by John Young.jpg"
+        ],
+        "tarz": "gorsel"
+      },
+      {
+        "yazi": "Sarıklar",
+        "metin": "Sarığın biçimi ve rengi giyenin rütbesini, mesleğini, hatta dinini gösteriyordu. Divanda herkes kafasından tanınırdı.",
+        "gorsel": [
+          "-"
+        ],
+        "tarz": "minyatur",
+        "anim": {
+          "tip": "minyatur",
+          "sahne": "divan",
+          "kamera": "kaydir",
+          "odak": [
+            0.5,
+            0.6
+          ],
+          "levha": "DİVAN-I HÜMAYUN"
+        }
+      },
+      {
+        "yazi": "1829",
+        "metin": "1829'da kıyafet nizamnamesi çıktı. Din adamları dışındaki bütün memurlar fes, ceket ve pantolon giyecekti.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "takvim",
+          "filo": false,
+          "arka": "gunbatimi",
+          "yil": "İkinci Mahmud",
+          "aylar": [
+            "1826",
+            "1829"
+          ],
+          "cevir_bit": 0.5,
+          "rozet": "Fes"
+        }
+      },
+      {
+        "yazi": "Fes",
+        "metin": "Fesin siperi yoktu, namazda secdeye engel olmuyordu. Kaynaklara göre bu yüzden fes seçildi. Padişah da fes giydi; artık paşa ile kâtip aynı başlığı taşıyordu.",
+        "gorsel": [
+          "File:Portrait of Sultan Mahmud II of Turkey.jpg"
+        ],
+        "tarz": "gorsel"
+      }
+    ],
+    "soru": "Sence bir başlık bir imparatorluğu değiştirebilir mi?",
+    "etiketler": [
+      "fes",
+      "ikinci mahmud",
+      "kıyafet nizamnamesi",
+      "1829"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "edirne-sarayi-1878",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Edirne Sarayı 1878: Cephanelikte Biten Saray 🏰",
+      "Edirne Sarayı Nasıl Yok Oldu? Ocak 1878 🏰",
+      "Fatih'in Edirne Sarayı ve 93 Harbi 🏰"
+    ],
+    "kapak": "BARUT DOLU",
+    "kanca": "Dört yüz yıllık saray bir kışta yok oldu. Edirne Sarayı Ocak 1878'de patlamalarla yıkıldı. Ama sence kim ateşledi?",
+    "kanca_gorsel": [
+      "File:Edirne - btv1b101009150.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Saray-ı Cedid",
+        "metin": "Edirne Sarayı'nın yapımı 1450'de İkinci Murad döneminde başladı, Fatih zamanında tamamlandı. Yüzyıllarca padişahların av ve yazlık sarayı oldu.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "mekan",
+          "yer": "Edirne Sarayı",
+          "bina": "saray",
+          "alt": "Sarayiçi · Edirne",
+          "lon": 26.55,
+          "lat": 41.69,
+          "arka": "gunbatimi"
+        }
+      },
+      {
+        "yazi": "1877",
+        "metin": "Ama 1877'de Osmanlı-Rus Savaşı başladı. Kaynaklara göre sarayın binaları cephanelik olarak kullanılıyordu.",
+        "gorsel": [
+          "File:Edirne - btv1b101009150.jpg"
+        ],
+        "tarz": "gorsel"
+      },
+      {
+        "yazi": "Ocak 1878",
+        "metin": "Ocak 1878'de Rus ordusu Balkanlar'ı aşıp Edirne'ye doğru ilerledi. Şehir savunulamayacak durumdaydı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "kizil",
+          "cizgi": "kalin",
+          "yakinlik": 1.7,
+          "hava": "kar",
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  25.39,
+                  42.62
+                ],
+                [
+                  25.6,
+                  42.3
+                ],
+                [
+                  25.9,
+                  42.05
+                ],
+                [
+                  26.25,
+                  41.85
+                ],
+                [
+                  26.55,
+                  41.69
+                ]
+              ],
+              "taraf": "dusman",
+              "bas": 0.05,
+              "bit": 0.8,
+              "takip": true
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "Edirne",
+              "lon": 26.55,
+              "lat": 41.69
+            }
+          ],
+          "son": "genel"
+        }
+      },
+      {
+        "yazi": "Patlama",
+        "metin": "Kaynaklara göre cephane düşman eline geçmesin diye ateşlendi. Patlamalarla saray büyük ölçüde yıkıldı. Bugün yalnızca birkaç yapısı ayakta.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "harita",
+          "tema": "gece",
+          "kamera": "yaklas",
+          "cizgi": "kalin",
+          "bulut": true,
+          "merkez": [
+            26.4,
+            41.8
+          ],
+          "genislik": 3,
+          "etiketler": [
+            {
+              "ad": "Edirne",
+              "lon": 26.55,
+              "lat": 41.69,
+              "yan": "sol"
+            }
+          ],
+          "carpisma": {
+            "lon": 26.55,
+            "lat": 41.69,
+            "bas": 0.2
+          },
+          "damga": {
+            "yazi": "Ocak\n1878",
+            "lon": 26.55,
+            "lat": 41.69,
+            "bas": 0.55,
+            "tip": "muhur",
+            "dx": 180,
+            "dy": -300
+          }
+        }
+      }
+    ],
+    "soru": "Sence o cephane sarayda saklanmalı mıydı?",
+    "etiketler": [
+      "edirne sarayı",
+      "saray-ı cedid",
+      "93 harbi",
+      "1878",
+      "edirne"
+    ],
+    "stil": "animasyon"
   }
 ]

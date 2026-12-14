@@ -8632,5 +8632,686 @@
       "1373"
     ],
     "stil": "animasyon"
+  },
+  {
+    "id": "tomanbay-1517",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Tomanbay 1517: Kahire Kapısında Asılan Sultan 👑",
+      "Tomanbay ve Yavuz: Kahire'de Bitmeyen Direniş 👑",
+      "Tomanbay: Yavuz'a Teslim Edilen Sultan 👑"
+    ],
+    "kapak": "SON MEMLÜK",
+    "kanca": "Bir sultan, kendi başkentinin kapısında asıldı. 1517'de Yavuz Sultan Selim, son Memlük sultanı Tomanbay'ı yakalattı. Ama onu Osmanlılara kim teslim etti?",
+    "kanca_gorsel": [
+      "File:Portraits of Selim I, in 1524 (contemporary) and 1579.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Ridaniye",
+        "metin": "Ocak 1517'de Ridaniye'de Osmanlı ordusu Memlükleri yendi. Yavuz Kahire'ye girdi, ama Tomanbay teslim olmadı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "taraflar",
+          "taraflar": [
+            {
+              "ad": "Yavuz Sultan Selim",
+              "desen": "hilal"
+            }
+          ],
+          "bant": "Kahire · 1517",
+          "karsi": {
+            "ad": "Tomanbay",
+            "desen": "kartal"
+          },
+          "arka": {
+            "merkez": [
+              31.5,
+              30.6
+            ],
+            "genislik": 8,
+            "tema": "gece"
+          }
+        }
+      },
+      {
+        "yazi": "Son direniş",
+        "metin": "Tomanbay sokaklarda bile savaştı. Mart sonunda Piramitler yakınındaki son çarpışmada da yenildi.",
+        "gorsel": [
+          "File:Portraits of Selim I, in 1524 (contemporary) and 1579.jpg"
+        ],
+        "tarz": "gorsel"
+      },
+      {
+        "yazi": "Sığınak",
+        "metin": "Bir Bedevi şeyhine sığındı. Kaynaklara göre bu şeyhin hayatını bir zamanlar Tomanbay kurtarmıştı. Ama şeyh onu Osmanlılara teslim etti.",
+        "gorsel": [
+          "-"
+        ],
+        "tarz": "golge",
+        "anim": {
+          "tip": "golge",
+          "arka": "gunbatimi",
+          "dekor": "sokak",
+          "kamera": "yaklas",
+          "figurler": [
+            {
+              "rol": "halk",
+              "x": 0.3,
+              "y": 0.8,
+              "yon": 1,
+              "eylem": "yuru",
+              "bas": 0.0,
+              "bit": 0.35,
+              "dx": 0.1
+            },
+            {
+              "rol": "elci",
+              "x": 0.6,
+              "y": 0.8,
+              "yon": -1,
+              "eylem": "el_uzat",
+              "bas": 0.4
+            },
+            {
+              "rol": "yeniceri",
+              "x": 0.82,
+              "y": 0.81,
+              "yon": -1,
+              "eylem": "yuru",
+              "bas": 0.6,
+              "bit": 0.9,
+              "dx": -0.08
+            }
+          ]
+        }
+      },
+      {
+        "yazi": "Züveyle Kapısı",
+        "metin": "15 Nisan 1517'de Tomanbay, Kahire'nin Züveyle Kapısı'nda asıldı. Cesedi üç gün orada kaldı. Memlük saltanatı onunla sona erdi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "mekan",
+          "yer": "Züveyle Kapısı",
+          "bina": "kule",
+          "alt": "Kahire · 1517",
+          "lon": 31.258,
+          "lat": 30.043,
+          "arka": "gece"
+        }
+      }
+    ],
+    "soru": "Sence şeyh Tomanbay'ı neden ele verdi?",
+    "etiketler": [
+      "tomanbay",
+      "yavuz sultan selim",
+      "memlükler",
+      "1517",
+      "kahire"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "hersekzade-ahmed-pasa",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Hersekzade Ahmed Paşa: Beş Kez Sadrazam 👑",
+      "Hersekzade Ahmed: Hersek'ten Gelen Damat 👑",
+      "Hersekzade Ahmed Paşa ve Memlük Esareti 1486 👑"
+    ],
+    "kapak": "DÜKÜN OĞLU",
+    "kanca": "Düşman dükün oğlu, beş kez sadrazam oldu. Hersekzade Ahmed, Bosna'nın Hersek bölgesinin hükümdar ailesindendi. Ama yolu bir ara esaretten geçti. Sence bunu nasıl başardı?",
+    "kanca_gorsel": [
+      "File:Sultan Gazi Bayezid Han II - السلطان الغازي بايزيد خان الثاني.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Hersek",
+        "metin": "1470'lerde Hersek dükü Stjepan'ın küçük oğlu İstanbul'a geldi. Müslüman oldu ve Ahmed adını aldı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "harita",
+          "tema": "parsomen",
+          "kamera": "uzaklas",
+          "cizgi": "akan",
+          "bulut": true,
+          "merkez": [
+            23.4,
+            42.3
+          ],
+          "genislik": 13,
+          "etiketler": [
+            {
+              "ad": "Hersek",
+              "lon": 17.81,
+              "lat": 43.34,
+              "yan": "sol"
+            },
+            {
+              "ad": "İstanbul",
+              "lon": 28.98,
+              "lat": 41.01,
+              "bas": 0.5,
+              "yan": "sol"
+            }
+          ],
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  17.81,
+                  43.34
+                ],
+                [
+                  20.5,
+                  43.0
+                ],
+                [
+                  23.3,
+                  42.7
+                ],
+                [
+                  26.5,
+                  41.7
+                ],
+                [
+                  28.98,
+                  41.01
+                ]
+              ],
+              "taraf": "osmanli",
+              "bas": 0.1,
+              "bit": 0.7,
+              "ikon": "yok"
+            }
+          ]
+        }
+      },
+      {
+        "yazi": "Damat",
+        "metin": "Ama asıl dönemeç bir evlilikti. Ahmed, İkinci Bayezid'in kızı Hundi Hatun'la evlendi ve padişaha damat oldu.",
+        "gorsel": [
+          "File:Ottoman Sultan Bayezid II (miniature), from The Cream of Histories (Zubdat al-tawarikh) by Sayyid Luqman-i 'Ashuri.jpg"
+        ],
+        "tarz": "gorsel"
+      },
+      {
+        "yazi": "Adana · 1486",
+        "metin": "1486'da Memlüklere karşı Adana yakınlarında yenildi ve esir düştü. Kariyeri bitmiş görünüyordu, ama bir süre sonra serbest bırakıldı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "plan",
+          "birlikler": [
+            {
+              "xy": [
+                540,
+                620
+              ],
+              "wh": [
+                340,
+                150
+              ],
+              "taraf": "dusman",
+              "etiket": "Memlük ordusu"
+            },
+            {
+              "xy": [
+                540,
+                1300
+              ],
+              "hedef": [
+                540,
+                980
+              ],
+              "wh": [
+                300,
+                130
+              ],
+              "taraf": "osmanli",
+              "etiket": "Hersekzade Ahmed",
+              "bas": 0.05,
+              "bit": 0.45
+            }
+          ],
+          "oklar": [
+            {
+              "bas_xy": [
+                540,
+                760
+              ],
+              "son_xy": [
+                540,
+                900
+              ],
+              "taraf": "dusman",
+              "bas": 0.5
+            }
+          ],
+          "carpisma": {
+            "xy": [
+              540,
+              770
+            ],
+            "bas": 0.6
+          }
+        }
+      },
+      {
+        "yazi": "Beş kez",
+        "metin": "Sonraki yıllarda beş kez sadrazam oldu; hem Bayezid'e hem Yavuz'a hizmet etti. Bir zamanlar düşman dükün oğlu olan adam, imparatorluğun mührünü beş kez taşıdı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "basamak",
+          "baslik": "Hersekzade Ahmed Paşa",
+          "ogeler": [
+            "Hersek'ten gelen genç",
+            "Padişahın damadı",
+            "Memlük esiri",
+            "Beş kez sadrazam"
+          ]
+        }
+      }
+    ],
+    "soru": "Sence bir yabancı prens neden bu kadar güvenildi?",
+    "etiketler": [
+      "hersekzade ahmed paşa",
+      "ikinci bayezid",
+      "sadrazam",
+      "hersek"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "seyh-bedreddin-1416",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Şeyh Bedreddin: Kazaskerden İsyan Liderine 👑",
+      "Şeyh Bedreddin 1416: Musa Çelebi'nin Kazaskeri 👑",
+      "Şeyh Bedreddin ve Çelebi Mehmed: Âlim mi, Asi mi? 👑"
+    ],
+    "kapak": "SEREZ İDAMI",
+    "kanca": "Tarihi bile tartışmalı bir idam. Şeyh Bedreddin 1416'da mı, 1420'de mi asıldı? Ama sence önce neden?",
+    "kanca_gorsel": [
+      "File:Mehmed I miniature.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "İznik sürgünü",
+        "metin": "Fetret Devri'nde Bayezid'in oğulları taht için savaştı. 1413'te Musa Çelebi'yi yenen Çelebi Mehmed, onun kazaskeri Bedreddin'i İznik'e sürdü.",
+        "gorsel": [
+          "File:Mehmed I miniature.jpg"
+        ],
+        "tarz": "gorsel"
+      },
+      {
+        "yazi": "İki isyan",
+        "metin": "Ama bu sırada Bedreddin'in müritleri ayaklandı. Börklüce Mustafa Aydın'da, Torlak Kemal Manisa'da isyan çıkardı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "harita",
+          "tema": "kizil",
+          "kamera": "kaydir",
+          "cizgi": "kesikli",
+          "bulut": false,
+          "merkez": [
+            27.8,
+            39.0
+          ],
+          "genislik": 5,
+          "etiketler": [
+            {
+              "ad": "İznik",
+              "lon": 29.72,
+              "lat": 40.43
+            },
+            {
+              "ad": "Manisa",
+              "lon": 27.43,
+              "lat": 38.61,
+              "bas": 0.35,
+              "yan": "sol"
+            },
+            {
+              "ad": "Aydın",
+              "lon": 27.84,
+              "lat": 37.85,
+              "bas": 0.2
+            }
+          ],
+          "vurgu": {
+            "lon": 27.84,
+            "lat": 37.85,
+            "bas": 0.25,
+            "renk": [
+              176,
+              34,
+              34
+            ]
+          },
+          "damga": {
+            "yazi": "İsyan",
+            "lon": 27.43,
+            "lat": 38.61,
+            "bas": 0.55,
+            "tip": "muhur",
+            "dx": 160,
+            "dy": -260
+          }
+        }
+      },
+      {
+        "yazi": "Kaçış",
+        "metin": "Bedreddin İznik'ten kaçtı. Sinop'tan gemiyle Rumeli'ye geçti ve Deliorman'da etrafına taraftar topladı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "parsomen",
+          "cizgi": "akan",
+          "yakinlik": 1.5,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  29.72,
+                  40.43
+                ],
+                [
+                  31.0,
+                  40.9
+                ],
+                [
+                  32.6,
+                  41.3
+                ],
+                [
+                  34.0,
+                  41.75
+                ],
+                [
+                  35.15,
+                  42.03
+                ]
+              ],
+              "taraf": "dusman",
+              "bas": 0.05,
+              "bit": 0.45,
+              "takip": true
+            },
+            {
+              "yol": [
+                [
+                  35.15,
+                  42.03
+                ],
+                [
+                  33.2,
+                  42.4
+                ],
+                [
+                  31.0,
+                  42.75
+                ],
+                [
+                  28.8,
+                  43.1
+                ],
+                [
+                  27.95,
+                  43.2
+                ]
+              ],
+              "taraf": "dusman",
+              "bas": 0.45,
+              "bit": 0.85,
+              "ikon": "gemi",
+              "gemi": 1
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "İznik",
+              "lon": 29.72,
+              "lat": 40.43,
+              "yan": "sol"
+            },
+            {
+              "ad": "Sinop",
+              "lon": 35.15,
+              "lat": 42.03
+            },
+            {
+              "ad": "Deliorman",
+              "lon": 26.8,
+              "lat": 43.6,
+              "bas": 0.85,
+              "yan": "sol"
+            }
+          ],
+          "son": "genel"
+        }
+      },
+      {
+        "yazi": "Serez",
+        "metin": "Sonunda yakalandı ve Serez'e getirildi. Ulemanın fetvasıyla yargılanıp çarşıda asıldı. Çoğu tarihçi bunu 1416'ya, bazıları 1420'ye tarihler.",
+        "gorsel": [
+          "-"
+        ],
+        "tarz": "golge",
+        "anim": {
+          "tip": "golge",
+          "arka": "ay",
+          "dekor": "sokak",
+          "kamera": "yaklas",
+          "figurler": [
+            {
+              "rol": "kadi",
+              "x": 0.28,
+              "y": 0.8,
+              "yon": 1,
+              "eylem": "el_uzat",
+              "bas": 0.15,
+              "esya": "mektup"
+            },
+            {
+              "rol": "cellat",
+              "x": 0.64,
+              "y": 0.8,
+              "yon": -1,
+              "eylem": "kol_kaldir",
+              "bas": 0.5,
+              "esya": "ip"
+            }
+          ]
+        }
+      }
+    ],
+    "soru": "Sence Bedreddin bir âlim miydi, bir asi mi?",
+    "etiketler": [
+      "şeyh bedreddin",
+      "çelebi mehmed",
+      "fetret devri",
+      "börklüce mustafa",
+      "1416"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "turgut-reis-esir-1540",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Turgut Reis 1540: Doria'nın Esiri Olan Kaptan ⚓",
+      "Turgut Reis'in Esareti: Korsika'dan Cenova'ya ⚓",
+      "Turgut Reis ve Doria: Girolata 1540 ⚓"
+    ],
+    "kapak": "4 YIL KÜREK",
+    "kanca": "Turgut Reis dört yıl kürek çekti. 1540'ta Korsika kıyısında Cenevizli Giannettino Doria onu esir aldı. Ama sence onu kim kurtardı?",
+    "kanca_gorsel": [
+      "File:Dragut Reis, PA08831.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Girolata",
+        "metin": "1540 yazında Turgut, Korsika'daki Girolata koyunda gemilerini onarıyordu. Doria'nın filosu koyu bastı ve Turgut esir düştü.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "harita",
+          "tema": "antika",
+          "kamera": "yaklas",
+          "cizgi": "kalin",
+          "bulut": false,
+          "merkez": [
+            9.0,
+            42.8
+          ],
+          "genislik": 4.5,
+          "etiketler": [
+            {
+              "ad": "Korsika",
+              "lon": 9.05,
+              "lat": 42.15,
+              "tip": "bolge"
+            },
+            {
+              "ad": "Girolata",
+              "lon": 8.61,
+              "lat": 42.35,
+              "yan": "sol"
+            }
+          ],
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  9.8,
+                  43.9
+                ],
+                [
+                  9.2,
+                  43.3
+                ],
+                [
+                  8.8,
+                  42.7
+                ],
+                [
+                  8.65,
+                  42.4
+                ]
+              ],
+              "taraf": "dusman",
+              "bas": 0.1,
+              "bit": 0.55,
+              "ikon": "gemi",
+              "gemi": 3
+            }
+          ],
+          "carpisma": {
+            "lon": 8.72,
+            "lat": 42.42,
+            "bas": 0.6
+          }
+        }
+      },
+      {
+        "yazi": "Zincir",
+        "metin": "Akdeniz'in en korkulan reislerinden biri, şimdi bir Ceneviz kadırgasında zincirli bir kürek mahkûmuydu.",
+        "gorsel": [
+          "File:Dragut Reis, PA08831.jpg"
+        ],
+        "tarz": "gorsel"
+      },
+      {
+        "yazi": "1543",
+        "metin": "Ama 1543'te Barbaros büyük bir donanmayla Fransa'ya yardıma gitti ve Toulon'da kışladı. Ceneviz kıyıları artık onun menzilindeydi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "parsomen",
+          "cizgi": "kesikli",
+          "yakinlik": 1.4,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  15.6,
+                  38.2
+                ],
+                [
+                  13.0,
+                  39.8
+                ],
+                [
+                  10.5,
+                  41.5
+                ],
+                [
+                  8.2,
+                  42.9
+                ],
+                [
+                  5.93,
+                  43.12
+                ]
+              ],
+              "taraf": "osmanli",
+              "bas": 0.05,
+              "bit": 0.8,
+              "takip": true,
+              "ikon": "gemi",
+              "gemi": 4
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "Toulon",
+              "lon": 5.93,
+              "lat": 43.12,
+              "yan": "sol"
+            },
+            {
+              "ad": "Cenova",
+              "lon": 8.93,
+              "lat": 44.41
+            }
+          ],
+          "son": "genel"
+        }
+      },
+      {
+        "yazi": "Fidye",
+        "metin": "Kaynaklara göre Barbaros, Cenova'ya baskı yapıp üç bin duka fidyeyle Turgut'u kurtardı. Turgut 1544'te yeniden denizdeydi.",
+        "gorsel": [
+          "File:Barbarossa Hayreddin Pasha.jpg"
+        ],
+        "tarz": "gorsel"
+      }
+    ],
+    "soru": "Sence Cenevizliler onu bırakmakla hata mı yaptı?",
+    "etiketler": [
+      "turgut reis",
+      "barbaros hayreddin",
+      "girolata",
+      "1540",
+      "doria"
+    ],
+    "stil": "animasyon"
   }
 ]

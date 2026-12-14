@@ -11507,5 +11507,855 @@
       "1538"
     ],
     "stil": "animasyon"
+  },
+  {
+    "id": "rovine-1395",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Rovine 1395: Yıldırım Bayezid ve Voyvoda Mircea ⚔️",
+      "Rovine Savaşı 1395: Kim Kazandı? ⚔️",
+      "Yıldırım Bayezid'in Eflak Seferi 1395 ⚔️"
+    ],
+    "kapak": "İKİ ZAFER",
+    "kanca": "İki taraf da kazandığını söyledi. 1395'te Yıldırım Bayezid, Eflak Voyvodası Mircea'nın ordusuyla bataklık bir ovada karşılaştı. Ama sence gerçekte kim kazandı?",
+    "kanca_gorsel": [
+      "File:Portrait of Bayezid I.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Tuna",
+        "metin": "1395'te Bayezid Tuna'yı geçti ve Eflak'a girdi. Karşısında, Osmanlı'ya baş eğmeyen Voyvoda Mircea vardı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "antika",
+          "cizgi": "kalin",
+          "yakinlik": 1.8,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  25.63,
+                  43.08
+                ],
+                [
+                  25.2,
+                  43.4
+                ],
+                [
+                  24.9,
+                  43.7
+                ],
+                [
+                  24.92,
+                  44.1
+                ],
+                [
+                  24.9,
+                  44.5
+                ]
+              ],
+              "taraf": "osmanli",
+              "bas": 0.05,
+              "bit": 0.7,
+              "takip": true
+            },
+            {
+              "yol": [
+                [
+                  24.6,
+                  45.1
+                ],
+                [
+                  24.75,
+                  44.85
+                ],
+                [
+                  24.88,
+                  44.6
+                ]
+              ],
+              "taraf": "dusman",
+              "bas": 0.4,
+              "bit": 0.72
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "Tırnova",
+              "lon": 25.63,
+              "lat": 43.08,
+              "yan": "sol"
+            },
+            {
+              "ad": "Niğbolu",
+              "lon": 24.9,
+              "lat": 43.7
+            }
+          ],
+          "carpisma": {
+            "lon": 24.9,
+            "lat": 44.55,
+            "bas": 0.76
+          },
+          "son": "carpisma"
+        }
+      },
+      {
+        "yazi": "Bataklık",
+        "metin": "Mircea açık savaşa girmedi. Ordusunu ormanlara ve bataklıklara yerleştirdi, Osmanlı ordusunu dar bir alanda bekledi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "plan",
+          "bataklik": [
+            540,
+            900
+          ],
+          "birlikler": [
+            {
+              "xy": [
+                260,
+                620
+              ],
+              "wh": [
+                240,
+                120
+              ],
+              "taraf": "dusman",
+              "etiket": "Mircea"
+            },
+            {
+              "xy": [
+                840,
+                640
+              ],
+              "wh": [
+                220,
+                110
+              ],
+              "taraf": "dusman",
+              "etiket": "Orman",
+              "gor": 0.2
+            },
+            {
+              "xy": [
+                540,
+                1360
+              ],
+              "hedef": [
+                540,
+                1120
+              ],
+              "wh": [
+                320,
+                130
+              ],
+              "taraf": "osmanli",
+              "etiket": "Bayezid",
+              "bas": 0.1,
+              "bit": 0.5
+            }
+          ],
+          "oklar": [
+            {
+              "bas_xy": [
+                300,
+                700
+              ],
+              "son_xy": [
+                470,
+                1050
+              ],
+              "taraf": "dusman",
+              "bas": 0.55
+            },
+            {
+              "bas_xy": [
+                800,
+                720
+              ],
+              "son_xy": [
+                620,
+                1050
+              ],
+              "taraf": "dusman",
+              "bas": 0.62
+            }
+          ]
+        }
+      },
+      {
+        "yazi": "Kayıplar",
+        "metin": "Çarpışma çok kanlı geçti. Osmanlı safında savaşan iki Sırp bey, Kral Marko ve Konstantin Dejanoviç, o gün öldü.",
+        "gorsel": [
+          "File:Portrait of Bayezid I.jpg"
+        ],
+        "tarz": "gorsel"
+      },
+      {
+        "yazi": "Kim kazandı?",
+        "metin": "Sonunda Mircea çekildi, ama Osmanlı da ağır kayıp verdi. Eflak kaynakları zafer yazdı, Osmanlı kaynakları da. Tarihçiler hâlâ tartışıyor.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "harita",
+          "tema": "gece",
+          "kamera": "uzaklas",
+          "cizgi": "kesikli",
+          "bulut": true,
+          "merkez": [
+            25.2,
+            44.4
+          ],
+          "genislik": 5,
+          "etiketler": [
+            {
+              "ad": "Eflak",
+              "lon": 25.6,
+              "lat": 44.75,
+              "tip": "bolge"
+            },
+            {
+              "ad": "Niğbolu",
+              "lon": 24.9,
+              "lat": 43.7,
+              "yan": "sol"
+            }
+          ],
+          "vurgu": {
+            "lon": 24.9,
+            "lat": 44.55,
+            "bas": 0.15,
+            "renk": [
+              176,
+              34,
+              34
+            ]
+          },
+          "damga": {
+            "yazi": "1395\n?",
+            "lon": 24.9,
+            "lat": 44.55,
+            "bas": 0.5,
+            "tip": "ferman",
+            "dx": 120,
+            "dy": -280
+          }
+        }
+      }
+    ],
+    "soru": "Sence bu savaşı gerçekte kim kazandı?",
+    "etiketler": [
+      "rovine savaşı",
+      "yıldırım bayezid",
+      "mircea",
+      "eflak",
+      "1395"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "krbava-1493",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Krbava 1493: Hadım Yakub Paşa'nın Akıncıları ⚔️",
+      "Krbava Savaşı 1493: Pusuyu Reddeden Ban ⚔️",
+      "Hadım Yakub Paşa ve Ban Derenčin 1493 ⚔️"
+    ],
+    "kapak": "PUSU YOK",
+    "kanca": "Ban'a pusu kur dediler, dinlemedi. 9 Eylül 1493'te Hırvat ordusu, Hadım Yakub Paşa'nın akıncılarını Krbava ovasında bekledi. Ama sence neden ovada?",
+    "kanca_gorsel": [
+      "File:Ottoman soldiers.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Akın",
+        "metin": "1493 yazında Bosna sancakbeyi Hadım Yakub Paşa, Hırvatistan'a akın etti. Dönüşte Hırvat soyluları onu durdurmak için toplandı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "kizil",
+          "cizgi": "akan",
+          "yakinlik": 2.0,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  14.9,
+                  46.0
+                ],
+                [
+                  15.1,
+                  45.6
+                ],
+                [
+                  15.35,
+                  45.2
+                ],
+                [
+                  15.6,
+                  44.85
+                ],
+                [
+                  15.74,
+                  44.6
+                ]
+              ],
+              "taraf": "osmanli",
+              "bas": 0.05,
+              "bit": 0.72,
+              "takip": true
+            },
+            {
+              "yol": [
+                [
+                  16.4,
+                  45.4
+                ],
+                [
+                  16.15,
+                  45.05
+                ],
+                [
+                  15.95,
+                  44.8
+                ],
+                [
+                  15.8,
+                  44.62
+                ]
+              ],
+              "taraf": "dusman",
+              "bas": 0.35,
+              "bit": 0.75
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "Krbava",
+              "lon": 15.77,
+              "lat": 44.53,
+              "bas": 0.7,
+              "yan": "sol"
+            }
+          ],
+          "carpisma": {
+            "lon": 15.77,
+            "lat": 44.58,
+            "bas": 0.78
+          },
+          "son": "carpisma"
+        }
+      },
+      {
+        "yazi": "Pusu mu, ova mı?",
+        "metin": "Ivan Frankopan dağ geçitlerinde pusu kurmayı önerdi. Ama başkomutan Ban Derenčin bunu korkaklık saydı ve açık ovada savaşmayı seçti.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "taraflar",
+          "taraflar": [
+            {
+              "ad": "Ivan Frankopan",
+              "desen": "anahtar"
+            }
+          ],
+          "bant": "Pusu mu, ova mı?",
+          "karsi": {
+            "ad": "Ban Derenčin",
+            "desen": "carpi"
+          },
+          "arka": {
+            "merkez": [
+              15.8,
+              44.8
+            ],
+            "genislik": 4,
+            "tema": "parsomen"
+          }
+        }
+      },
+      {
+        "yazi": "9 Eylül 1493",
+        "metin": "İki ordu Krbava ovasında karşılaştı. Hızlı Osmanlı atlıları, ovada yavaş ilerleyen Hırvat piyadesini kuşattı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "plan",
+          "birlikler": [
+            {
+              "xy": [
+                540,
+                840
+              ],
+              "wh": [
+                360,
+                150
+              ],
+              "taraf": "dusman",
+              "etiket": "Hırvat ordusu"
+            },
+            {
+              "xy": [
+                180,
+                1300
+              ],
+              "hedef": [
+                230,
+                1000
+              ],
+              "wh": [
+                200,
+                110
+              ],
+              "taraf": "osmanli",
+              "etiket": "Akıncılar",
+              "bas": 0.1,
+              "bit": 0.5
+            },
+            {
+              "xy": [
+                900,
+                1300
+              ],
+              "hedef": [
+                850,
+                1000
+              ],
+              "wh": [
+                200,
+                110
+              ],
+              "taraf": "osmanli",
+              "etiket": "Yakub Paşa",
+              "bas": 0.15,
+              "bit": 0.55
+            }
+          ],
+          "oklar": [
+            {
+              "bas_xy": [
+                260,
+                940
+              ],
+              "son_xy": [
+                380,
+                860
+              ],
+              "taraf": "osmanli",
+              "bas": 0.6
+            },
+            {
+              "bas_xy": [
+                820,
+                940
+              ],
+              "son_xy": [
+                700,
+                860
+              ],
+              "taraf": "osmanli",
+              "bas": 0.65
+            }
+          ],
+          "carpisma": {
+            "xy": [
+              540,
+              990
+            ],
+            "bas": 0.75
+          }
+        }
+      },
+      {
+        "yazi": "Ban esir",
+        "metin": "Hırvat ordusu ağır kayıp verdi. Derenčin atından düşürülüp esir alındı ve esarette öldü.",
+        "gorsel": [
+          "File:Ottoman soldiers.jpg"
+        ],
+        "tarz": "gorsel"
+      }
+    ],
+    "soru": "Sence Derenčin pusuyu dinleseydi kazanır mıydı?",
+    "etiketler": [
+      "krbava savaşı",
+      "hadım yakub paşa",
+      "akıncılar",
+      "1493",
+      "hırvatistan"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "sakiz-1695",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Sakız 1695: Mezemorta Hüseyin ve Venedik ⚓",
+      "Koyun Adaları 1695: Sakız'ı Geri Getiren Reis ⚓",
+      "Mezemorta Hüseyin Paşa: Sakız'ı Kurtaran Reis ⚓"
+    ],
+    "kapak": "YARI ÖLÜ",
+    "kanca": "Amiralin lakabı 'yarı ölü' demekti. 1694'te Venedik Sakız Adası'nı aldı. Ama 1695'te Cezayirli Mezemorta Hüseyin karşılarına çıktı. Sence ada ne oldu?",
+    "kanca_gorsel": [
+      "File:Kadırga Minyatür.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Sakız",
+        "metin": "Venedik donanması Sakız'a çıktı ve kaleyi kısa sürede aldı. Ada, İzmir'in kapısındaydı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "antika",
+          "cizgi": "kesikli",
+          "yakinlik": 1.6,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  22.8,
+                  37.4
+                ],
+                [
+                  23.8,
+                  37.3
+                ],
+                [
+                  24.9,
+                  37.6
+                ],
+                [
+                  25.7,
+                  38.1
+                ],
+                [
+                  26.05,
+                  38.35
+                ]
+              ],
+              "taraf": "dusman",
+              "bas": 0.05,
+              "bit": 0.75,
+              "takip": true,
+              "ikon": "gemi",
+              "gemi": 4
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "Mora",
+              "lon": 22.3,
+              "lat": 37.5,
+              "yan": "sol"
+            },
+            {
+              "ad": "Sakız",
+              "lon": 26.13,
+              "lat": 38.37
+            },
+            {
+              "ad": "İzmir",
+              "lon": 27.14,
+              "lat": 38.42,
+              "bas": 0.6
+            }
+          ],
+          "son": "genel"
+        }
+      },
+      {
+        "yazi": "Mezemorta",
+        "metin": "Osmanlı tarafında Cezayirli reis Hüseyin öne çıktı. Lakabı Mezemorta, İtalyanca 'yarı ölü' demekti.",
+        "gorsel": [
+          "File:Kadırga Minyatür.jpg"
+        ],
+        "tarz": "gorsel"
+      },
+      {
+        "yazi": "Koyun Adaları",
+        "metin": "Şubat 1695'te iki donanma Koyun Adaları açıklarında iki kez çarpıştı. İlkinde Venedik ağır kayıp verdi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "harita",
+          "tema": "parsomen",
+          "kamera": "yaklas",
+          "cizgi": "akan",
+          "bulut": false,
+          "merkez": [
+            26.4,
+            38.5
+          ],
+          "genislik": 2.2,
+          "etiketler": [
+            {
+              "ad": "Sakız",
+              "lon": 26.0,
+              "lat": 38.36,
+              "yan": "sol"
+            },
+            {
+              "ad": "Koyun Adaları",
+              "lon": 26.22,
+              "lat": 38.51,
+              "bas": 0.1,
+              "dy": 90
+            },
+            {
+              "ad": "Karaburun",
+              "lon": 26.52,
+              "lat": 38.64,
+              "bas": 0.2
+            }
+          ],
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  26.9,
+                  38.3
+                ],
+                [
+                  26.6,
+                  38.4
+                ],
+                [
+                  26.32,
+                  38.5
+                ]
+              ],
+              "taraf": "osmanli",
+              "bas": 0.1,
+              "bit": 0.5,
+              "ikon": "gemi",
+              "gemi": 3
+            },
+            {
+              "yol": [
+                [
+                  26.05,
+                  38.75
+                ],
+                [
+                  26.12,
+                  38.62
+                ],
+                [
+                  26.2,
+                  38.53
+                ]
+              ],
+              "taraf": "dusman",
+              "bas": 0.15,
+              "bit": 0.5,
+              "ikon": "gemi",
+              "gemi": 3
+            }
+          ],
+          "carpisma": {
+            "lon": 26.26,
+            "lat": 38.52,
+            "bas": 0.55,
+            "kazanan": "osmanli"
+          }
+        }
+      },
+      {
+        "yazi": "Yarı ölü",
+        "metin": "Venedik Sakız'ı boşalttı, Mezemorta kaptan-ı derya oldu. Lakabın sırrı eski bir yaraydı: İspanyollarla bir çarpışmada ölü sanılmıştı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "takvim",
+          "filo": true,
+          "arka": "gece",
+          "yil": "1695",
+          "aylar": [
+            "Şubat",
+            "Mayıs"
+          ],
+          "cevir_bit": 0.5,
+          "rozet": "Kaptan-ı derya"
+        }
+      }
+    ],
+    "soru": "Sence o yara onu nasıl bir amiral yaptı?",
+    "etiketler": [
+      "mezemorta hüseyin paşa",
+      "sakız adası",
+      "koyun adaları",
+      "1695",
+      "venedik"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "kleidion-1014",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Kleidion 1014: Bulgar Avcısı Basileios ⚔️",
+      "Kleidion Savaşı 1014: Bizans ve Çar Samuil ⚔️",
+      "Basileios ve Samuil: 1014'teki Ceza ⚔️"
+    ],
+    "kapak": "YÜZDE BİR",
+    "kanca": "Yüz askerden yalnızca birinin tek gözü kaldı. 1014'te Bizans İmparatoru İkinci Basileios, Kleidion geçidinde Bulgar ordusunu yendi. Ama sence esirlere ne yaptı?",
+    "kanca_gorsel": [
+      "File:Walls of Constantinople 1.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Konstantinopolis",
+        "metin": "Bizans İmparatoru İkinci Basileios, yaklaşık otuz yıldır Bulgar Çarı Samuil'le savaşıyordu.",
+        "gorsel": [
+          "File:Walls of Constantinople 1.jpg"
+        ],
+        "tarz": "gorsel"
+      },
+      {
+        "yazi": "Geçit",
+        "metin": "Temmuz 1014'te Samuil, Kleidion geçidini bir surla kapattı. Bizans ordusu duvarın önünde durdu.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "taraflar",
+          "taraflar": [
+            {
+              "ad": "İkinci Basileios",
+              "desen": "bizans"
+            }
+          ],
+          "bant": "Kleidion · 1014",
+          "karsi": {
+            "ad": "Çar Samuil",
+            "desen": "carpi"
+          },
+          "arka": {
+            "merkez": [
+              23.0,
+              41.6
+            ],
+            "genislik": 6,
+            "tema": "antika"
+          }
+        }
+      },
+      {
+        "yazi": "Arkadan",
+        "metin": "Ama bir Bizans birliği dağları dolaşıp Bulgarlara arkadan saldırdı. Binlerce Bulgar esir düştü.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "plan",
+          "birlikler": [
+            {
+              "xy": [
+                420,
+                900
+              ],
+              "wh": [
+                380,
+                140
+              ],
+              "taraf": "dusman",
+              "etiket": "Samuil'in ordusu"
+            },
+            {
+              "xy": [
+                540,
+                1330
+              ],
+              "wh": [
+                340,
+                120
+              ],
+              "taraf": "osmanli",
+              "etiket": "Basileios"
+            },
+            {
+              "xy": [
+                860,
+                480
+              ],
+              "hedef": [
+                820,
+                640
+              ],
+              "wh": [
+                240,
+                100
+              ],
+              "taraf": "osmanli",
+              "etiket": "Dağdan gelen birlik",
+              "bas": 0.15,
+              "bit": 0.55
+            }
+          ],
+          "oklar": [
+            {
+              "bas_xy": [
+                780,
+                700
+              ],
+              "son_xy": [
+                640,
+                840
+              ],
+              "taraf": "osmanli",
+              "bas": 0.6
+            }
+          ],
+          "carpisma": {
+            "xy": [
+              640,
+              1040
+            ],
+            "bas": 0.72
+          }
+        }
+      },
+      {
+        "yazi": "Ceza",
+        "metin": "Skylitzes'e göre on beş bin esir kör edildi; her yüz kişiden birine tek göz bırakıldı; sayı tartışmalı. Samuil onları görünce yere yığıldı ve kısa süre sonra öldü.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "takvim",
+          "filo": false,
+          "arka": "gece",
+          "yil": "1014",
+          "aylar": [
+            "Temmuz",
+            "Ekim"
+          ],
+          "cevir_bit": 0.5,
+          "rozet": "Samuil öldü"
+        }
+      }
+    ],
+    "soru": "Sence bu ceza savaşı bitirdi mi?",
+    "etiketler": [
+      "kleidion savaşı",
+      "ikinci basileios",
+      "bizans",
+      "bulgar çarı samuil",
+      "1014"
+    ],
+    "stil": "animasyon"
   }
 ]

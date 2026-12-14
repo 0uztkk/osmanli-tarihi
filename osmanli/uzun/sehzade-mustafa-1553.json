@@ -1,0 +1,796 @@
+{
+ "id": "sehzade-mustafa-1553",
+ "stil": "animasyon",
+ "baslik": [
+  "Şehzade Mustafa: Babasının Otağında Boğulan Şehzade",
+  "Şehzade Mustafa 1553: Kanuni Oğlunu Neden Öldürttü?",
+  "Kanuni ve Şehzade Mustafa: Aktepe'deki Son Sabah"
+ ],
+ "kapak": "KENDİ OĞLU",
+ "kanca": "Düşün: 6 Ekim 1553 sabahı Kanuni, en büyük oğlunu otağına çağırdı. Ama ordunun sevdiği Şehzade Mustafa o otağdan neden sağ çıkamadı? Bir mektup mu, bir söylenti mi, yoksa bir saray oyunu mu? Şimdi o sabaha giden yirmi yılı anlatıyoruz.",
+ "kanca_gorsel": [
+  "File:Mort de Mustapha.jpg"
+ ],
+ "bolumler": [
+  {
+   "ad": "Otağa giren şehzade",
+   "sahneler": [
+    {
+     "yazi": "6 Ekim 1553",
+     "metin": "Konya Ereğlisi yakınlarında, Aktepe'deki ordugâh. 6 Ekim 1553 sabahı Şehzade Mustafa atından indi ve babasının otağına yürüdü. Maiyeti dışarıda kaldı. İçeride Kanuni Sultan Süleyman onu bekliyordu.",
+     "gorsel": [
+      "File:Mort de Mustapha.jpg"
+     ]
+    },
+    {
+     "yazi": "Aktepe",
+     "metin": "Kaynaklara göre şehzade içeri girer girmez dilsiz cellatlar üzerine atıldı. Mustafa direndi, ama kısa sürede boğuldu. Otuz yaşlarının sonundaydı.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "harita",
+      "tema": "gece",
+      "kamera": "yaklas",
+      "cizgi": "kesikli",
+      "bulut": false,
+      "merkez": [
+       33.35,
+       37.7
+      ],
+      "genislik": 4.2,
+      "zoom": 1.08,
+      "odak": [
+       34.05,
+       37.51
+      ],
+      "etiketler": [
+       {
+        "ad": "Konya",
+        "lon": 32.48,
+        "lat": 37.87,
+        "yan": "sol"
+       },
+       {
+        "ad": "Ereğli",
+        "lon": 34.05,
+        "lat": 37.51,
+        "bas": 0.1
+       }
+      ],
+      "vurgu": {
+       "lon": 34.05,
+       "lat": 37.51,
+       "bas": 0.15,
+       "renk": [
+        176,
+        34,
+        34
+       ]
+      },
+      "damga": {
+       "yazi": "6 Ekim\n1553",
+       "lon": 34.05,
+       "lat": 37.51,
+       "bas": 0.55,
+       "tip": "ferman",
+       "dx": 330,
+       "dy": -170
+      }
+     }
+    },
+    {
+     "yazi": "Ordunun gözü önünde",
+     "metin": "Kaynaklara göre cesedi otağın önüne serilen bir kilimin üstüne bırakıldı. Ordu, sevdiği şehzadenin ölüsünü gördü. Peki bir padişah kendi oğlunu neden öldürtür? Bu sabah, Osmanlı tarihinin en çok tartışılan anlarından biri oldu. Cevap için yirmi yıl geriye gidelim.",
+     "gorsel": [
+      "File:Janissary Recruitment in the Balkans-Suleymanname.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Padişahın büyük oğlu",
+   "sahneler": [
+    {
+     "yazi": "Mahidevran'ın oğlu",
+     "metin": "Mustafa 1515 civarında doğdu. Annesi Mahidevran Hatun'du. Doğduğunda babası Süleyman henüz Manisa'da sancakbeyiydi. Babası Süleyman 1520'de tahta çıktığında Mustafa, yeni padişahın en büyük oğluydu.",
+     "gorsel": [
+      "File:Portrait Suleiman Magnificent.jpg"
+     ]
+    },
+    {
+     "yazi": "1530",
+     "metin": "1530'da İstanbul'da büyük bir sünnet düğünü yapıldı. Mustafa, kardeşleri Mehmed ve Selim'le birlikte sünnet edildi. Halk, tahtın büyük adayını ilk kez yakından gördü.",
+     "gorsel": [
+      "File:Suleiman the Magnificent's arrival at the palace in Atmeydanı for the circumcision ceremony of his princes Mustafa, Mehmed, and Selim (Hünernâme).jpg"
+     ]
+    },
+    {
+     "yazi": "Manisa'dan Amasya'ya",
+     "metin": "1533'te Manisa'ya sancakbeyi olarak gönderildi. Manisa, başkente en yakın şehzade şehriydi. 1541'de ise çok daha uzaktaki Amasya'ya geçti. Bu tayin, sarayda ilk soru işaretlerini doğurdu.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "harita",
+      "tema": "parsomen",
+      "kamera": "kaydir",
+      "cizgi": "akan",
+      "bulut": true,
+      "merkez": [
+       31.6,
+       39.6
+      ],
+      "genislik": 11,
+      "zoom": 1.05,
+      "etiketler": [
+       {
+        "ad": "İstanbul",
+        "lon": 28.98,
+        "lat": 41.01,
+        "yan": "sol"
+       },
+       {
+        "ad": "Manisa",
+        "lon": 27.43,
+        "lat": 38.61,
+        "yan": "sol"
+       },
+       {
+        "ad": "Amasya",
+        "lon": 35.83,
+        "lat": 40.65,
+        "bas": 0.5
+       }
+      ],
+      "rotalar": [
+       {
+        "yol": [
+         [
+          27.43,
+          38.61
+         ],
+         [
+          29.06,
+          39.4
+         ],
+         [
+          31.5,
+          39.9
+         ],
+         [
+          33.6,
+          40.3
+         ],
+         [
+          35.83,
+          40.65
+         ]
+        ],
+        "taraf": "osmanli",
+        "bas": 0.15,
+        "bit": 0.6,
+        "ikon": "yok"
+       }
+      ],
+      "damga": {
+       "yazi": "1541",
+       "lon": 35.83,
+       "lat": 40.65,
+       "bas": 0.65,
+       "tip": "murekkep"
+      }
+     }
+    },
+    {
+     "yazi": "Sürgün mü?",
+     "metin": "Bazı tarihçilere göre bu bir sürgün değil, olağan bir tayindi. Amasya önemli bir sancaktı ve İran sınırına daha yakındı. Yine de Manisa'ya artık Hürrem'in oğlu Mehmed gönderilecekti.",
+     "gorsel": [
+      "File:Suleiman the Magnificent by Dell'Altissimo.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Hürrem ve tek taht",
+   "sahneler": [
+    {
+     "yazi": "Hürrem Sultan",
+     "metin": "Bu arada sarayda başka bir güç yükseliyordu. Süleyman, Hürrem'le resmen evlenmişti. Bir cariyenin padişahın nikâhlı eşi olması, o güne kadar görülmemiş bir şeydi. Hürrem'in de oğulları vardı: Mehmed, Selim, Bayezid ve Cihangir.",
+     "gorsel": [
+      "File:Haseki Hürrem Sultan (Roxelana).jpg"
+     ]
+    },
+    {
+     "yazi": "Tek taht",
+     "metin": "Osmanlı'da tahtı kardeşlerden biri alırdı. Kanun, tahta çıkanın kardeşlerini öldürmesine izin veriyordu. Yani bu yarışı kaybeden şehzade yalnızca tahtı değil, hayatını da kaybedebilirdi.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "taraflar",
+      "taraflar": [
+       {
+        "ad": "Mustafa · Amasya",
+        "desen": "hilal"
+       }
+      ],
+      "bant": "Tek taht",
+      "karsi": {
+       "ad": "Hürrem'in oğulları",
+       "desen": "anahtar"
+      },
+      "arka": {
+       "merkez": [
+        31.5,
+        39.5
+       ],
+       "genislik": 12,
+       "tema": "kizil"
+      }
+     }
+    },
+    {
+     "yazi": "Rüstem Paşa",
+     "metin": "1539'da Hürrem'in kızı Mihrimah Sultan, Rüstem Paşa ile evlendi. Rüstem 1544'te sadrazam oldu. Artık sarayın en güçlü adamı Hürrem'in damadıydı.",
+     "gorsel": [
+      "File:İmparator Süleyman’ın Kızı Cameria (Mihrimah Sultan).jpg"
+     ]
+    },
+    {
+     "yazi": "Elçi raporları",
+     "metin": "Avrupalı elçilerin raporları, Hürrem ile Rüstem'in Mustafa'ya karşı birlikte hareket ettiğini yazar. Ancak bu raporlar çoğu zaman saray dedikodularına dayanıyordu. Hürrem'in gerçek rolü bugün de tartışmalı.",
+     "gorsel": [
+      "File:The Ottoman Sultan and His Haseki.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Askerin sevdiği şehzade",
+   "sahneler": [
+    {
+     "yazi": "Yeniçeriler",
+     "metin": "Mustafa'nın en büyük gücü ordunun sevgisiydi. Yeniçeriler onu cesur ve cömert bir şehzade olarak görüyordu. Venedik elçilerinin raporlarında da övgüyle anılıyordu.",
+     "gorsel": [
+      "File:An Officer of the Janissaries (Costume Plate) LACMA M.85.237.50.jpg"
+     ]
+    },
+    {
+     "yazi": "Muhlisî",
+     "metin": "Mustafa, babası gibi şiirle de ilgilendi ve şiirlerinde Muhlisî mahlasını kullandı. Amasya'daki sarayına şairler ve âlimler toplanıyordu.",
+     "gorsel": [
+      "File:Galanterieen der Turken-p203-Janissary Captain in ceremonial costume-large.jpg"
+     ]
+    },
+    {
+     "yazi": "1543",
+     "metin": "1543'te Hürrem'in en büyük oğlu Şehzade Mehmed, Manisa'da hastalanarak öldü. Mustafa artık hem en büyük hem de en deneyimli şehzadeydi. Selim ve Bayezid ondan on yaşa yakın küçüktü.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "basamak",
+      "baslik": "Şehzade Mustafa · 1543",
+      "ogeler": [
+       "Sancakbeyi · Amasya",
+       "En büyük şehzade",
+       "Tahtın güçlü adayı"
+      ]
+     }
+    },
+    {
+     "yazi": "Yaşlanan padişah",
+     "metin": "Kanuni ise yaşlanıyordu. 1550'lere gelindiğinde altmış yaşına yaklaşmıştı ve sık sık hastalanıyordu. Kaynaklara göre nikris ağrıları onu ata binemeyecek kadar yoruyordu. Sarayda herkes aynı soruyu fısıldıyordu: Ondan sonra kim?",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "takvim",
+      "filo": false,
+      "arka": "gece",
+      "yil": "Kanuni",
+      "aylar": [
+       "1520",
+       "1530",
+       "1540",
+       "1550"
+      ],
+      "cevir_bit": 0.6,
+      "rozet": "Otuz yıl tahtta"
+     }
+    }
+   ]
+  },
+  {
+   "ad": "Doğudan gelen haberler",
+   "sahneler": [
+    {
+     "yazi": "Şah Tahmasp",
+     "metin": "1552'de Safevi Şahı Tahmasp'ın kuvvetleri doğu sınırında Osmanlı topraklarına saldırdı. Kanuni, bu sefere sadrazam Rüstem Paşa'yı serdar olarak gönderdi.",
+     "gorsel": [
+      "File:Portrait of Shah Tahmasp at the Celebration of Id. Cartier Hafiz. Circa 1531.jpg"
+     ]
+    },
+    {
+     "yazi": "Rüstem'in raporu",
+     "metin": "Kaynaklara göre Rüstem Paşa, yoldan İstanbul'a endişe verici haberler yolladı. Askerlerin padişahı yaşlı bulduğunu, Mustafa'yı tahtta görmek istediğini yazdı. Bu haberler, sarayda zaten konuşulan şüpheleri güçlendirdi.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "harita",
+      "tema": "kizil",
+      "kamera": "uzaklas",
+      "cizgi": "kalin",
+      "bulut": true,
+      "merkez": [
+       38.5,
+       39.4
+      ],
+      "genislik": 17,
+      "zoom": 1.05,
+      "etiketler": [
+       {
+        "ad": "İstanbul",
+        "lon": 28.98,
+        "lat": 41.01,
+        "yan": "sol"
+       },
+       {
+        "ad": "Amasya",
+        "lon": 35.83,
+        "lat": 40.65
+       },
+       {
+        "ad": "Erzurum",
+        "lon": 41.27,
+        "lat": 39.9,
+        "bas": 0.2,
+        "yan": "sol"
+       },
+       {
+        "ad": "Tebriz",
+        "lon": 46.29,
+        "lat": 38.08,
+        "bas": 0.3,
+        "yan": "sol"
+       }
+      ],
+      "rotalar": [
+       {
+        "yol": [
+         [
+          41.27,
+          39.9
+         ],
+         [
+          37.5,
+          40.2
+         ],
+         [
+          33.0,
+          40.6
+         ],
+         [
+          29.1,
+          41.0
+         ]
+        ],
+        "taraf": "osmanli",
+        "bas": 0.25,
+        "bit": 0.75,
+        "ikon": "yok",
+        "cizgi": "kesikli"
+       }
+      ],
+      "damga": {
+       "yazi": "1552",
+       "lon": 41.27,
+       "lat": 39.9,
+       "bas": 0.15,
+       "tip": "muhur",
+       "dx": 260,
+       "dy": -200
+      }
+     }
+    },
+    {
+     "yazi": "Mühürlü mektup",
+     "metin": "Bir rivayete göre Mustafa'nın mührüyle Şah'a yazılmış bir mektup da padişaha ulaştırıldı. Bu mektubun gerçek mi, sahte mi olduğunu tarihçiler hâlâ tartışıyor.",
+     "gorsel": [
+      "File:Suleiman the Magnificent by Dell'Altissimo.jpg"
+     ]
+    },
+    {
+     "yazi": "Eski bir korku",
+     "metin": "Kanuni için bu haberler ağırdı. Babası Yavuz Sultan Selim de 1512'de yeniçerilerin desteğiyle kendi babası İkinci Bayezid'i tahttan indirmişti. Kanuni bu hikâyeyi çok iyi biliyordu.",
+     "gorsel": [
+      "File:Portrait Suleiman Magnificent.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Babanın sefere çıkışı",
+   "sahneler": [
+    {
+     "yazi": "Karar",
+     "metin": "Kanuni sonunda kararını verdi: Seferin başına kendisi geçecekti. Bazı tarihçilere göre bu, yaşlı padişahın orduya hâlâ hükmettiğini herkese göstermenin de bir yoluydu. Rüstem Paşa geri çağrıldı. 1553 yazının sonunda padişahın ordusu Üsküdar'dan yola çıktı.",
+     "gorsel": [
+      "File:Portrait Suleiman Magnificent.jpg"
+     ]
+    },
+    {
+     "yazi": "İki yol",
+     "metin": "Ordu Anadolu'nun içlerine ilerledi. Padişah, Mustafa'ya da Amasya'dan gelip ordugâha katılmasını emretti. Padişahın ordusu batıdan, şehzadenin adamları kuzeyden geliyordu. İki yol, Konya Ereğlisi'nde birleşecekti.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "sefer",
+      "tema": "antika",
+      "cizgi": "akan",
+      "yakinlik": 1.6,
+      "zaman": [
+       {
+        "yazi": "Eylül 1553",
+        "bas": 0.0
+       },
+       {
+        "yazi": "Ekim 1553",
+        "bas": 0.72
+       }
+      ],
+      "rotalar": [
+       {
+        "yol": [
+         [
+          29.02,
+          41.02
+         ],
+         [
+          29.92,
+          40.77
+         ],
+         [
+          30.52,
+          39.78
+         ],
+         [
+          31.42,
+          38.36
+         ],
+         [
+          32.48,
+          37.87
+         ],
+         [
+          33.3,
+          37.65
+         ],
+         [
+          34.0,
+          37.52
+         ]
+        ],
+        "taraf": "osmanli",
+        "bas": 0.05,
+        "bit": 0.7,
+        "takip": true
+       },
+       {
+        "yol": [
+         [
+          35.83,
+          40.65
+         ],
+         [
+          35.55,
+          39.9
+         ],
+         [
+          35.2,
+          39.0
+         ],
+         [
+          34.7,
+          38.2
+         ],
+         [
+          34.12,
+          37.6
+         ]
+        ],
+        "taraf": "osmanli",
+        "bas": 0.35,
+        "bit": 0.82,
+        "cizgi": "kesikli"
+       }
+      ],
+      "etiketler": [
+       {
+        "ad": "Eskişehir",
+        "lon": 30.52,
+        "lat": 39.78,
+        "yan": "sol"
+       },
+       {
+        "ad": "Konya",
+        "lon": 32.48,
+        "lat": 37.87,
+        "yan": "sol"
+       },
+       {
+        "ad": "Amasya",
+        "lon": 35.83,
+        "lat": 40.65,
+        "bas": 0.3
+       },
+       {
+        "ad": "Ereğli",
+        "lon": 34.05,
+        "lat": 37.51,
+        "bas": 0.6
+       }
+      ],
+      "son": "genel"
+     }
+    },
+    {
+     "yazi": "Uyarılar",
+     "metin": "Rivayete göre Mustafa'nın yakınları onu uyardı. Babasının yanına gitmenin tehlikeli olabileceğini söylediler. Ama padişahın emrine uymamak açık isyan sayılırdı. Mustafa yola çıktı.",
+     "gorsel": [
+      "File:Galanterieen der Turken-p203-Janissary Captain in ceremonial costume-large.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Aktepe'deki son sabah",
+   "sahneler": [
+    {
+     "yazi": "Ordugâh",
+     "metin": "Mustafa ordugâha vardığında kendi çadırlarını kurdurdu. Yeniçeriler onu coşkuyla karşıladı. Çevrede binlerce asker vardı ve hepsi şehzadenin geldiğini biliyordu. Ertesi sabah padişahın otağına çağrıldı.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "plan",
+      "baslik": "Aktepe · Ekim 1553",
+      "birlikler": [
+       {
+        "xy": [
+         1300,
+         560
+        ],
+        "wh": [
+         360,
+         170
+        ],
+        "taraf": "osmanli",
+        "etiket": "Padişahın otağı"
+       },
+       {
+        "xy": [
+         1300,
+         860
+        ],
+        "wh": [
+         420,
+         120
+        ],
+        "taraf": "osmanli",
+        "etiket": "Yeniçeriler",
+        "gor": 0.15
+       },
+       {
+        "xy": [
+         360,
+         620
+        ],
+        "hedef": [
+         760,
+         600
+        ],
+        "wh": [
+         260,
+         120
+        ],
+        "taraf": "dusman",
+        "etiket": "Mustafa'nın maiyeti",
+        "bas": 0.3,
+        "bit": 0.65
+       }
+      ],
+      "oklar": [
+       {
+        "bas_xy": [
+         820,
+         600
+        ],
+        "son_xy": [
+         1100,
+         570
+        ],
+        "taraf": "dusman",
+        "bas": 0.72
+       }
+      ]
+     }
+    },
+    {
+     "yazi": "Busbecq'in anlattığı",
+     "metin": "Habsburg elçisi Busbecq olayı sonradan duyduklarıyla anlatır. Ona göre Mustafa otağa tek başına girdi. Kanuni ise bir perdenin arkasından izliyordu. Busbecq orada değildi; bu yüzden ayrıntıların bir kısmı rivayet sayılır.",
+     "gorsel": [
+      "File:Suleiman the Magnificent by Dell'Altissimo.jpg"
+     ]
+    },
+    {
+     "yazi": "Dilsizler",
+     "metin": "Otağın içinde dilsizler ellerinde yaylarının kirişiyle bekliyordu. Kısa bir boğuşma oldu. Birkaç dakika sonra içeriden hiçbir ses gelmedi. Dışarıda bekleyen maiyet, olanları ancak sonra öğrendi.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "golge",
+      "arka": "gunbatimi",
+      "dekor": "oda",
+      "kamera": "yaklas",
+      "figurler": [
+       {
+        "rol": "agha",
+        "x": 0.3,
+        "y": 0.8,
+        "yon": 1,
+        "eylem": "yuru",
+        "bas": 0.0,
+        "bit": 0.4,
+        "dx": 0.12
+       },
+       {
+        "rol": "cellat",
+        "x": 0.62,
+        "y": 0.8,
+        "yon": -1,
+        "eylem": "kol_kaldir",
+        "bas": 0.45,
+        "esya": "ip"
+       },
+       {
+        "rol": "cellat",
+        "x": 0.78,
+        "y": 0.81,
+        "yon": -1,
+        "eylem": "el_uzat",
+        "bas": 0.55
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ad": "Ordugâhta kabaran öfke",
+   "sahneler": [
+    {
+     "yazi": "Öfke",
+     "metin": "Haber ordugâhta yayılınca yeniçeriler ayaklanmanın eşiğine geldi. Suçlu olarak Rüstem Paşa'yı gösteriyorlardı. Kaynaklara göre bazı askerler açıkça onun cezalandırılmasını istedi.",
+     "gorsel": [
+      "File:Janissary Recruitment in the Balkans-Suleymanname.jpg"
+     ]
+    },
+    {
+     "yazi": "Mühür el değiştirdi",
+     "metin": "Kanuni öfkeyi yatıştırmak için Rüstem Paşa'yı sadrazamlıktan aldı. Yerine Kara Ahmed Paşa getirildi. Ama Rüstem'in uzaklığı yalnızca iki yıl sürecekti.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "taraflar",
+      "taraflar": [
+       {
+        "ad": "Rüstem Paşa",
+        "desen": "kazan"
+       }
+      ],
+      "bant": "Mühür el değiştirdi",
+      "karsi": {
+       "ad": "Kara Ahmed Paşa",
+       "desen": "hilal"
+      },
+      "arka": {
+       "merkez": [
+        33.5,
+        38.5
+       ],
+       "genislik": 9,
+       "tema": "antika"
+      }
+     }
+    },
+    {
+     "yazi": "Cihangir",
+     "metin": "Acı orada bitmedi. Hürrem'in en küçük oğlu Cihangir, ağabeyi Mustafa'yı çok severdi. Kasım 1553'te Halep'te öldü. Rivayete göre kardeşinin ölümünü kaldıramamıştı.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "takvim",
+      "filo": false,
+      "arka": "safak",
+      "yil": "1553",
+      "aylar": [
+       "Ekim",
+       "Kasım"
+      ],
+      "cevir_bit": 0.5,
+      "rozet": "Halep"
+     }
+    },
+    {
+     "yazi": "Bursa",
+     "metin": "Mustafa'nın küçük oğlu Mehmed de kısa süre sonra Bursa'da öldürüldü. Böylece Mustafa'nın soyundan tahta aday kimse kalmadı. Annesi Mahidevran ise hayatının geri kalanını Bursa'da, oğlunun türbesine yakın geçirdi.",
+     "gorsel": [
+      "File:Bursa (BM 1875,0710.795).jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Cevapsız kalan soru",
+   "sahneler": [
+    {
+     "yazi": "Muradiye",
+     "metin": "Şehzadenin naaşı Bursa'ya götürüldü ve Muradiye'deki türbeye gömüldü. Şair Taşlıcalı Yahya onun için yazdığı mersiyede ordunun yasını dile getirdi. Anlatılana göre Mustafa için yakılan ağıtlar yıllarca Anadolu'da dilden dile dolaştı.",
+     "gorsel": [
+      "-"
+     ],
+     "anim": {
+      "tip": "mekan",
+      "yer": "Muradiye Külliyesi",
+      "bina": "cami",
+      "alt": "Bursa · Şehzade Mustafa türbesi",
+      "lon": 29.04,
+      "lat": 40.19,
+      "arka": "safak"
+     }
+    },
+    {
+     "yazi": "Rüstem'in dönüşü",
+     "metin": "1555'te Kara Ahmed Paşa idam edildi ve Rüstem Paşa yeniden sadrazam oldu. Mühür, yine Hürrem'in damadının elindeydi.",
+     "gorsel": [
+      "File:İmparator Süleyman’ın Kızı Cameria (Mihrimah Sultan).jpg"
+     ]
+    },
+    {
+     "yazi": "Taht yarışı",
+     "metin": "Ama taht yarışı da bitmedi. Birkaç yıl sonra Selim ile Bayezid de karşı karşıya geldi. Yenilen Bayezid İran'a sığındı ve oğullarıyla birlikte orada öldürüldü. Sonunda 1566'da tahta Selim çıktı.",
+     "gorsel": [
+      "File:Portrait of Sultan Selim II (reigned 1566-1574) circa 1600-1610.jpg"
+     ]
+    },
+    {
+     "yazi": "Sence?",
+     "metin": "Tarihçiler hâlâ tartışıyor: Mustafa gerçekten babasına karşı bir isyan mı hazırlıyordu, yoksa saraydaki bir oyunun kurbanı mı oldu? Kesin olan bir şey var. Kanuni o sabah, en sevilen oğlunu kendi otağında kaybetti.",
+     "gorsel": [
+      "File:Mort de Mustapha.jpg"
+     ]
+    }
+   ]
+  }
+ ],
+ "soru": "Sence Mustafa babasının çağrısına gitmeseydi ne olurdu? Yorumlarda yaz.",
+ "etiketler": [
+  "şehzade mustafa",
+  "kanuni sultan süleyman",
+  "1553",
+  "konya ereğli",
+  "aktepe",
+  "hürrem sultan",
+  "rüstem paşa",
+  "mahidevran",
+  "osmanlı tarihi belgesel",
+  "osmanlı şehzadeleri"
+ ]
+}
