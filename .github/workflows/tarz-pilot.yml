@@ -1,0 +1,21 @@
+﻿name: Yayin yapmadan tarz kontrolu
+on:
+  push:
+    branches: [codex/tarz-pilot-20261216]
+    paths: ['.github/workflows/tarz-pilot.yml', 'tarz-pilot/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            tarz-pilot
+            osmanli/konular
+      - run: node tarz-pilot/kontrol.cjs >> "$GITHUB_STEP_SUMMARY"
+      - run: cat tarz-pilot/ornek.md >> "$GITHUB_STEP_SUMMARY"
