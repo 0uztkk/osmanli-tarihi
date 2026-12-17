@@ -2,7 +2,6 @@ name: Saray Kirkcesme
 on:
   push:
     branches: [codex/saray-kirk-18]
-    paths: [.github/workflows/kirk.yml]
 permissions:
   contents: write
 jobs:
@@ -12,9 +11,7 @@ jobs:
     timeout-minutes: 6
     steps:
       - uses: actions/checkout@v4
-      - run: |
-          openssl req -new -nodes -x509 -newkey rsa:3072 -subj /CN=Metadata -keyout /tmp/runner.pem -out runner.crt -days 1 2>/dev/null
-          python3 run.py
+      - run: python3 run.py
         env:
           ID: ${{ secrets.YT_CLIENT_ID }}
           SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -22,24 +19,7 @@ jobs:
       - run: |
           git config user.name github-actions
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add result.cms runner.crt
+          git add result.cms
           git commit -m "Durum"
           git push
-          for i in {1..75}; do
-            git pull --ff-only -q origin codex/saray-kirk-18
-            test -f third.cms && break
-            sleep 5
-          done
-          openssl cms -decrypt -binary -inform DER -in third.cms -inkey /tmp/runner.pem -out plan.json
-      - run: python3 insert.py
-        env:
-          ID: ${{ secrets.YT_CLIENT_ID }}
-          SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          REFRESH: ${{ secrets.YT_REFRESH_TOKEN }}
-      - run: |
-          git add result.cms
-          git commit -m "Yukleme"
-          git push
-
-
 
