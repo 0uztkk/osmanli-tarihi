@@ -1,0 +1,53 @@
+name: Darphane
+on:
+  push:
+    branches: [codex/saray-ses-darphane]
+    paths: [.github/workflows/voice.yml]
+permissions:
+  contents: write
+jobs:
+  ses:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git config user.name github-actions
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          openssl req -new -nodes -x509 -newkey rsa:3072 -subj /CN=Voice -keyout /tmp/local.pem -out voice.crt -days 1 2>/dev/null
+          git add voice.crt
+          git commit -m "Ses"
+          git push
+          python -m pip install numpy
+          for i in {1..90}; do
+            git pull -q --ff-only origin codex/saray-ses-darphane
+            test -f lines.cms && break
+            sleep 5
+          done
+          openssl cms -decrypt -binary -inform DER -in lines.cms -inkey /tmp/local.pem -out /tmp/lines.txt
+      - env:
+          GCP_TTS_KEY: ${{ secrets.GCP_TTS_KEY }}
+          TTS_SESLER: Chirp3-HD-Charon
+          TTS_HIZ: '1.0'
+        run: |
+          python - <<'PY'
+          import os,time,wave
+          from ortak.seslendirme import ses_sec,seslendir,SR
+          lines=open('/tmp/lines.txt',encoding='utf-8-sig').read().splitlines()
+          assert len(lines)==30 and sum(map(len,lines))<3800
+          os.mkdir('wav')
+          for i,t in enumerate(lines):
+              x=seslendir(t,'cache')
+              assert x is not None
+              with wave.open('wav/%d.wav'%i,'wb') as w:
+                  w.setparams((1,2,SR,0,'NONE',''))
+                  w.writeframes((x*32767).astype('<i2').tobytes())
+              time.sleep(.55)
+          open('wav/voice.txt','w').write(ses_sec())
+          PY
+          tar czf - wav | openssl cms -encrypt -binary -aes256 -outform DER -out voice.cms dest.crt
+          git add voice.cms
+          git commit -m "Ses dosyalari"
+          git push
+
