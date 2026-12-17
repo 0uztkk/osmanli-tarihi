@@ -12357,5 +12357,550 @@
       "1014"
     ],
     "stil": "animasyon"
+  },
+  {
+    "id": "belgrad-1717",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Belgrad 1717: Kuşatan Ordunun Kuşatılması ⚔️",
+      "Belgrad 1717: Prens Eugen ve Halil Paşa ⚔️",
+      "Belgrad Kuşatması 1717: Kuşatan Kuşatıldı ⚔️"
+    ],
+    "kapak": "SİSLİ SABAH",
+    "kanca": "Kuşatanlar, kuşatılmıştı. 1717'de Prens Eugen Belgrad'ı sararken arkasına sadrazamın büyük ordusu geldi. Ama sence o sabah kim kazandı?",
+    "kanca_gorsel": [
+      "File:Prinz Eugene of Savoy.PNG"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Haziran 1717",
+        "metin": "Haziran 1717'de Prens Eugen Tuna'yı geçti ve Osmanlı'nın Belgrad kalesini kuşattı.",
+        "gorsel": [
+          "File:Prinz Eugene of Savoy.PNG"
+        ],
+        "tarz": "gorsel"
+      },
+      {
+        "yazi": "Kıskaç",
+        "metin": "Temmuz sonunda Sadrazam Hacı Halil Paşa'nın ordusu geldi ve Avusturya kampını dışarıdan çevirdi. Eugen iki ateş arasındaydı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "parsomen",
+          "cizgi": "kesikli",
+          "yakinlik": 1.6,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  21.9,
+                  43.32
+                ],
+                [
+                  21.6,
+                  43.7
+                ],
+                [
+                  21.2,
+                  44.1
+                ],
+                [
+                  20.85,
+                  44.5
+                ],
+                [
+                  20.55,
+                  44.7
+                ]
+              ],
+              "taraf": "osmanli",
+              "bas": 0.06,
+              "bit": 0.72,
+              "takip": true
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "Niş",
+              "lon": 21.9,
+              "lat": 43.32,
+              "yan": "sol"
+            },
+            {
+              "ad": "Belgrad",
+              "lon": 20.46,
+              "lat": 44.82,
+              "yan": "sol"
+            }
+          ],
+          "carpisma": {
+            "lon": 20.55,
+            "lat": 44.72,
+            "bas": 0.8
+          },
+          "son": "carpisma"
+        }
+      },
+      {
+        "yazi": "Sis",
+        "metin": "Ama 16 Ağustos sabahı Eugen beklemedi. Yoğun sis içinde Osmanlı siperlerine saldırdı ve ordu dağıldı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "plan",
+          "birlikler": [
+            {
+              "xy": [
+                540,
+                560
+              ],
+              "wh": [
+                300,
+                120
+              ],
+              "taraf": "osmanli",
+              "etiket": "Belgrad kalesi"
+            },
+            {
+              "xy": [
+                540,
+                900
+              ],
+              "wh": [
+                360,
+                140
+              ],
+              "taraf": "dusman",
+              "etiket": "Eugen'in kampı"
+            },
+            {
+              "xy": [
+                540,
+                1360
+              ],
+              "wh": [
+                520,
+                120
+              ],
+              "taraf": "osmanli",
+              "etiket": "Halil Paşa"
+            }
+          ],
+          "oklar": [
+            {
+              "bas_xy": [
+                540,
+                980
+              ],
+              "son_xy": [
+                540,
+                1270
+              ],
+              "taraf": "dusman",
+              "bas": 0.35
+            }
+          ],
+          "carpisma": {
+            "xy": [
+              540,
+              1300
+            ],
+            "bas": 0.6
+          }
+        }
+      },
+      {
+        "yazi": "Teslim",
+        "metin": "Birkaç gün sonra kale teslim oldu. Belgrad'ın anahtarları Avusturya'ya geçti ve yirmi iki yıl orada kaldı.",
+        "gorsel": [
+          "File:Fortress Belgrade.jpg"
+        ],
+        "tarz": "gorsel"
+      }
+    ],
+    "soru": "Sence sadrazam neden saldırmayı bekledi?",
+    "etiketler": [
+      "belgrad kuşatması",
+      "1717",
+      "prens eugen",
+      "hacı halil paşa",
+      "avusturya"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "selanik-1430",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Selanik 1430: Venedik'in Kaybettiği Şehir ⚔️",
+      "Selanik 1430: İkinci Murad ve Venedik ⚔️",
+      "Selanik Kuşatması 1430: Bizans'ın Verdiği Şehir ⚔️"
+    ],
+    "kapak": "YEDİ YIL",
+    "kanca": "Bizans şehri kendi eliyle Venedik'e verdi. 1423'te Selanik'in yöneticisi Andronikos, Osmanlı kuşatmasına dayanamayacağını anlamıştı. Ama sence Venedik onu kaç yıl tutabildi?",
+    "kanca_gorsel": [
+      "File:Paolo Veronese (Nachfolger) - Sultan Murad II. - 2237 - Bavarian State Painting Collections.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "1423",
+        "metin": "Andronikos Palaiologos, 1423'te Selanik'i Venedik'e devretti. Venedik gemileri limana girdi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "harita",
+          "tema": "gece",
+          "kamera": "kaydir",
+          "cizgi": "akan",
+          "bulut": true,
+          "merkez": [
+            18.5,
+            39.8
+          ],
+          "genislik": 16,
+          "etiketler": [
+            {
+              "ad": "Venedik",
+              "lon": 12.33,
+              "lat": 45.44
+            },
+            {
+              "ad": "Selanik",
+              "lon": 22.94,
+              "lat": 40.64,
+              "yan": "sol"
+            }
+          ],
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  12.6,
+                  45.2
+                ],
+                [
+                  14.5,
+                  43.8
+                ],
+                [
+                  18.6,
+                  40.1
+                ],
+                [
+                  21.0,
+                  36.9
+                ],
+                [
+                  23.4,
+                  37.4
+                ],
+                [
+                  24.0,
+                  39.0
+                ],
+                [
+                  23.0,
+                  40.4
+                ]
+              ],
+              "taraf": "dusman",
+              "bas": 0.08,
+              "bit": 0.75,
+              "ikon": "gemi",
+              "gemi": 3
+            }
+          ]
+        }
+      },
+      {
+        "yazi": "Kuşatma",
+        "metin": "Osmanlı ordusu şehri yıllarca karadan sıkıştırdı. Kaynaklara göre içeride açlık vardı ve halkın bir kısmı teslim olmak istiyordu.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "golge",
+          "arka": "perde",
+          "dekor": "sokak",
+          "kamera": "yaklas",
+          "figurler": [
+            {
+              "rol": "halk",
+              "x": 0.35,
+              "y": 0.81,
+              "yon": 1,
+              "eylem": "egil",
+              "bas": 0.15
+            },
+            {
+              "rol": "halk",
+              "x": 0.62,
+              "y": 0.8,
+              "yon": -1,
+              "eylem": "el_uzat",
+              "bas": 0.45
+            }
+          ]
+        }
+      },
+      {
+        "yazi": "Mart 1430",
+        "metin": "Ama Venedik direndi. Mart 1430'da İkinci Murad ordusunun başında geldi ve 29 Mart'ta surlara genel hücum başladı.",
+        "gorsel": [
+          "File:Paolo Veronese (Nachfolger) - Sultan Murad II. - 2237 - Bavarian State Painting Collections.jpg"
+        ],
+        "tarz": "gorsel"
+      },
+      {
+        "yazi": "Yedi yıl",
+        "metin": "Surlar aynı gün aşıldı. Venedik, yedi yıl tuttuğu Selanik'i kaybetti ve aynı yıl Osmanlı ile barış yaptı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "takvim",
+          "filo": true,
+          "arka": "gunbatimi",
+          "yil": "",
+          "aylar": [
+            "1423",
+            "1430"
+          ],
+          "cevir_bit": 0.5,
+          "rozet": "Yedi yıl"
+        }
+      }
+    ],
+    "soru": "Sence Bizans şehri vermekle doğru mu yaptı?",
+    "etiketler": [
+      "selanik",
+      "1430",
+      "ikinci murad",
+      "venedik",
+      "andronikos palaiologos"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "tunus-1574",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Tunus 1574: Don Juan'ın Kaybettiği Şehir ⚔️",
+      "Tunus 1574: Sinan Paşa ve Kılıç Ali Paşa ⚔️",
+      "Halkulvadi 1574: İnebahtı'dan Sonra Tunus ⚔️"
+    ],
+    "kapak": "BİR YILLIK ZAFER",
+    "kanca": "Don Juan'ın zaferi bir yıl sürdü. 1573'te İspanya Tunus'u almıştı; 1574'te Koca Sinan Paşa ile Kılıç Ali Paşa büyük bir donanmayla geldi. Ama sence bu kez kim kazandı?",
+    "kanca_gorsel": [
+      "File:Kadırga Minyatür.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "1573",
+        "metin": "İnebahtı'dan iki yıl sonra, Ekim 1573'te Avusturyalı Don Juan Tunus'u aldı. İspanya yanındaki Halkulvadi kalesini zaten tutuyordu.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "taraflar",
+          "taraflar": [
+            {
+              "ad": "Don Juan",
+              "desen": "kartal"
+            }
+          ],
+          "bant": "Tunus · 1573",
+          "karsi": {
+            "ad": "Osmanlı",
+            "desen": "hilal"
+          },
+          "arka": {
+            "merkez": [
+              10.3,
+              36.8
+            ],
+            "genislik": 7,
+            "tema": "antika"
+          }
+        }
+      },
+      {
+        "yazi": "Donanma",
+        "metin": "1574 yazında Kılıç Ali Paşa donanmayla, Koca Sinan Paşa kara askerleriyle Tunus kıyısına çıktı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "gece",
+          "cizgi": "akan",
+          "yakinlik": 1.5,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  26.4,
+                  40.1
+                ],
+                [
+                  25.2,
+                  37.6
+                ],
+                [
+                  22.0,
+                  36.2
+                ],
+                [
+                  17.5,
+                  36.4
+                ],
+                [
+                  12.6,
+                  37.2
+                ],
+                [
+                  10.4,
+                  36.85
+                ]
+              ],
+              "taraf": "osmanli",
+              "bas": 0.05,
+              "bit": 0.78,
+              "takip": true,
+              "ikon": "gemi",
+              "gemi": 4
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "Gelibolu",
+              "lon": 26.67,
+              "lat": 40.41
+            },
+            {
+              "ad": "Tunus",
+              "lon": 10.18,
+              "lat": 36.8,
+              "yan": "sol"
+            }
+          ],
+          "son": "genel"
+        }
+      },
+      {
+        "yazi": "Halkulvadi",
+        "metin": "Önce Halkulvadi kuşatıldı. Siperler haftalarca surlara yaklaştı ve kale Ağustos sonunda düştü.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "plan",
+          "birlikler": [
+            {
+              "xy": [
+                540,
+                760
+              ],
+              "wh": [
+                280,
+                200
+              ],
+              "taraf": "dusman",
+              "etiket": "Halkulvadi"
+            },
+            {
+              "xy": [
+                200,
+                1250
+              ],
+              "hedef": [
+                330,
+                1000
+              ],
+              "wh": [
+                220,
+                110
+              ],
+              "taraf": "osmanli",
+              "etiket": "Sinan Paşa",
+              "bas": 0.05,
+              "bit": 0.45
+            },
+            {
+              "xy": [
+                880,
+                1250
+              ],
+              "hedef": [
+                750,
+                1000
+              ],
+              "wh": [
+                220,
+                110
+              ],
+              "taraf": "osmanli",
+              "etiket": "Kılıç Ali",
+              "bas": 0.1,
+              "bit": 0.5
+            }
+          ],
+          "oklar": [
+            {
+              "bas_xy": [
+                360,
+                960
+              ],
+              "son_xy": [
+                470,
+                860
+              ],
+              "taraf": "osmanli",
+              "bas": 0.55
+            },
+            {
+              "bas_xy": [
+                720,
+                960
+              ],
+              "son_xy": [
+                610,
+                860
+              ],
+              "taraf": "osmanli",
+              "bas": 0.6
+            }
+          ],
+          "carpisma": {
+            "xy": [
+              540,
+              800
+            ],
+            "bas": 0.72
+          }
+        }
+      },
+      {
+        "yazi": "Eylül",
+        "metin": "Eylül'de Tunus'taki son İspanyol kalesi de alındı. Tunus bundan sonra üç yüz yıl Osmanlı'ya bağlı kaldı.",
+        "gorsel": [
+          "File:Kadırga Minyatür.jpg"
+        ],
+        "tarz": "gorsel"
+      }
+    ],
+    "soru": "Sence İnebahtı gerçekten bir son muydu?",
+    "etiketler": [
+      "tunus",
+      "1574",
+      "halkulvadi",
+      "koca sinan paşa",
+      "kılıç ali paşa"
+    ],
+    "stil": "animasyon"
   }
 ]

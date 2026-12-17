@@ -9313,5 +9313,341 @@
       "doria"
     ],
     "stil": "animasyon"
+  },
+  {
+    "id": "pazvandoglu-1798",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Pazvandoğlu 1798: İsyan Edip Paşa Olan Ayan 👑",
+      "Pazvandoğlu Osman ve Vidin Kuşatması 1798 👑",
+      "Vidinli Pazvandoğlu: Ordu Geldi, Paşalık Kazandı 👑"
+    ],
+    "kapak": "ASİ VEZİR",
+    "kanca": "Padişaha isyan etti, ödülü paşalık oldu. 1798'de Vidinli Pazvandoğlu Osman'ı yenmek için büyük bir ordu yola çıktı. Ama sence onu ne kurtardı?",
+    "kanca_gorsel": [
+      "-"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Vidin",
+        "metin": "Pazvandoğlu, Tuna kıyısındaki Vidin'in güçlü ayanıydı. Üçüncü Selim'in yeni düzenine karşı çıktı ve kendi ordusunu kurdu.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "mekan",
+          "yer": "Vidin Kalesi",
+          "bina": "kale",
+          "alt": "Tuna · 1798",
+          "lon": 22.88,
+          "lat": 43.99,
+          "arka": "safak"
+        }
+      },
+      {
+        "yazi": "Kuşatma",
+        "metin": "1798 baharında Kaptan-ı Derya Küçük Hüseyin Paşa Vidin'i kuşattı. Kaynaklar on binlerce askerden söz eder.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "kizil",
+          "cizgi": "akan",
+          "yakinlik": 1.7,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  23.32,
+                  42.7
+                ],
+                [
+                  23.2,
+                  43.05
+                ],
+                [
+                  23.22,
+                  43.41
+                ],
+                [
+                  23.0,
+                  43.75
+                ],
+                [
+                  22.88,
+                  43.97
+                ]
+              ],
+              "taraf": "osmanli",
+              "bas": 0.06,
+              "bit": 0.7,
+              "takip": true
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "Sofya",
+              "lon": 23.32,
+              "lat": 42.7,
+              "yan": "sol"
+            },
+            {
+              "ad": "Vidin",
+              "lon": 22.88,
+              "lat": 43.99,
+              "yan": "sol"
+            }
+          ],
+          "carpisma": {
+            "lon": 22.9,
+            "lat": 43.96,
+            "bas": 0.78
+          },
+          "son": "carpisma"
+        }
+      },
+      {
+        "yazi": "Mısır",
+        "metin": "Ama Temmuz 1798'de Napolyon Mısır'a çıktı. Devletin gücü güneye döndü ve Vidin kuşatması Ekim'de kaldırıldı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "golge",
+          "arka": "gunbatimi",
+          "dekor": "ordu",
+          "kamera": "yaklas"
+        }
+      },
+      {
+        "yazi": "Vezir",
+        "metin": "1799'da Pazvandoğlu affedildi ve vezir yapıldı. Vidin'i 1807'deki ölümüne kadar neredeyse bağımsız yönetti.",
+        "gorsel": [
+          "File:Sultan lll. Selim.jpg"
+        ],
+        "tarz": "gorsel"
+      }
+    ],
+    "soru": "Sence devlet onu affederek kazandı mı, kaybetti mi?",
+    "etiketler": [
+      "pazvandoğlu osman",
+      "vidin",
+      "1798",
+      "küçük hüseyin paşa",
+      "üçüncü selim"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "ikinci-kilic-arslan-1190",
+    "tur": "az-bilinen",
+    "baslik": [
+      "İkinci Kılıç Arslan: Oğullarına Yenilen Sultan 👑",
+      "Kılıç Arslan ve 11 Oğlu: Selçuklu'da Taht Kavgası 👑",
+      "Kılıç Arslan 1190: Konya'da İki Sultan 👑"
+    ],
+    "kapak": "11 OĞUL",
+    "kanca": "Miryokefalon'u kazanan sultan, oğullarına yenildi. İkinci Kılıç Arslan 1186'da Selçuklu ülkesini on bir oğlu arasında paylaştırdı. Ama sence ilk kim başkaldırdı?",
+    "kanca_gorsel": [
+      "-"
+    ],
+    "sahneler": [
+      {
+        "yazi": "1186",
+        "metin": "Kılıç Arslan otuz yıldır tahttaydı ve yaşlanmıştı. Ülkeyi oğullarına şehir şehir dağıttı; Konya kendisinde kaldı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "basamak",
+          "baslik": "Kılıç Arslan'ın mirası",
+          "ogeler": [
+            "Uluborlu: Keyhusrev",
+            "Tokat: Süleymanşah",
+            "Sivas: Kutbeddin",
+            "Konya: Kılıç Arslan"
+          ]
+        }
+      },
+      {
+        "yazi": "Kutbeddin",
+        "metin": "Ama Sivas'ı alan Kutbeddin Melikşah yetinmedi. 1189-1190 kışında Türkmen askerleriyle Konya'ya yürüdü.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "sefer",
+          "tema": "gece",
+          "cizgi": "kalin",
+          "yakinlik": 1.9,
+          "rotalar": [
+            {
+              "yol": [
+                [
+                  34.03,
+                  38.37
+                ],
+                [
+                  33.6,
+                  38.2
+                ],
+                [
+                  33.1,
+                  38.0
+                ],
+                [
+                  32.5,
+                  37.88
+                ]
+              ],
+              "taraf": "osmanli",
+              "bas": 0.06,
+              "bit": 0.72,
+              "takip": true
+            }
+          ],
+          "etiketler": [
+            {
+              "ad": "Aksaray",
+              "lon": 34.03,
+              "lat": 38.37
+            },
+            {
+              "ad": "Konya",
+              "lon": 32.48,
+              "lat": 37.87,
+              "yan": "sol"
+            }
+          ],
+          "son": "genel"
+        }
+      },
+      {
+        "yazi": "Konya",
+        "metin": "Kutbeddin Konya'yı aldı ve babasını gücü kendisiyle paylaşmaya zorladı. Mayıs 1190'da Barbarossa'nın Haçlı ordusu da şehre girdi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "golge",
+          "arka": "ay",
+          "dekor": "ordu",
+          "kamera": "yaklas"
+        }
+      },
+      {
+        "yazi": "Son",
+        "metin": "Yaşlı sultan sonunda oğlu Keyhusrev'in yanına sığındı. 1192'de Aksaray yakınlarında öldü; tahtı Keyhusrev'e bırakmıştı.",
+        "gorsel": [
+          "-"
+        ]
+      }
+    ],
+    "soru": "Sence ülkeyi bölmek bir hata mıydı?",
+    "etiketler": [
+      "ikinci kılıç arslan",
+      "anadolu selçuklu",
+      "kutbeddin melikşah",
+      "konya",
+      "1190"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "kavalali-memlukler-1811",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Kavalalı Mehmed Ali 1811: Kahire Kalesindeki Tuzak 👑",
+      "Kavalalı ve Memlükler: Kapıları Kapanan Tören 👑",
+      "Kavalalı Mehmed Ali Paşa: Dar Geçitteki Son 👑"
+    ],
+    "kapak": "TEK KAPI",
+    "kanca": "Yüzlerce bey kaleye çıktı, geri dönmedi. 1 Mart 1811'de Kavalalı Mehmed Ali Paşa, Memlük beylerini Kahire kalesinde bir törene çağırdı. Ama sence kaç kişi kurtuldu?",
+    "kanca_gorsel": [
+      "File:ModernEgypt, Muhammad Ali by Auguste Couder, BAP 17996.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Kahire",
+        "metin": "Kavalalı Mehmed Ali, Osmanlı'nın Mısır valisiydi. Ama Memlük beyleri hâlâ güçlüydü ve ona boyun eğmiyordu.",
+        "gorsel": [
+          "File:ModernEgypt, Muhammad Ali by Auguste Couder, BAP 17996.jpg"
+        ],
+        "tarz": "gorsel"
+      },
+      {
+        "yazi": "Tören",
+        "metin": "Paşa, oğlu Tosun'un Arabistan seferi için kalede tören düzenledi. Memlük beyleri süslü atlarıyla davete geldi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "mekan",
+          "yer": "Kahire Kalesi",
+          "bina": "kale",
+          "alt": "Kahire · 1811",
+          "lon": 31.26,
+          "lat": 30.03,
+          "arka": "gunbatimi"
+        }
+      },
+      {
+        "yazi": "Geçit",
+        "metin": "Dönüşte alay, yüksek duvarlar arasındaki dar bir geçide girdi. Kapılar kapandı ve duvarların üstünden ateş açıldı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "golge",
+          "arka": "gunbatimi",
+          "dekor": "sokak",
+          "kamera": "yaklas",
+          "figurler": [
+            {
+              "rol": "halk",
+              "x": 0.3,
+              "y": 0.81,
+              "yon": 1,
+              "eylem": "yuru",
+              "bas": 0.05
+            },
+            {
+              "rol": "yeniceri",
+              "x": 0.7,
+              "y": 0.8,
+              "yon": -1,
+              "eylem": "kol_kaldir",
+              "bas": 0.45,
+              "esya": "kilic"
+            },
+            {
+              "rol": "halk",
+              "x": 0.45,
+              "y": 0.82,
+              "yon": 1,
+              "eylem": "dus",
+              "bas": 0.7
+            }
+          ]
+        }
+      },
+      {
+        "yazi": "Bir kişi",
+        "metin": "Rivayete göre yalnızca bir bey kurtuldu. Ardından Mısır'da binlerce Memlük daha öldürüldü ve Mehmed Ali tek güç oldu.",
+        "gorsel": [
+          "-"
+        ]
+      }
+    ],
+    "soru": "Sence bu tuzak Mısır'ı kurtardı mı?",
+    "etiketler": [
+      "kavalalı mehmed ali paşa",
+      "memlükler",
+      "kahire kalesi",
+      "1811",
+      "mısır"
+    ],
+    "stil": "animasyon"
   }
 ]

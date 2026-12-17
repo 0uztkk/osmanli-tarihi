@@ -7777,5 +7777,273 @@
       "edirne"
     ],
     "stil": "animasyon"
+  },
+  {
+    "id": "dorduncu-murad-son-emir-1640",
+    "tur": "az-bilinen",
+    "baslik": [
+      "Dördüncü Murad 1640: Ölüm Döşeğinden İdam Fermanı 👑",
+      "Dördüncü Murad ve İbrahim: Kafesteki Şehzade 👑",
+      "Kösem 1640: Hanedanın Tek Erkeğini Kurtaran Anne 👑"
+    ],
+    "kapak": "SON EMİR",
+    "kanca": "Ölüm döşeğindeki padişahın son emri bir idamdı. 1640'ta Dördüncü Murad, rivayete göre kardeşi İbrahim'in öldürülmesini istedi. Ama sence emri kim durdurdu?",
+    "kanca_gorsel": [
+      "File:Murad IV portrait. Topkapi Palace Museum Library, H. 2148, 11b.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Bağdat",
+        "metin": "Dördüncü Murad, 1638'de Bağdat'ı alan sert bir padişahtı. Ama 1640'ın başında ağır hastalandı ve yatağa düştü.",
+        "gorsel": [
+          "File:Murad IV portrait. Topkapi Palace Museum Library, H. 2148, 11b.jpg"
+        ],
+        "tarz": "gorsel"
+      },
+      {
+        "yazi": "Kafes",
+        "metin": "Hanedanda ondan başka tek bir erkek kalmıştı: sarayın kapalı dairelerinde yaşayan kardeşi İbrahim.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "mekan",
+          "yer": "Topkapı Sarayı",
+          "bina": "saray",
+          "alt": "İstanbul · 1640",
+          "lon": 28.983,
+          "lat": 41.0115,
+          "arka": "gece"
+        }
+      },
+      {
+        "yazi": "Emir",
+        "metin": "Rivayete göre Murad, şeyhülislamdan fetva alıp İbrahim'in öldürülmesini istedi. Annesi Kösem Sultan emri uygulatmadı. Tarihçiler bu rivayetin kesin olmadığını söyler.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "golge",
+          "arka": "ay",
+          "dekor": "saray",
+          "kamera": "yaklas",
+          "figurler": [
+            {
+              "rol": "cellat",
+              "x": 0.68,
+              "y": 0.8,
+              "yon": -1,
+              "eylem": "yuru",
+              "bas": 0.1,
+              "esya": "ip"
+            },
+            {
+              "rol": "valide",
+              "x": 0.32,
+              "y": 0.8,
+              "yon": 1,
+              "eylem": "el_uzat",
+              "bas": 0.45
+            }
+          ]
+        }
+      },
+      {
+        "yazi": "Kapı",
+        "metin": "Murad ölünce İbrahim kapısını açmadı; haberi bir tuzak sandı. Ancak ağabeyinin cesedini görünce ikna oldu ve tahta çıktı.",
+        "gorsel": [
+          "File:Sultans of the Ottoman Empire - Murad IV - Ibrahim I - Mehmed IV.jpeg"
+        ],
+        "tarz": "gorsel"
+      }
+    ],
+    "soru": "Sence Kösem oğlunu kurtararak doğru mu yaptı?",
+    "etiketler": [
+      "dördüncü murad",
+      "sultan ibrahim",
+      "kösem sultan",
+      "1640",
+      "kafes"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "abdulhamid-albumleri",
+    "tur": "az-bilinen",
+    "baslik": [
+      "İkinci Abdülhamid'in 1.819 Fotoğrafı 📷",
+      "Abdülhamid'in Fotoğrafları: Washington'da Osmanlı 📷",
+      "Yıldız'dan Amerika'ya: Abdülhamid'in Fotoğrafları 📷"
+    ],
+    "kapak": "51 ALBÜM",
+    "kanca": "Padişah Amerika'ya elli bir albüm yolladı. İkinci Abdülhamid'in bin sekiz yüzü aşkın fotoğrafı bugün Washington'da duruyor. Ama sence bu fotoğraflarla neyi göstermek istedi?",
+    "kanca_gorsel": [
+      "File:Portrait of Abdul Hamid II of the Ottoman Empire.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "Yıldız",
+        "metin": "İkinci Abdülhamid, padişahlığı boyunca Yıldız Sarayı'ndan pek çıkmadı. Ama fotoğrafçılar onun yerine imparatorluğu dolaştı.",
+        "gorsel": [
+          "File:Imperial Yildiz Sarayı (palace) and grounds, and the Hamidiye Camii (mosque) LCCN2003677086.jpg"
+        ],
+        "tarz": "gorsel"
+      },
+      {
+        "yazi": "Objektif",
+        "metin": "Kareler okulları, kışlaları, hastaneleri ve limanları gösteriyordu.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "basamak",
+          "baslik": "Albümlerde ne var?",
+          "ogeler": [
+            "Limanlar",
+            "Hastaneler",
+            "Kışlalar",
+            "Okullar"
+          ]
+        }
+      },
+      {
+        "yazi": "1880-1893",
+        "metin": "Fotoğrafların çoğu 1880 ile 1893 arasında çekildi. Elli bir büyük albüm okyanusu aşıp Kongre Kütüphanesi'ne ulaştı.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "takvim",
+          "arka": "safak",
+          "yil": "",
+          "aylar": [
+            "1880",
+            "1893"
+          ],
+          "cevir_bit": 0.55,
+          "rozet": "1.819 fotoğraf"
+        }
+      },
+      {
+        "yazi": "Cevap",
+        "metin": "Avrupa Osmanlı'yı çoğu zaman oryantalist tablolardan tanıyordu. Bu albümler modernleşen bir devleti göstermek için seçilmişti.",
+        "gorsel": [
+          "File:La Sublime Porte - Abdullah Frères. LCCN2003677071.jpg"
+        ],
+        "tarz": "gorsel"
+      }
+    ],
+    "soru": "Sence fotoğraf bir tablodan daha dürüst müdür?",
+    "etiketler": [
+      "ikinci abdülhamid",
+      "abdülhamid albümleri",
+      "kongre kütüphanesi",
+      "yıldız sarayı",
+      "fotoğraf"
+    ],
+    "stil": "animasyon"
+  },
+  {
+    "id": "ikinci-mahmud-portre",
+    "tur": "az-bilinen",
+    "baslik": [
+      "İkinci Mahmud'un Lakabı: Halk Neden Kızdı? 👑",
+      "İkinci Mahmud'un Portresi: Duvardaki Sultan 👑",
+      "İkinci Mahmud ve Resimleri: Bir Lakabın Hikâyesi 👑"
+    ],
+    "kapak": "GÂVUR PADİŞAH",
+    "kanca": "Halk ona gâvur padişah dedi. Sebeplerden biri, İkinci Mahmud'un devlet dairelerine astırdığı kendi resimleriydi. Ama sence bir resim neden bu kadar kızdırdı?",
+    "kanca_gorsel": [
+      "File:Portrait of Sultan Mahmud II of Turkey.jpg"
+    ],
+    "sahneler": [
+      {
+        "yazi": "1826",
+        "metin": "İkinci Mahmud 1826'da yeniçeri ocağını kaldırdı. Ama değişiklik orduda bitmedi; sarayın yüzyıllık alışkanlıkları da sarsıldı.",
+        "gorsel": [
+          "File:Mahmud II.jpg"
+        ],
+        "tarz": "gorsel"
+      },
+      {
+        "yazi": "Portre",
+        "metin": "Padişah portrelerini devlet dairelerine ve yurt dışındaki elçiliklere astırdı. Yüzü artık memurların duvarındaydı.",
+        "gorsel": [
+          "File:Portrait of Sultan Mahmud II of Turkey.jpg"
+        ],
+        "tarz": "gorsel"
+      },
+      {
+        "yazi": "Alay",
+        "metin": "Cuma alaylarında mehter yerine Batı müziği çalınmaya başladı. Kaynaklara göre halkın bir kısmı ona bu yüzden gâvur padişah dedi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "minyatur",
+          "sahne": "kapi",
+          "kamera": "kaydir",
+          "odak": [
+            0.5,
+            0.62
+          ],
+          "figurler": [
+            {
+              "rol": "padisah",
+              "x": 0.5,
+              "y": 0.66,
+              "poz": "ayakta",
+              "yon": 1,
+              "eylem": "yuru",
+              "bas": 0.1,
+              "dx": 0.08
+            },
+            {
+              "rol": "halk",
+              "x": 0.2,
+              "y": 0.84,
+              "yon": 1,
+              "eylem": "bas_cevir",
+              "bas": 0.4
+            },
+            {
+              "rol": "halk",
+              "x": 0.82,
+              "y": 0.84,
+              "yon": -1,
+              "eylem": "el_uzat",
+              "bas": 0.55
+            }
+          ]
+        }
+      },
+      {
+        "yazi": "Lakap",
+        "metin": "Bu lakap onu durdurmadı. Resimler duvarlarda kaldı; ölümünden bir yıl sonra Tanzimat ilan edildi.",
+        "gorsel": [
+          "-"
+        ],
+        "anim": {
+          "tip": "takvim",
+          "arka": "parsomen",
+          "yil": "",
+          "aylar": [
+            "1826",
+            "1839"
+          ],
+          "cevir_bit": 0.5,
+          "rozet": "Tanzimat"
+        }
+      }
+    ],
+    "soru": "Sence bir padişah lakabından korkmalı mıydı?",
+    "etiketler": [
+      "ikinci mahmud",
+      "gâvur padişah",
+      "padişah portresi",
+      "mehter",
+      "tanzimat"
+    ],
+    "stil": "animasyon"
   }
 ]
