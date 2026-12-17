@@ -2,6 +2,7 @@ name: Saray Kirkcesme
 on:
   push:
     branches: [codex/saray-kirk-18]
+    paths: [.github/workflows/kirk.yml]
 permissions:
   contents: write
 jobs:
@@ -26,10 +27,10 @@ jobs:
           git push
           for i in {1..75}; do
             git pull --ff-only -q origin codex/saray-kirk-18
-            test -f plan.cms && break
+            test -f second.cms && break
             sleep 5
           done
-          openssl cms -decrypt -binary -inform DER -in plan.cms -inkey /tmp/runner.pem -out plan.json
+          openssl cms -decrypt -binary -inform DER -in second.cms -inkey /tmp/runner.pem -out plan.json
       - run: python3 insert.py
         env:
           ID: ${{ secrets.YT_CLIENT_ID }}
@@ -37,6 +38,7 @@ jobs:
           REFRESH: ${{ secrets.YT_REFRESH_TOKEN }}
       - run: |
           git add result.cms
-          git commit -m "Oturumlar"
+          git commit -m "IkinciOturum"
           git push
+
 
