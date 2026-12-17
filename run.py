@@ -17,13 +17,10 @@ try:
  d['channel']=ch['id']
  ids=[x['contentDetails']['videoId'] for x in get('playlistItems',playlistId=ch['contentDetails']['relatedPlaylists']['uploads'],part='contentDetails',maxResults=50)]
  d['items']=[[v['id'],v['snippet']['title'],v['status'].get('publishAt'),v['status']['uploadStatus'],v['status']['privacyStatus'],v['contentDetails'].get('duration')] for v in get('videos',part='snippet,status,contentDetails',id=','.join(ids),maxResults=50)]
- assert any(x[0]=='2KaViVUD3dE' and x[1]==json.load(open('plan.json'))[0]['title'] for x in d['items'])
- d['cover']=call('https://www.googleapis.com/upload/youtube/v3/thumbnails/set?uploadType=resumable&videoId=2KaViVUD3dE',b'',{**h,'X-Upload-Content-Type':'image/jpeg','X-Upload-Content-Length':'373927','Content-Type':'application/json'})
-
+ # INSERT
 except Exception as ex:
  d['failure']=type(ex).__name__
 finally:
  subprocess.run(['openssl','cms','-encrypt','-binary','-aes256','-outform','DER','-out','result.cms','public.crt'],input=json.dumps(d).encode(),check=True)
-
 
 
