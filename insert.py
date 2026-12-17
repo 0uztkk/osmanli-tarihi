@@ -18,8 +18,23 @@ try:
  ids=[x['contentDetails']['videoId'] for x in get('playlistItems',playlistId=ch['contentDetails']['relatedPlaylists']['uploads'],part='contentDetails',maxResults=50)]
  d['items']=[[v['id'],v['snippet']['title'],v['status'].get('publishAt'),v['status']['uploadStatus'],v['status']['privacyStatus'],v['contentDetails'].get('duration')] for v in get('videos',part='snippet,status,contentDetails',id=','.join(ids),maxResults=50)]
  plan=json.load(open('plan.json'))
- assert sum(bool(r[2]) for r in d['items'])==12
- assert not any(r[1] in [m['title'] for m in plan] or (r[2] and r[2][:10]>='2026-12-30') for r in d['items'])
+ d['cleared']=[]
+ for r in d['items']:
+  if r[0] not in ['-zEoU2z_3tg','iNLJ7mN5NHE','9k-Nyoxxk6I','oL-LUZ43Gss','ogGw-m23Rzk','GIVKmELFMMk']:continue
+  assert r[4]=='private' and r[5]=='P0D' and r[3] in ('uploaded','failed','rejected')
+  if r[2]:
+   assert any(m['title']==r[1] and m['when']==r[2] for m in plan)
+   b=dict(id=r[0],status=dict(privacyStatus='private',selfDeclaredMadeForKids=False,containsSyntheticMedia=True))
+   req=u.Request('https://www.googleapis.com/youtube/v3/videos?part=status',json.dumps(b).encode(),{**h,'Content-Type':'application/json'},method='PUT')
+   try:
+    with u.urlopen(req,timeout=35) as response:status=json.load(response)['status']
+   except e.HTTPError as x:
+    d['err']=[x.code,x.read().decode()[:320]]
+    raise
+   assert status.get('publishAt') is None and status['privacyStatus']=='private'
+   d['cleared'].append(r[0])
+ assert not any(r[2] and r[2][:10]>='2026-12-30' and r[0] not in d['cleared'] for r in d['items'])
+
  d['sessions']=[]
  for m in plan:
   b=dict(snippet=dict(title=m['title'],description=m['desc'],categoryId='27',defaultLanguage='tr',defaultAudioLanguage='tr'),status=dict(privacyStatus='private',publishAt=m['when'],selfDeclaredMadeForKids=False,containsSyntheticMedia=True))

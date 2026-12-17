@@ -27,10 +27,10 @@ jobs:
           git push
           for i in {1..75}; do
             git pull --ff-only -q origin codex/saray-kirk-18
-            test -f second.cms && break
+            test -f third.cms && break
             sleep 5
           done
-          openssl cms -decrypt -binary -inform DER -in second.cms -inkey /tmp/runner.pem -out plan.json
+          openssl cms -decrypt -binary -inform DER -in third.cms -inkey /tmp/runner.pem -out plan.json
       - run: python3 insert.py
         env:
           ID: ${{ secrets.YT_CLIENT_ID }}
@@ -38,7 +38,8 @@ jobs:
           REFRESH: ${{ secrets.YT_REFRESH_TOKEN }}
       - run: |
           git add result.cms
-          git commit -m "IkinciOturum"
+          git commit -m "Yukleme"
           git push
+
 
 
