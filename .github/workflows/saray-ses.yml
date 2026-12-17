@@ -1,0 +1,46 @@
+name: Saray | Google Türkçe anlatım
+on:
+  push:
+    branches: [codex/saray-ses-1453]
+    paths: [saray/1453.json]
+permissions:
+  contents: write
+concurrency: saray-ses-1453
+jobs:
+  ses:
+    if: github.repository == '0uztkk/osmanli-tarihi' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install numpy
+      - name: Beş bölüm için tek anlatım
+        env:
+          GCP_TTS_KEY: ${{ secrets.GCP_TTS_KEY }}
+          TTS_SESLER: Chirp3-HD-Charon,Chirp3-HD-Orus,Chirp3-HD-Fenrir
+          TTS_HIZ: '1.0'
+        run: |
+          python - <<'PY'
+          import os, json, wave, time
+          from ortak.seslendirme import ses_sec, seslendir, SR
+          lines=json.load(open('saray/1453.json',encoding='utf-8-sig'))
+          assert len(lines)==40 and sum(map(len,lines))<=2600 and os.environ.get('GCP_TTS_KEY')
+          assert ses_sec().startswith('tr-TR-Chirp3-HD-')
+          os.mkdir('wav')
+          for i,t in enumerate(lines):
+              x=seslendir(t,'cache')
+              assert x is not None and 0.5 < len(x)/SR < 12
+              with wave.open('wav/%d.wav'%i,'wb') as w:
+                  w.setparams((1,2,SR,0,'NONE',''))
+                  w.writeframes((x*32767).astype('<i2').tobytes())
+              time.sleep(.55)
+          open('wav/voice.txt','w').write(ses_sec())
+          PY
+      - name: Şifreli ses paketini üretim dalına kaydet
+        run: |
+          tar czf - wav | openssl cms -encrypt -binary -aes256 -outform DER -out saray/1453.cms saray/uretim.pem
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add saray/1453.cms
+          git commit -m '1453 anlatım kaydı (şifreli)'
+          git push origin HEAD:codex/saray-ses-1453
